@@ -192,7 +192,6 @@
 20260909,first_visit,(direct),(none),312.0,0.0,306.0
 20260916,session_start,(direct),(none),311.0,0.0,302.0
 20260923,page_view,(direct),(none),311.0,0.0,219.0
-20251130,scroll,(direct),(none),310.0,0.0,107.0
 20260109,scroll,google,organic,310.0,0.0,93.0
 20260513,scroll,google,organic,310.0,0.0,79.0
 20260519,scroll,google,organic,310.0,0.0,61.0
@@ -230,6 +229,7 @@
 20260614,page_view,(direct),(none),298.0,0.0,216.0
 20260619,scroll,google,organic,298.0,0.0,65.0
 20261012,session_start,(direct),(none),298.0,0.0,284.0
+20261130,scroll,google,organic,298.0,0.0,85.0
 20251204,scroll,google,organic,297.0,0.0,73.0
 20251209,scroll,google,organic,297.0,0.0,72.0
 20260429,first_visit,(direct),(none),297.0,0.0,295.0
@@ -258,7 +258,6 @@
 20260419,page_view,ig,paid,292.0,0.0,277.0
 20260523,session_start,ig,paid,292.0,0.0,287.0
 20261118,scroll,google,organic,292.0,0.0,67.0
-20251201,scroll,google,organic,291.0,0.0,82.0
 20251216,scroll,google,organic,291.0,0.0,79.0
 20260411,first_visit,ig,paid,291.0,0.0,291.0
 20260731,scroll,google,organic,291.0,0.0,76.0
@@ -272,7 +271,6 @@
 20260525,scroll,google,organic,287.0,0.0,81.0
 20260924,page_view,(direct),(none),287.0,0.0,218.0
 20260930,session_start,(direct),(none),287.0,0.0,277.0
-20251201,scroll,(direct),(none),286.0,0.0,79.0
 20260421,first_visit,ig,paid,286.0,0.0,285.0
 20260523,first_visit,ig,paid,286.0,0.0,281.0
 20260812,scroll,google,organic,286.0,0.0,78.0
@@ -282,6 +280,7 @@
 20260728,scroll,google,organic,285.0,0.0,62.0
 20260919,session_start,(direct),(none),285.0,0.0,275.0
 20260922,page_view,(direct),(none),284.0,0.0,210.0
+20261130,page_view,(direct),(none),284.0,0.0,204.0
 20251203,scroll,(direct),(none),283.0,0.0,78.0
 20260602,page_view,(direct),(none),283.0,0.0,209.0
 20260929,session_start,(direct),(none),283.0,0.0,268.0
@@ -326,7 +325,6 @@
 20260913,scroll,hs-wif-89t-nyk-kwg.wifeed.com.br,referral,274.0,0.0,105.0
 20261009,page_view,(direct),(none),274.0,0.0,169.0
 20261012,first_visit,(direct),(none),274.0,0.0,272.0
-20251130,page_view,(direct),(none),273.0,0.0,174.0
 20260203,scroll,google,organic,273.0,0.0,74.0
 20260404,first_visit,ig,paid,273.0,0.0,273.0
 20260416,scroll,google,organic,273.0,0.0,69.0
@@ -393,6 +391,7 @@
 20260505,scroll,google,organic,256.0,0.0,64.0
 20260603,session_start,(direct),(none),256.0,0.0,246.0
 20260928,session_start,(direct),(none),256.0,0.0,246.0
+20261201,scroll,google,organic,256.0,0.0,66.0
 20251220,scroll,google,organic,255.0,0.0,68.0
 20260323,scroll,google,organic,255.0,0.0,66.0
 20260518,scroll,google,organic,255.0,0.0,66.0
@@ -525,6 +524,7 @@
 20260926,page_view,(direct),(none),231.0,0.0,174.0
 20261122,user_engagement,google,cpc,231.0,0.0,150.0
 20260210,scroll,google,organic,230.0,0.0,56.0
+20261201,page_view,(direct),(none),230.0,0.0,177.0
 20260203,page_view,(direct),(none),229.0,0.0,178.0
 20260406,first_visit,fb,paid,229.0,0.0,228.0
 20260410,page_view,ig,paid,229.0,0.0,220.0
@@ -570,7 +570,6 @@
 20260922,session_start,(direct),(none),225.0,0.0,213.0
 20260927,session_start,(direct),(none),225.0,0.0,218.0
 20261114,page_view,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,225.0,0.0,220.0
-20251201,page_view,(direct),(none),224.0,0.0,149.0
 20260502,user_engagement,(direct),(none),224.0,0.0,191.0
 20260525,session_start,ig,paid,224.0,0.0,221.0
 20260612,scroll,(direct),(none),224.0,0.0,92.0
@@ -616,6 +615,7 @@
 20260630,scroll,google,organic,220.0,0.0,63.0
 20260805,scroll,google,organic,220.0,0.0,53.0
 20261028,scroll,google,organic,220.0,0.0,59.0
+20261130,session_start,(direct),(none),220.0,0.0,205.0
 20260527,page_view,fb,paid,219.0,0.0,201.0
 20260328,scroll,(direct),(none),218.0,0.0,69.0
 20260513,session_start,fb,paid,218.0,0.0,212.0
@@ -872,7 +872,7 @@
 20260917,scroll,google,organic,192.0,0.0,58.0
 20260922,scroll,google,organic,192.0,0.0,60.0
 20261023,scroll,google,organic,192.0,0.0,47.0
-20251130,session_start,(direct),(none),191.0,0.0,174.0
+20261130,page_view,google,organic,192.0,0.0,113.0
 20260113,first_visit,(direct),(none),191.0,0.0,189.0
 20260610,first_visit,ig,paid,191.0,0.0,187.0
 20260628,scroll,(direct),(none),191.0,0.0,89.0
@@ -906,6 +906,8 @@
 20261117,click,(direct),(none),188.0,0.0,127.0
 20261125,session_start,(direct),(none),188.0,0.0,166.0
 20261128,first_visit,(direct),(none),188.0,0.0,188.0
+20261130,first_visit,(direct),(none),188.0,0.0,187.0
+20261201,session_start,(direct),(none),188.0,0.0,177.0
 20260102,scroll,(direct),(none),187.0,0.0,89.0
 20260116,user_engagement,google,organic,187.0,0.0,109.0
 20260203,scroll,(direct),(none),187.0,0.0,90.0
@@ -917,6 +919,7 @@
 20260605,first_visit,ig,paid,187.0,0.0,181.0
 20261002,first_visit,(direct),(none),187.0,0.0,187.0
 20261013,page_view,(direct),(none),187.0,0.0,150.0
+20261130,scroll,(direct),(none),187.0,0.0,67.0
 20251207,scroll,google,organic,186.0,0.0,47.0
 20260108,session_start,(direct),(none),186.0,0.0,174.0
 20260407,scroll,google,organic,186.0,0.0,47.0
@@ -935,7 +938,6 @@
 20261122,scroll,google,organic,185.0,0.0,54.0
 20261123,user_engagement,google,cpc,185.0,0.0,119.0
 20261126,page_view,(direct),(none),185.0,0.0,149.0
-20251201,page_view,google,organic,184.0,0.0,108.0
 20251203,page_view,google,organic,184.0,0.0,101.0
 20251227,scroll,google,organic,184.0,0.0,50.0
 20260213,page_view,(direct),(none),184.0,0.0,130.0
@@ -1040,6 +1042,7 @@
 20260608,first_visit,ig,paid,176.0,0.0,173.0
 20260618,first_visit,(direct),(none),176.0,0.0,176.0
 20261008,scroll,google,organic,176.0,0.0,51.0
+20261130,session_start,hs-wif-3l1-02f-46g.wifeed.com.br,referral,176.0,0.0,167.0
 20260215,page_view,(direct),(none),175.0,0.0,126.0
 20260316,scroll,google,organic,175.0,0.0,51.0
 20260410,scroll,google,organic,175.0,0.0,47.0
@@ -1049,6 +1052,7 @@
 20260528,session_start,fb,paid,175.0,0.0,166.0
 20260930,user_engagement,(direct),(none),175.0,0.0,142.0
 20261114,page_view,google,cpc,175.0,0.0,152.0
+20261130,page_view,hs-wif-3l1-02f-46g.wifeed.com.br,referral,175.0,0.0,166.0
 20251205,page_view,(direct),(none),174.0,0.0,121.0
 20251225,page_view,(direct),(none),174.0,0.0,133.0
 20260110,scroll,(direct),(none),174.0,0.0,96.0
@@ -1120,7 +1124,6 @@
 20260925,session_start,(direct),(none),169.0,0.0,158.0
 20261120,first_visit,hs-wif-3l1-02f-46g.wifeed.com.br,referral,169.0,0.0,168.0
 20261123,page_view,google,organic,169.0,0.0,93.0
-20251201,session_start,(direct),(none),168.0,0.0,151.0
 20260104,session_start,(direct),(none),168.0,0.0,167.0
 20260116,session_start,google,organic,168.0,0.0,145.0
 20260429,user_engagement,(direct),(none),168.0,0.0,143.0
@@ -1228,7 +1231,6 @@
 20260901,page_view,(direct),(none),162.0,0.0,104.0
 20260901,page_view,google,organic,162.0,0.0,99.0
 20261122,page_view,(direct),(none),162.0,0.0,125.0
-20251130,scroll,google,organic,161.0,0.0,44.0
 20251220,page_view,(direct),(none),161.0,0.0,130.0
 20251229,session_start,(direct),(none),161.0,0.0,157.0
 20260214,scroll,(direct),(none),161.0,0.0,71.0
@@ -1282,6 +1284,7 @@
 20260802,first_visit,(direct),(none),158.0,0.0,157.0
 20260927,scroll,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,158.0,0.0,54.0
 20261128,scroll,(direct),(none),158.0,0.0,72.0
+20261130,first_visit,hs-wif-3l1-02f-46g.wifeed.com.br,referral,158.0,0.0,158.0
 20251202,page_view,google,organic,157.0,0.0,105.0
 20251203,session_start,(direct),(none),157.0,0.0,134.0
 20251217,session_start,(direct),(none),157.0,0.0,134.0
@@ -1302,7 +1305,6 @@
 20260929,page_view,google,organic,157.0,0.0,107.0
 20261013,session_start,(direct),(none),157.0,0.0,150.0
 20261127,first_visit,hs-wif-3l1-02f-46g.wifeed.com.br,referral,157.0,0.0,156.0
-20251130,first_visit,(direct),(none),156.0,0.0,156.0
 20260102,session_start,(direct),(none),156.0,0.0,152.0
 20260103,scroll,google,organic,156.0,0.0,48.0
 20260313,scroll,google,organic,156.0,0.0,46.0
@@ -1352,6 +1354,8 @@
 20261106,page_view,hs-wif-3l1-02f-46g.wifeed.com.br,referral,154.0,0.0,136.0
 20261108,scroll,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,154.0,0.0,61.0
 20261129,session_start,hs-wif-3l1-02f-46g.wifeed.com.br,referral,154.0,0.0,148.0
+20261130,page_view,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,154.0,0.0,149.0
+20261130,session_start,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,154.0,0.0,149.0
 20251210,scroll,(direct),(none),153.0,0.0,53.0
 20251228,page_view,(direct),(none),153.0,0.0,117.0
 20260107,first_visit,(direct),(none),153.0,0.0,153.0
@@ -1406,6 +1410,7 @@
 20261101,session_start,(direct),(none),151.0,0.0,146.0
 20261120,session_start,(direct),(none),151.0,0.0,139.0
 20261129,scroll,(direct),(none),151.0,0.0,76.0
+20261201,first_visit,(direct),(none),151.0,0.0,151.0
 20251208,session_start,google,organic,150.0,0.0,127.0
 20251219,page_view,google,organic,150.0,0.0,90.0
 20260102,page_view,google,organic,150.0,0.0,76.0
@@ -1429,6 +1434,7 @@
 20261104,page_view,(direct),(none),150.0,0.0,108.0
 20261109,session_start,hs-wif-3l1-02f-46g.wifeed.com.br,referral,150.0,0.0,131.0
 20261114,first_visit,hs-wif-3l1-02f-46g.wifeed.com.br,referral,150.0,0.0,150.0
+20261201,page_view,hs-wif-3l1-02f-46g.wifeed.com.br,referral,150.0,0.0,141.0
 20260111,user_engagement,(direct),(none),149.0,0.0,128.0
 20260127,scroll,(direct),(none),149.0,0.0,55.0
 20260228,scroll,google,organic,149.0,0.0,34.0
@@ -1456,7 +1462,8 @@
 20260927,scroll,hs-wif-89t-nyk-kwg.wifeed.com.br,referral,148.0,0.0,61.0
 20261005,scroll,(direct),(none),148.0,0.0,70.0
 20261106,user_engagement,sfmc,email,148.0,0.0,148.0
-20251130,user_engagement,(direct),(none),147.0,0.0,106.0
+20261201,page_view,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,148.0,0.0,138.0
+20261201,session_start,hs-wif-3l1-02f-46g.wifeed.com.br,referral,148.0,0.0,141.0
 20251230,scroll,(direct),(none),147.0,0.0,77.0
 20260114,user_engagement,(direct),(none),147.0,0.0,81.0
 20260204,user_engagement,(direct),(none),147.0,0.0,118.0
@@ -1488,6 +1495,7 @@
 20260822,session_start,hs-wif-5bc-87h-xnx.wifeed.com.br,referral,146.0,0.0,144.0
 20261030,scroll,(direct),(none),146.0,0.0,52.0
 20261107,scroll,google,organic,146.0,0.0,32.0
+20261201,session_start,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,146.0,0.0,139.0
 20260123,scroll,(direct),(none),145.0,0.0,48.0
 20260123,scroll,google,organic,145.0,0.0,48.0
 20260314,session_start,ig,paid,145.0,0.0,144.0
@@ -1507,6 +1515,7 @@
 20260808,scroll,(direct),(none),145.0,0.0,73.0
 20261024,page_view,(direct),(none),145.0,0.0,118.0
 20261124,page_view,google,organic,145.0,0.0,90.0
+20261201,page_view,google,organic,145.0,0.0,90.0
 20251218,page_view,google,organic,144.0,0.0,81.0
 20260104,scroll,google,organic,144.0,0.0,56.0
 20260209,first_visit,(direct),(none),144.0,0.0,144.0
@@ -1536,6 +1545,7 @@
 20260814,scroll,(direct),(none),143.0,0.0,53.0
 20260817,page_view,google,organic,143.0,0.0,77.0
 20261119,page_view,hs-wif-3l1-02f-46g.wifeed.com.br,referral,143.0,0.0,137.0
+20261130,first_visit,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,143.0,0.0,142.0
 20251205,page_view,google,organic,142.0,0.0,89.0
 20251209,page_view,(direct),(none),142.0,0.0,105.0
 20251215,page_view,google,organic,142.0,0.0,93.0
@@ -1656,6 +1666,7 @@
 20260926,session_start,hs-wif-89t-nyk-kwg.wifeed.com.br,referral,136.0,0.0,136.0
 20261019,scroll,(direct),(none),136.0,0.0,46.0
 20261126,page_view,hs-wif-3l1-02f-46g.wifeed.com.br,referral,136.0,0.0,121.0
+20261201,first_visit,hs-wif-3l1-02f-46g.wifeed.com.br,referral,136.0,0.0,136.0
 20251205,session_start,(direct),(none),135.0,0.0,121.0
 20251227,page_view,(direct),(none),135.0,0.0,102.0
 20260115,first_visit,google,organic,135.0,0.0,135.0
@@ -1700,7 +1711,6 @@
 20261124,page_view,hs-wif-3l1-02f-46g.wifeed.com.br,referral,134.0,0.0,121.0
 20261125,page_view,hs-wif-3l1-02f-46g.wifeed.com.br,referral,134.0,0.0,114.0
 20261126,session_start,hs-wif-3l1-02f-46g.wifeed.com.br,referral,134.0,0.0,122.0
-20251201,user_engagement,google,organic,133.0,0.0,84.0
 20251215,first_visit,(direct),(none),133.0,0.0,133.0
 20260101,first_visit,(direct),(none),133.0,0.0,133.0
 20260120,user_engagement,(direct),(none),133.0,0.0,100.0
@@ -1762,6 +1772,7 @@
 20260926,session_start,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,131.0,0.0,100.0
 20261018,scroll,hs-wif-89t-nyk-kwg.wifeed.com.br,referral,131.0,0.0,52.0
 20261106,session_start,(direct),(none),131.0,0.0,126.0
+20261201,first_visit,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,131.0,0.0,131.0
 20251221,session_start,(direct),(none),130.0,0.0,123.0
 20260126,scroll,(direct),(none),130.0,0.0,48.0
 20260130,scroll,(direct),(none),130.0,0.0,40.0
@@ -1886,6 +1897,7 @@
 20261019,page_view,(direct),(none),126.0,0.0,84.0
 20261103,session_start,(direct),(none),126.0,0.0,122.0
 20261122,page_view,google,organic,126.0,0.0,77.0
+20261130,session_start,google,organic,126.0,0.0,114.0
 20251206,page_view,(direct),(none),125.0,0.0,91.0
 20260103,first_visit,(direct),(none),125.0,0.0,125.0
 20260109,session_start,(direct),(none),125.0,0.0,120.0
@@ -1936,7 +1948,6 @@
 20260826,session_start,(direct),(none),124.0,0.0,116.0
 20261109,first_visit,hs-wif-3l1-02f-46g.wifeed.com.br,referral,124.0,0.0,124.0
 20261110,session_start,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,124.0,0.0,118.0
-20251201,session_start,google,organic,123.0,0.0,110.0
 20260120,page_view,google,organic,123.0,0.0,78.0
 20260121,page_view,google,organic,123.0,0.0,80.0
 20260310,page_view,google,organic,123.0,0.0,75.0
@@ -2135,8 +2146,7 @@
 20261116,first_visit,hs-wif-3l1-02f-46g.wifeed.com.br,referral,117.0,0.0,117.0
 20261124,first_visit,hs-wif-3l1-02f-46g.wifeed.com.br,referral,117.0,0.0,117.0
 20261129,user_engagement,(direct),(none),117.0,0.0,84.0
-20251130,page_view,google,cpc,116.0,0.0,62.0
-20251201,first_visit,(direct),(none),116.0,0.0,116.0
+20261130,user_engagement,(direct),(none),117.0,0.0,90.0
 20251210,page_view,(direct),(none),116.0,0.0,88.0
 20251221,page_view,google,organic,116.0,0.0,73.0
 20260118,scroll,google,organic,116.0,0.0,41.0
@@ -2328,6 +2338,7 @@
 20261107,page_view,(direct),(none),110.0,0.0,77.0
 20261119,session_start,(direct),(none),110.0,0.0,94.0
 20261127,session_start,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,110.0,0.0,108.0
+20261201,scroll,(direct),(none),110.0,0.0,58.0
 20260108,user_engagement,google,organic,109.0,0.0,70.0
 20260119,first_visit,google,cpc,109.0,0.0,109.0
 20260119,user_engagement,(direct),(none),109.0,0.0,83.0
@@ -2364,6 +2375,7 @@
 20261113,session_start,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,109.0,0.0,108.0
 20261116,user_engagement,google,organic,109.0,0.0,69.0
 20261117,page_view,hs-wif-3l1-02f-46g.wifeed.com.br,referral,109.0,0.0,97.0
+20261130,user_engagement,google,organic,109.0,0.0,75.0
 20260104,user_engagement,(direct),(none),108.0,0.0,93.0
 20260108,session_start,google,organic,108.0,0.0,91.0
 20260110,page_view,google,organic,108.0,0.0,79.0
@@ -2508,7 +2520,6 @@
 20261101,scroll,(direct),(none),105.0,0.0,58.0
 20261115,session_start,hs-wif-3l1-02f-46g.wifeed.com.br,referral,105.0,0.0,99.0
 20261118,first_visit,sfmc,email,105.0,0.0,105.0
-20251130,page_view,google,organic,104.0,0.0,57.0
 20251204,session_start,google,organic,104.0,0.0,89.0
 20251208,session_start,(direct),(none),104.0,0.0,96.0
 20251219,session_start,google,organic,104.0,0.0,90.0
@@ -2550,6 +2561,7 @@
 20261121,scroll,google,organic,104.0,0.0,36.0
 20261121,scroll,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,104.0,0.0,39.0
 20261123,user_engagement,google,organic,104.0,0.0,61.0
+20261201,session_start,google,organic,104.0,0.0,90.0
 20251218,user_engagement,(direct),(none),103.0,0.0,81.0
 20251223,first_visit,google,organic,103.0,0.0,103.0
 20260101,page_view,google,cpc,103.0,0.0,100.0
@@ -2672,6 +2684,8 @@
 20261008,scroll,hs-wif-89t-nyk-kwg.wifeed.com.br,referral,101.0,0.0,42.0
 20261031,scroll,(direct),(none),101.0,0.0,57.0
 20261105,first_visit,hs-wif-5bc-87h-xnx.wifeed.com.br,referral,101.0,0.0,101.0
+20261130,first_visit,google,organic,101.0,0.0,101.0
+20261201,user_engagement,(direct),(none),101.0,0.0,80.0
 20251202,user_engagement,google,organic,100.0,0.0,67.0
 20251203,page_view,google,cpc,100.0,0.0,46.0
 20251215,session_start,google,organic,100.0,0.0,95.0
@@ -2898,7 +2912,6 @@
 20261124,user_engagement,(direct),(none),96.0,0.0,76.0
 20261124,user_engagement,google,organic,96.0,0.0,59.0
 20261126,first_visit,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,96.0,0.0,96.0
-20251201,first_visit,google,organic,95.0,0.0,95.0
 20251202,first_visit,google,organic,95.0,0.0,95.0
 20251203,user_engagement,google,organic,95.0,0.0,54.0
 20251206,session_start,(direct),(none),95.0,0.0,91.0
@@ -3119,7 +3132,6 @@
 20261117,first_visit,hs-wif-3l1-02f-46g.wifeed.com.br,referral,91.0,0.0,91.0
 20261121,session_start,(direct),(none),91.0,0.0,87.0
 20261123,first_visit,hs-wif-3l1-02f-46g.wifeed.com.br,referral,91.0,0.0,91.0
-20251201,user_engagement,(direct),(none),90.0,0.0,65.0
 20251211,page_view,google,cpc,90.0,0.0,53.0
 20251212,user_engagement,google,organic,90.0,0.0,59.0
 20260108,page_view,google,cpc,90.0,0.0,87.0
@@ -3386,6 +3398,7 @@
 20261107,page_view,google,organic,86.0,0.0,51.0
 20261110,scroll,(direct),(none),86.0,0.0,24.0
 20261116,first_visit,google,organic,86.0,0.0,86.0
+20261130,scroll,hs-wif-3l1-02f-46g.wifeed.com.br,referral,86.0,0.0,32.0
 20251203,first_visit,google,organic,85.0,0.0,85.0
 20251229,session_start,google,organic,85.0,0.0,81.0
 20260109,page_view,google,cpc,85.0,0.0,64.0
@@ -3497,6 +3510,7 @@
 20261113,session_start,(direct),(none),84.0,0.0,74.0
 20261115,session_start,google,organic,84.0,0.0,72.0
 20261121,page_view,google,organic,84.0,0.0,58.0
+20261201,user_engagement,google,organic,84.0,0.0,49.0
 20251204,first_visit,(direct),(none),83.0,0.0,83.0
 20251207,session_start,(direct),(none),83.0,0.0,75.0
 20251211,user_engagement,google,organic,83.0,0.0,60.0
@@ -4132,6 +4146,7 @@
 20261112,session_start,google,organic,73.0,0.0,60.0
 20261113,scroll,(direct),(none),73.0,0.0,22.0
 20261124,first_visit,google,organic,73.0,0.0,73.0
+20261130,scroll,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,73.0,0.0,27.0
 20251210,first_visit,google,organic,72.0,0.0,72.0
 20251220,first_visit,google,organic,72.0,0.0,72.0
 20251227,page_view,google,cpc,72.0,0.0,69.0
@@ -4181,6 +4196,7 @@
 20261122,page_view,hs-wif-3l1-02f-46g.wifeed.com.br,referral,72.0,0.0,72.0
 20261122,session_start,hs-wif-3l1-02f-46g.wifeed.com.br,referral,72.0,0.0,72.0
 20261128,first_visit,google,organic,72.0,0.0,72.0
+20261201,first_visit,google,organic,72.0,0.0,72.0
 20251217,user_engagement,google,organic,71.0,0.0,52.0
 20251228,user_engagement,(direct),(none),71.0,0.0,59.0
 20260114,page_view,google,cpc,71.0,0.0,71.0
@@ -4346,6 +4362,8 @@
 20261119,scroll,hs-wif-3l1-02f-46g.wifeed.com.br,referral,70.0,0.0,29.0
 20261126,first_visit,google,organic,70.0,0.0,70.0
 20261127,user_engagement,google,organic,70.0,0.0,46.0
+20261130,scroll,(not set),(not set),70.0,0.0,10.0
+20261201,scroll,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,70.0,0.0,29.0
 20251207,session_start,google,organic,69.0,0.0,66.0
 20251208,page_view,google,cpc,69.0,0.0,36.0
 20251212,first_visit,google,organic,69.0,0.0,69.0
@@ -4503,7 +4521,6 @@
 20261104,session_start,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,68.0,0.0,67.0
 20261114,user_engagement,(not set),(not set),68.0,0.0,44.0
 20261115,user_engagement,google,organic,68.0,0.0,42.0
-20251130,session_start,google,cpc,67.0,0.0,62.0
 20251208,user_engagement,(direct),(none),67.0,0.0,56.0
 20251222,scroll,neumarktshopping.com.br,referral,67.0,0.0,11.0
 20251225,page_view,google,cpc,67.0,0.0,62.0
@@ -4679,7 +4696,6 @@
 20261117,scroll,(not set),(not set),66.0,0.0,18.0
 20261121,page_view,(data not available),(data not available),66.0,0.0,41.0
 20261126,scroll,hs-wif-3l1-02f-46g.wifeed.com.br,referral,66.0,0.0,19.0
-20251130,user_engagement,google,organic,65.0,0.0,37.0
 20260103,session_start,google,organic,65.0,0.0,61.0
 20260103,user_engagement,google,organic,65.0,0.0,46.0
 20260104,first_visit,google,organic,65.0,0.0,65.0
@@ -4930,8 +4946,6 @@
 20261109,page_view,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,63.0,0.0,60.0
 20261113,scroll,hs-wif-3l1-02f-46g.wifeed.com.br,referral,63.0,0.0,27.0
 20261118,first_visit,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,63.0,0.0,63.0
-20251130,session_start,google,organic,62.0,0.0,58.0
-20251201,page_view,google,cpc,62.0,0.0,35.0
 20251206,page_view,google,organic,62.0,0.0,39.0
 20251215,page_view,gartenshopping.com.br,referral,62.0,0.0,16.0
 20251223,user_engagement,(direct),(none),62.0,0.0,52.0
@@ -5025,6 +5039,7 @@
 20261107,first_visit,balneariocamboriushopping.com.br,referral,62.0,0.0,62.0
 20261114,first_visit,(direct),(none),62.0,0.0,62.0
 20261119,first_visit,google,organic,62.0,0.0,62.0
+20261201,scroll,hs-wif-3l1-02f-46g.wifeed.com.br,referral,62.0,0.0,24.0
 20251221,user_engagement,google,organic,61.0,0.0,45.0
 20251226,session_start,google,cpc,61.0,0.0,60.0
 20251228,session_start,google,cpc,61.0,0.0,57.0
@@ -5294,7 +5309,6 @@
 20261120,user_engagement,(direct),(none),59.0,0.0,45.0
 20261123,scroll,(data not available),(data not available),59.0,0.0,7.0
 20261123,scroll,hs-wif-3l1-02f-46g.wifeed.com.br,referral,59.0,0.0,24.0
-20251130,first_visit,google,cpc,58.0,0.0,58.0
 20251210,page_view,google,cpc,58.0,0.0,37.0
 20251210,user_engagement,(direct),(none),58.0,0.0,46.0
 20251215,session_start,google,cpc,58.0,0.0,57.0
@@ -5662,7 +5676,6 @@
 20261106,scroll,(direct),(none),55.0,0.0,27.0
 20261117,click,google,organic,55.0,0.0,28.0
 20261127,scroll,(not set),(not set),55.0,0.0,15.0
-20251130,page_view,balneariocamboriushopping.com.br,referral,54.0,0.0,26.0
 20251218,page_view,google,cpc,54.0,0.0,50.0
 20251227,scroll,gartenshopping.com.br,referral,54.0,0.0,9.0
 20260105,page_view,balneariocamboriushopping.com.br,referral,54.0,0.0,25.0
@@ -6079,7 +6092,6 @@
 20261120,first_visit,google,organic,51.0,0.0,50.0
 20261125,first_visit,google,organic,51.0,0.0,51.0
 20261125,scroll,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,51.0,0.0,17.0
-20251130,first_visit,google,organic,50.0,0.0,50.0
 20251212,page_view,balneariocamboriushopping.com.br,referral,50.0,0.0,25.0
 20251216,page_view,google,cpc,50.0,0.0,46.0
 20251217,page_view,google,cpc,50.0,0.0,47.0
@@ -6180,7 +6192,6 @@
 20261110,user_engagement,(not set),(not set),50.0,0.0,38.0
 20261120,user_engagement,(not set),(not set),50.0,0.0,31.0
 20261122,user_engagement,(not set),(not set),50.0,0.0,33.0
-20251201,page_view,balneariocamboriushopping.com.br,referral,49.0,0.0,25.0
 20251202,first_visit,google,cpc,49.0,0.0,49.0
 20251205,session_start,google,cpc,49.0,0.0,47.0
 20251207,user_engagement,google,organic,49.0,0.0,32.0
@@ -6612,6 +6623,7 @@
 20261117,user_engagement,(not set),(not set),46.0,0.0,32.0
 20261124,scroll,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,46.0,0.0,14.0
 20261127,scroll,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,46.0,0.0,20.0
+20261201,scroll,(not set),(not set),46.0,0.0,18.0
 20251207,first_visit,google,cpc,45.0,0.0,45.0
 20251209,session_start,google,cpc,45.0,0.0,44.0
 20251215,scroll,sfmc,email,45.0,0.0,19.0
@@ -6749,6 +6761,7 @@
 20261121,user_engagement,(direct),(none),45.0,0.0,36.0
 20261127,page_view,balneariocamboriushopping.com.br,referral,45.0,0.0,26.0
 20261129,scroll,(not set),(not set),45.0,0.0,15.0
+20261201,user_engagement,(not set),(not set),45.0,0.0,31.0
 20251208,page_view,continenteshopping.com.br,referral,44.0,0.0,23.0
 20251210,scroll,balneariocamboriushopping.com.br,referral,44.0,0.0,8.0
 20251215,scroll,continenteshopping.com.br,referral,44.0,0.0,10.0
@@ -6877,7 +6890,6 @@
 20261117,page_view,sfmc,email,44.0,0.0,35.0
 20261117,scroll,bing,organic,44.0,0.0,9.0
 20261122,download_intention,google,cpc,44.0,0.0,13.0
-20251130,page_view,continenteshopping.com.br,referral,43.0,0.0,21.0
 20251203,first_visit,google,cpc,43.0,0.0,43.0
 20251204,scroll,gartenshopping.com.br,referral,43.0,0.0,4.0
 20251211,user_engagement,(direct),(none),43.0,0.0,36.0
@@ -7011,6 +7023,7 @@
 20261118,click,(direct),(none),43.0,0.0,35.0
 20261121,user_engagement,google,organic,43.0,0.0,32.0
 20261122,click,google,cpc,43.0,0.0,15.0
+20261130,user_engagement,(not set),(not set),43.0,0.0,26.0
 20251205,first_visit,google,cpc,42.0,0.0,42.0
 20251206,session_start,google,organic,42.0,0.0,40.0
 20251209,first_visit,google,cpc,42.0,0.0,42.0
@@ -7291,7 +7304,6 @@
 20261104,page_view,balneariocamboriushopping.com.br,referral,41.0,0.0,23.0
 20261121,session_start,(data not available),(data not available),41.0,0.0,41.0
 20261125,scroll,(not set),(not set),41.0,0.0,10.0
-20251130,RD Popup e WhatsApp,google,cpc,40.0,0.0,38.0
 20251208,scroll,continenteshopping.com.br,referral,40.0,0.0,9.0
 20251212,user_engagement,(direct),(none),40.0,0.0,35.0
 20251217,page_view,continenteshopping.com.br,referral,40.0,0.0,18.0
@@ -7803,7 +7815,7 @@
 20261113,user_engagement,(direct),(none),37.0,0.0,26.0
 20261117,page_view,continenteshopping.com.br,referral,37.0,0.0,30.0
 20261126,scroll,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,37.0,0.0,14.0
-20251130,page_view,nacoesshopping.com.br,referral,36.0,0.0,19.0
+20261130,page_view,balneariocamboriushopping.com.br,referral,37.0,0.0,29.0
 20251208,session_start,google,cpc,36.0,0.0,36.0
 20251210,scroll,continenteshopping.com.br,referral,36.0,0.0,8.0
 20251211,page_view,balneariocamboriushopping.com.br,referral,36.0,0.0,18.0
@@ -7960,8 +7972,7 @@
 20261124,page_view,sfmc,email,36.0,0.0,33.0
 20261125,user_engagement,(not set),(not set),36.0,0.0,22.0
 20261129,session_start,balneariocamboriushopping.com.br,referral,36.0,0.0,35.0
-20251201,scroll,nacoesshopping.com.br,referral,35.0,0.0,9.0
-20251201,session_start,google,cpc,35.0,0.0,35.0
+20261130,click,google,organic,36.0,0.0,27.0
 20251219,page_view,continenteshopping.com.br,referral,35.0,0.0,25.0
 20251221,scroll,sfmc,email,35.0,0.0,14.0
 20251224,user_engagement,google,cpc,35.0,0.0,19.0
@@ -8086,7 +8097,6 @@
 20261124,user_engagement,(not set),(not set),35.0,0.0,23.0
 20261126,scroll,(not set),(not set),35.0,0.0,10.0
 20261127,user_engagement,(not set),(not set),35.0,0.0,27.0
-20251201,scroll,balneariocamboriushopping.com.br,referral,34.0,0.0,10.0
 20251206,first_visit,google,organic,34.0,0.0,34.0
 20251210,first_visit,google,cpc,34.0,0.0,34.0
 20251221,page_view,continenteshopping.com.br,referral,34.0,0.0,22.0
@@ -8244,7 +8254,6 @@
 20261116,page_view,balneariocamboriushopping.com.br,referral,34.0,0.0,27.0
 20261117,scroll,l.instagram.com,referral,34.0,0.0,11.0
 20261123,user_engagement,(not set),(not set),34.0,0.0,23.0
-20251201,first_visit,google,cpc,33.0,0.0,33.0
 20251209,page_view,continenteshopping.com.br,referral,33.0,0.0,18.0
 20251212,RD Popup e WhatsApp,google,cpc,33.0,0.0,24.0
 20251215,page_view,sfmc,email,33.0,0.0,27.0
@@ -8421,8 +8430,6 @@
 20261121,scroll,sfmc,email,33.0,0.0,15.0
 20261122,page_view,balneariocamboriushopping.com.br,referral,33.0,0.0,29.0
 20261123,scroll,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,33.0,0.0,14.0
-20251130,scroll,balneariocamboriushopping.com.br,referral,32.0,0.0,10.0
-20251130,scroll,google,cpc,32.0,0.0,9.0
 20251207,page_view,continenteshopping.com.br,referral,32.0,0.0,21.0
 20251209,scroll,sfmc,email,32.0,0.0,12.0
 20251211,RD Popup e WhatsApp,google,cpc,32.0,0.0,30.0
@@ -8806,8 +8813,7 @@
 20261125,scroll,sfmc,email,31.0,0.0,18.0
 20261126,page_view,continenteshopping.com.br,referral,31.0,0.0,18.0
 20261126,scroll,bing,organic,31.0,0.0,5.0
-20251130,click,(direct),(none),30.0,0.0,18.0
-20251130,user_engagement,google,cpc,30.0,0.0,27.0
+20261130,session_start,balneariocamboriushopping.com.br,referral,31.0,0.0,29.0
 20251209,scroll,continenteshopping.com.br,referral,30.0,0.0,8.0
 20251215,page_view,nacoesshopping.com.br,referral,30.0,0.0,20.0
 20251216,scroll,sfmc,email,30.0,0.0,14.0
@@ -9009,7 +9015,6 @@
 20261123,page_view,sfmc,email,30.0,0.0,28.0
 20261123,session_start,sfmc,email,30.0,0.0,28.0
 20261127,session_start,balneariocamboriushopping.com.br,referral,30.0,0.0,26.0
-20251201,scroll,continenteshopping.com.br,referral,29.0,0.0,8.0
 20251205,RD Popup e WhatsApp,google,cpc,29.0,0.0,28.0
 20251208,RD Popup e WhatsApp,google,cpc,29.0,0.0,25.0
 20251208,scroll,nacoesshopping.com.br,referral,29.0,0.0,5.0
@@ -9244,7 +9249,6 @@
 20261119,scroll,(not set),(not set),29.0,0.0,7.0
 20261122,session_start,balneariocamboriushopping.com.br,referral,29.0,0.0,29.0
 20261123,click,google,organic,29.0,0.0,21.0
-20251201,page_view,nacoesshopping.com.br,referral,28.0,0.0,14.0
 20251202,page_view,continenteshopping.com.br,referral,28.0,0.0,14.0
 20251209,RD Popup e WhatsApp,google,cpc,28.0,0.0,27.0
 20251210,scroll,sfmc,email,28.0,0.0,11.0
@@ -9476,9 +9480,8 @@
 20261128,session_start,balneariocamboriushopping.com.br,referral,28.0,0.0,27.0
 20261129,page_view,sfmc,email,28.0,0.0,20.0
 20261129,scroll,sfmc,email,28.0,0.0,11.0
-20251130,page_view,gartenshopping.com.br,referral,27.0,0.0,11.0
-20251201,scroll,gartenshopping.com.br,referral,27.0,0.0,3.0
-20251201,session_start,balneariocamboriushopping.com.br,referral,27.0,0.0,25.0
+20261130,scroll,sfmc,email,28.0,0.0,13.0
+20261201,scroll,sfmc,email,28.0,0.0,12.0
 20251202,scroll,adds-ears-additionally-ribbon.trycloudflare.com,referral,27.0,0.0,2.0
 20251202,user_engagement,balneariocamboriushopping.com.br,referral,27.0,0.0,15.0
 20251204,user_engagement,gartenshopping.com.br,referral,27.0,0.0,8.0
@@ -9722,8 +9725,6 @@
 20261127,click,google,organic,27.0,0.0,19.0
 20261128,generate_lead,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,27.0,0.0,20.0
 20261129,session_start,sfmc,email,27.0,0.0,20.0
-20251130,session_start,balneariocamboriushopping.com.br,referral,26.0,0.0,26.0
-20251201,page_view,continenteshopping.com.br,referral,26.0,0.0,16.0
 20251202,user_engagement,nacoesshopping.com.br,referral,26.0,0.0,10.0
 20251203,user_engagement,google,cpc,26.0,0.0,21.0
 20251208,page_view,balneariocamboriushopping.com.br,referral,26.0,0.0,15.0
@@ -9987,9 +9988,7 @@
 20261122,page_view,sfmc,email,26.0,0.0,23.0
 20261122,session_start,sfmc,email,26.0,0.0,23.0
 20261128,first_visit,balneariocamboriushopping.com.br,referral,26.0,0.0,25.0
-20251130,first_visit,balneariocamboriushopping.com.br,referral,25.0,0.0,25.0
-20251130,scroll,ig,social,25.0,0.0,6.0
-20251130,scroll,nacoesshopping.com.br,referral,25.0,0.0,7.0
+20261130,page_view,(not set),(not set),26.0,0.0,9.0
 20251202,session_start,balneariocamboriushopping.com.br,referral,25.0,0.0,23.0
 20251204,page_view,balneariocamboriushopping.com.br,referral,25.0,0.0,11.0
 20251206,page_view,gartenshopping.com.br,referral,25.0,0.0,12.0
@@ -10239,7 +10238,7 @@
 20261122,first_visit,balneariocamboriushopping.com.br,referral,25.0,0.0,25.0
 20261122,scroll,continenteshopping.com.br,referral,25.0,0.0,1.0
 20261128,page_view,continenteshopping.com.br,referral,25.0,0.0,20.0
-20251201,first_visit,balneariocamboriushopping.com.br,referral,24.0,0.0,24.0
+20261130,first_visit,balneariocamboriushopping.com.br,referral,25.0,0.0,25.0
 20251202,user_engagement,google,cpc,24.0,0.0,24.0
 20251203,page_view,continenteshopping.com.br,referral,24.0,0.0,13.0
 20251205,page_view,balneariocamboriushopping.com.br,referral,24.0,0.0,14.0
@@ -10533,7 +10532,7 @@
 20261121,session_start,sfmc,email,24.0,0.0,22.0
 20261122,click,google,organic,24.0,0.0,17.0
 20261127,first_visit,balneariocamboriushopping.com.br,referral,24.0,0.0,23.0
-20251130,session_start,continenteshopping.com.br,referral,23.0,0.0,21.0
+20261130,page_view,sfmc,email,24.0,0.0,20.0
 20251203,click,google,organic,23.0,0.0,15.0
 20251203,scroll,adds-ears-additionally-ribbon.trycloudflare.com,referral,23.0,0.0,2.0
 20251204,RD Popup e WhatsApp,google,cpc,23.0,0.0,21.0
@@ -10847,7 +10846,7 @@
 20261126,page_view,(not set),(not set),23.0,0.0,15.0
 20261129,click,google,organic,23.0,0.0,18.0
 20261129,page_view,(not set),(not set),23.0,0.0,12.0
-20251130,click,google,organic,22.0,0.0,12.0
+20261130,session_start,sfmc,email,23.0,0.0,20.0
 20251202,first_visit,balneariocamboriushopping.com.br,referral,22.0,0.0,22.0
 20251204,page_view,neumarktshopping.com.br,referral,22.0,0.0,9.0
 20251205,scroll,neumarktshopping.com.br,referral,22.0,0.0,4.0
@@ -11160,10 +11159,8 @@
 20261128,page_view,sfmc,email,22.0,0.0,14.0
 20261128,session_start,continenteshopping.com.br,referral,22.0,0.0,21.0
 20261129,page_view,nacoesshopping.com.br,referral,22.0,0.0,18.0
-20251130,scroll,gartenshopping.com.br,referral,21.0,0.0,5.0
-20251130,session_start,nacoesshopping.com.br,referral,21.0,0.0,19.0
-20251201,page_view,neumarktshopping.com.br,referral,21.0,0.0,13.0
-20251201,scroll,neumarktshopping.com.br,referral,21.0,0.0,4.0
+20261201,page_view,(not set),(not set),22.0,0.0,17.0
+20261201,page_view,balneariocamboriushopping.com.br,referral,22.0,0.0,18.0
 20251203,scroll,nacoesshopping.com.br,referral,21.0,0.0,2.0
 20251203,scroll,neumarktshopping.com.br,referral,21.0,0.0,4.0
 20251207,session_start,continenteshopping.com.br,referral,21.0,0.0,21.0
@@ -11535,7 +11532,7 @@
 20261128,first_visit,continenteshopping.com.br,referral,21.0,0.0,20.0
 20261128,scroll,sfmc,email,21.0,0.0,9.0
 20261128,session_start,sfmc,email,21.0,0.0,14.0
-20251201,RD Popup e WhatsApp,google,cpc,20.0,0.0,18.0
+20261201,page_view,sfmc,email,21.0,0.0,15.0
 20251204,click,google,organic,20.0,0.0,16.0
 20251205,user_engagement,google,cpc,20.0,0.0,18.0
 20251206,scroll,gartenshopping.com.br,referral,20.0,0.0,4.0
@@ -11928,10 +11925,6 @@
 20261128,user_engagement,hs-wif-3l1-02f-46g.wifeed.com.br,referral,20.0,0.0,14.0
 20261129,session_start,nacoesshopping.com.br,referral,20.0,0.0,18.0
 20261129,user_engagement,balneariocamboriushopping.com.br,referral,20.0,0.0,12.0
-20251130,first_visit,continenteshopping.com.br,referral,19.0,0.0,19.0
-20251130,page_view,blumenaunorteshopping.com.br,referral,19.0,0.0,9.0
-20251130,scroll,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,19.0,0.0,7.0
-20251201,page_view,gartenshopping.com.br,referral,19.0,0.0,6.0
 20251202,scroll,continenteshopping.com.br,referral,19.0,0.0,5.0
 20251204,scroll,help.incuca.net,referral,19.0,0.0,1.0
 20251205,page_view,gartenshopping.com.br,referral,19.0,0.0,10.0
@@ -12316,11 +12309,7 @@
 20261124,session_start,balneariocamboriushopping.com.br,referral,19.0,0.0,18.0
 20261126,page_view,bing,organic,19.0,0.0,6.0
 20261127,session_start,continenteshopping.com.br,referral,19.0,0.0,18.0
-20251130,page_view,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,18.0,0.0,15.0
-20251130,user_engagement,balneariocamboriushopping.com.br,referral,18.0,0.0,15.0
-20251201,click,(direct),(none),18.0,0.0,17.0
-20251201,session_start,continenteshopping.com.br,referral,18.0,0.0,16.0
-20251201,user_engagement,balneariocamboriushopping.com.br,referral,18.0,0.0,11.0
+20261201,session_start,balneariocamboriushopping.com.br,referral,19.0,0.0,18.0
 20251202,session_start,nacoesshopping.com.br,referral,18.0,0.0,15.0
 20251203,scroll,balneariocamboriushopping.com.br,referral,18.0,0.0,7.0
 20251205,page_view,nacoesshopping.com.br,referral,18.0,0.0,8.0
@@ -12763,8 +12752,7 @@
 20261126,user_engagement,bing,organic,18.0,0.0,6.0
 20261127,first_visit,continenteshopping.com.br,referral,18.0,0.0,17.0
 20261129,first_visit,nacoesshopping.com.br,referral,18.0,0.0,16.0
-20251130,first_visit,nacoesshopping.com.br,referral,17.0,0.0,17.0
-20251130,session_start,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,17.0,0.0,15.0
+20261201,first_visit,balneariocamboriushopping.com.br,referral,18.0,0.0,18.0
 20251202,page_view,neumarktshopping.com.br,referral,17.0,0.0,9.0
 20251203,session_start,balneariocamboriushopping.com.br,referral,17.0,0.0,16.0
 20251208,page_view,blumenaunorteshopping.com.br,referral,17.0,0.0,8.0
@@ -13234,11 +13222,8 @@
 20261127,user_engagement,balneariocamboriushopping.com.br,referral,17.0,0.0,5.0
 20261128,user_engagement,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,17.0,0.0,12.0
 20261129,generate_lead,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,17.0,0.0,16.0
-20251130,RD Popup e WhatsApp,balneariocamboriushopping.com.br,referral,16.0,0.0,15.0
-20251130,scroll,continenteshopping.com.br,referral,16.0,0.0,4.0
-20251201,page_view,fb,paid,16.0,0.0,15.0
-20251201,session_start,fb,paid,16.0,0.0,16.0
-20251201,user_engagement,gartenshopping.com.br,referral,16.0,0.0,6.0
+20261201,scroll,lp.ailos.coop.br,referral,17.0,0.0,4.0
+20261201,session_start,sfmc,email,17.0,0.0,15.0
 20251202,page_view,gartenshopping.com.br,referral,16.0,0.0,10.0
 20251203,page_view,nacoesshopping.com.br,referral,16.0,0.0,7.0
 20251204,page_view,nacoesshopping.com.br,referral,16.0,0.0,11.0
@@ -13750,11 +13735,9 @@
 20261124,session_start,nacoesshopping.com.br,referral,16.0,0.0,15.0
 20261125,scroll,bing,organic,16.0,0.0,4.0
 20261127,user_engagement,hs-wif-3l1-02f-46g.wifeed.com.br,referral,16.0,0.0,9.0
-20251130,page_view,ig,social,15.0,0.0,8.0
-20251201,click,google,organic,15.0,0.0,13.0
-20251201,first_visit,continenteshopping.com.br,referral,15.0,0.0,15.0
-20251201,first_visit,fb,paid,15.0,0.0,15.0
-20251201,page_view,l.instagram.com,referral,15.0,0.0,14.0
+20261130,first_visit,sfmc,email,16.0,0.0,16.0
+20261201,page_view,continenteshopping.com.br,referral,16.0,0.0,14.0
+20261201,scroll,balneariocamboriushopping.com.br,referral,16.0,0.0,5.0
 20251202,RD Popup e WhatsApp,balneariocamboriushopping.com.br,referral,15.0,0.0,9.0
 20251202,click,google,organic,15.0,0.0,12.0
 20251203,page_view,fb,paid,15.0,0.0,13.0
@@ -14318,16 +14301,8 @@
 20261127,page_view,sfmc,email,15.0,0.0,13.0
 20261129,first_visit,sfmc,email,15.0,0.0,15.0
 20261129,generate_lead,hs-wif-3l1-02f-46g.wifeed.com.br,referral,15.0,0.0,13.0
-20251130,first_visit,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,14.0,0.0,14.0
-20251201,first_visit,l.instagram.com,referral,14.0,0.0,14.0
-20251201,first_visit,nacoesshopping.com.br,referral,14.0,0.0,14.0
-20251201,page_view,blumenaunorteshopping.com.br,referral,14.0,0.0,8.0
-20251201,scroll,br.search.yahoo.com,referral,14.0,0.0,3.0
-20251201,session_start,l.instagram.com,referral,14.0,0.0,14.0
-20251201,session_start,nacoesshopping.com.br,referral,14.0,0.0,14.0
-20251201,session_start,neumarktshopping.com.br,referral,14.0,0.0,13.0
-20251201,user_engagement,google,cpc,14.0,0.0,14.0
-20251201,user_engagement,nacoesshopping.com.br,referral,14.0,0.0,10.0
+20261130,page_view,continenteshopping.com.br,referral,15.0,0.0,13.0
+20261130,scroll,continenteshopping.com.br,referral,15.0,0.0,4.0
 20251202,first_visit,continenteshopping.com.br,referral,14.0,0.0,14.0
 20251202,scroll,neumarktshopping.com.br,referral,14.0,0.0,4.0
 20251202,session_start,continenteshopping.com.br,referral,14.0,0.0,14.0
@@ -14932,9 +14907,12 @@
 20261128,click,google,organic,14.0,0.0,13.0
 20261129,page_view,continenteshopping.com.br,referral,14.0,0.0,12.0
 20261129,session_start,continenteshopping.com.br,referral,14.0,0.0,12.0
-20251130,scroll,neumarktshopping.com.br,referral,13.0,0.0,3.0
-20251201,page_view,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,13.0,0.0,11.0
-20251201,session_start,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,13.0,0.0,11.0
+20261130,generate_lead,hs-wif-3l1-02f-46g.wifeed.com.br,referral,14.0,0.0,8.0
+20261130,scroll,balneariocamboriushopping.com.br,referral,14.0,0.0,4.0
+20261130,scroll,bing,organic,14.0,0.0,2.0
+20261201,click,google,organic,14.0,0.0,12.0
+20261201,page_view,lp.ailos.coop.br,referral,14.0,0.0,7.0
+20261201,session_start,continenteshopping.com.br,referral,14.0,0.0,14.0
 20251203,click,(direct),(none),13.0,0.0,12.0
 20251203,first_visit,balneariocamboriushopping.com.br,referral,13.0,0.0,13.0
 20251203,first_visit,fb,paid,13.0,0.0,13.0
@@ -15627,12 +15605,9 @@
 20261127,page_view,(not set),(not set),13.0,0.0,13.0
 20261127,page_view,gartenshopping.com.br,referral,13.0,0.0,10.0
 20261129,scroll,chatgpt.com,ai-assistant,13.0,0.0,2.0
-20251130,RD Popup e WhatsApp,continenteshopping.com.br,referral,12.0,0.0,12.0
-20251130,first_visit,ig,paid,12.0,0.0,12.0
-20251130,page_view,ig,paid,12.0,0.0,12.0
-20251130,page_view,neumarktshopping.com.br,referral,12.0,0.0,7.0
-20251130,session_start,ig,paid,12.0,0.0,12.0
-20251201,RD Popup e WhatsApp,balneariocamboriushopping.com.br,referral,12.0,0.0,12.0
+20261130,session_start,continenteshopping.com.br,referral,13.0,0.0,13.0
+20261130,user_engagement,sfmc,email,13.0,0.0,11.0
+20261201,first_visit,continenteshopping.com.br,referral,13.0,0.0,13.0
 20251202,first_visit,nacoesshopping.com.br,referral,12.0,0.0,12.0
 20251202,page_view,fb,paid,12.0,0.0,11.0
 20251202,scroll,bing,organic,12.0,0.0,4.0
@@ -16357,14 +16332,9 @@
 20261128,generate_lead,hs-wif-3l1-02f-46g.wifeed.com.br,referral,12.0,0.0,11.0
 20261128,session_start,gartenshopping.com.br,referral,12.0,0.0,10.0
 20261129,first_visit,continenteshopping.com.br,referral,12.0,0.0,12.0
-20251130,session_start,gartenshopping.com.br,referral,11.0,0.0,10.0
-20251130,user_engagement,gartenshopping.com.br,referral,11.0,0.0,7.0
-20251130,user_engagement,nacoesshopping.com.br,referral,11.0,0.0,7.0
-20251201,first_visit,neumarktshopping.com.br,referral,11.0,0.0,11.0
-20251201,scroll,bing,organic,11.0,0.0,5.0
-20251201,scroll,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,11.0,0.0,5.0
-20251201,user_engagement,continenteshopping.com.br,referral,11.0,0.0,9.0
-20251201,user_engagement,neumarktshopping.com.br,referral,11.0,0.0,8.0
+20261130,click,(not set),(not set),12.0,0.0,5.0
+20261130,page_view,gartenshopping.com.br,referral,12.0,0.0,11.0
+20261201,user_engagement,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,12.0,0.0,9.0
 20251202,first_visit,fb,paid,11.0,0.0,11.0
 20251202,page_view,adds-ears-additionally-ribbon.trycloudflare.com,referral,11.0,0.0,1.0
 20251202,session_start,fb,paid,11.0,0.0,11.0
@@ -17255,9 +17225,16 @@
 20261129,first_visit,neumarktshopping.com.br,referral,11.0,0.0,11.0
 20261129,page_view,neumarktshopping.com.br,referral,11.0,0.0,11.0
 20261129,session_start,neumarktshopping.com.br,referral,11.0,0.0,11.0
-20251130,session_start,blumenaunorteshopping.com.br,referral,10.0,0.0,9.0
-20251201,page_view,bing,organic,10.0,0.0,5.0
-20251201,page_view,help.incuca.net,referral,10.0,0.0,1.0
+20261130,click,(direct),(none),11.0,0.0,9.0
+20261130,first_visit,continenteshopping.com.br,referral,11.0,0.0,11.0
+20261130,first_visit,gartenshopping.com.br,referral,11.0,0.0,11.0
+20261130,page_view,bing,organic,11.0,0.0,4.0
+20261130,session_start,gartenshopping.com.br,referral,11.0,0.0,11.0
+20261201,first_visit,nacoesshopping.com.br,referral,11.0,0.0,11.0
+20261201,first_visit,sfmc,email,11.0,0.0,11.0
+20261201,page_view,nacoesshopping.com.br,referral,11.0,0.0,11.0
+20261201,session_start,nacoesshopping.com.br,referral,11.0,0.0,11.0
+20261201,user_engagement,lp.ailos.coop.br,referral,11.0,0.0,5.0
 20251202,RD Popup e WhatsApp,continenteshopping.com.br,referral,10.0,0.0,9.0
 20251202,first_visit,gartenshopping.com.br,referral,10.0,0.0,10.0
 20251202,page_view,l.instagram.com,referral,10.0,0.0,9.0
@@ -18235,16 +18212,14 @@
 20261129,first_visit,gartenshopping.com.br,referral,10.0,0.0,10.0
 20261129,page_view,gartenshopping.com.br,referral,10.0,0.0,10.0
 20261129,session_start,gartenshopping.com.br,referral,10.0,0.0,10.0
-20251130,click,google,cpc,9.0,0.0,4.0
-20251130,first_visit,blumenaunorteshopping.com.br,referral,9.0,0.0,9.0
-20251130,first_visit,fb,paid,9.0,0.0,9.0
-20251130,first_visit,gartenshopping.com.br,referral,9.0,0.0,9.0
-20251130,page_view,fb,paid,9.0,0.0,9.0
-20251130,session_start,fb,paid,9.0,0.0,9.0
-20251130,session_start,neumarktshopping.com.br,referral,9.0,0.0,7.0
-20251201,session_start,blumenaunorteshopping.com.br,referral,9.0,0.0,8.0
-20251201,user_engagement,bing,organic,9.0,0.0,5.0
-20251201,user_engagement,help.incuca.net,referral,9.0,0.0,1.0
+20261130,generate_lead,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,10.0,0.0,9.0
+20261130,user_engagement,bing,organic,10.0,0.0,3.0
+20261201,generate_lead,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,10.0,0.0,6.0
+20261201,page_view,gartenshopping.com.br,referral,10.0,0.0,10.0
+20261201,page_view,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,10.0,0.0,10.0
+20261201,scroll,linkedin.com,referral,10.0,0.0,1.0
+20261201,session_start,gartenshopping.com.br,referral,10.0,0.0,10.0
+20261201,session_start,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,10.0,0.0,10.0
 20251202,first_visit,l.instagram.com,referral,9.0,0.0,9.0
 20251202,page_view,facebook,cpm,9.0,0.0,5.0
 20251202,session_start,l.instagram.com,referral,9.0,0.0,9.0
@@ -19239,17 +19214,11 @@
 20261127,first_visit,gartenshopping.com.br,referral,9.0,0.0,9.0
 20261129,page_view,blumenaunorteshopping.com.br,referral,9.0,0.0,9.0
 20261129,session_start,blumenaunorteshopping.com.br,referral,9.0,0.0,9.0
-20251130,RD Popup e WhatsApp,(direct),(none),8.0,0.0,7.0
-20251130,RD Popup e WhatsApp,nacoesshopping.com.br,referral,8.0,0.0,8.0
-20251130,first_visit,ig,social,8.0,0.0,8.0
-20251130,page_view,facebook,cpm,8.0,0.0,4.0
-20251130,scroll,linkedin.com,referral,8.0,0.0,1.0
-20251130,session_start,ig,social,8.0,0.0,8.0
-20251130,user_engagement,continenteshopping.com.br,referral,8.0,0.0,8.0
-20251201,first_visit,blumenaunorteshopping.com.br,referral,8.0,0.0,8.0
-20251201,scroll,gemini.google.com,referral,8.0,0.0,1.0
-20251201,scroll,google,cpc,8.0,0.0,3.0
-20251201,scroll,l.instagram.com,referral,8.0,0.0,3.0
+20261130,page_view,neumarktshopping.com.br,referral,9.0,0.0,8.0
+20261130,user_engagement,continenteshopping.com.br,referral,9.0,0.0,7.0
+20261130,user_engagement,hs-wif-3l1-02f-46g.wifeed.com.br,referral,9.0,0.0,3.0
+20261201,generate_lead,hs-wif-3l1-02f-46g.wifeed.com.br,referral,9.0,0.0,7.0
+20261201,user_engagement,sfmc,email,9.0,0.0,7.0
 20251202,page_view,blumenaunorteshopping.com.br,referral,8.0,0.0,5.0
 20251202,user_engagement,gartenshopping.com.br,referral,8.0,0.0,7.0
 20251202,user_engagement,neumarktshopping.com.br,referral,8.0,0.0,6.0
@@ -20436,13 +20405,15 @@
 20261129,first_visit,blumenaunorteshopping.com.br,referral,8.0,0.0,8.0
 20261129,scroll,continenteshopping.com.br,referral,8.0,0.0,1.0
 20261129,user_engagement,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,8.0,0.0,6.0
-20251130,RD Popup e WhatsApp,gartenshopping.com.br,referral,7.0,0.0,5.0
-20251130,first_visit,neumarktshopping.com.br,referral,7.0,0.0,7.0
-20251130,scroll,chatgpt.com,(not set),7.0,0.0,1.0
-20251201,RD Popup e WhatsApp,(direct),(none),7.0,0.0,5.0
-20251201,first_visit,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,7.0,0.0,7.0
-20251201,scroll,ig,social,7.0,0.0,2.0
-20251201,user_engagement,adds-ears-additionally-ribbon.trycloudflare.com,referral,7.0,0.0,2.0
+20261130,session_start,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,8.0,0.0,7.0
+20261130,session_start,neumarktshopping.com.br,referral,8.0,0.0,8.0
+20261130,user_engagement,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,8.0,0.0,8.0
+20261201,page_view,neumarktshopping.com.br,referral,8.0,0.0,7.0
+20261201,scroll,bing,organic,8.0,0.0,1.0
+20261201,scroll,br.search.yahoo.com,referral,8.0,0.0,1.0
+20261201,scroll,google,demandgen,8.0,0.0,2.0
+20261201,session_start,lp.ailos.coop.br,referral,8.0,0.0,7.0
+20261201,session_start,neumarktshopping.com.br,referral,8.0,0.0,7.0
 20251202,click,(direct),(none),7.0,0.0,6.0
 20251202,page_view,bing,organic,7.0,0.0,6.0
 20251202,session_start,bing,organic,7.0,0.0,6.0
@@ -21680,19 +21651,16 @@
 20261128,session_start,neumarktshopping.com.br,referral,7.0,0.0,7.0
 20261128,user_engagement,sfmc,email,7.0,0.0,7.0
 20261129,click,(not set),(not set),7.0,0.0,6.0
-20251130,RD Popup e WhatsApp,blumenaunorteshopping.com.br,referral,6.0,0.0,3.0
-20251130,scroll,(not set),(not set),6.0,0.0,1.0
-20251130,scroll,facebook,cpm,6.0,0.0,2.0
-20251130,user_engagement,blumenaunorteshopping.com.br,referral,6.0,0.0,4.0
-20251201,RD Popup e WhatsApp,google,organic,6.0,0.0,5.0
-20251201,first_visit,gartenshopping.com.br,referral,6.0,0.0,6.0
-20251201,page_view,adds-ears-additionally-ribbon.trycloudflare.com,referral,6.0,0.0,2.0
-20251201,page_view,br.search.yahoo.com,referral,6.0,0.0,3.0
-20251201,page_view,facebook,cpm,6.0,0.0,3.0
-20251201,scroll,chatgpt.com,(not set),6.0,0.0,1.0
-20251201,session_start,bing,organic,6.0,0.0,5.0
-20251201,session_start,gartenshopping.com.br,referral,6.0,0.0,6.0
-20251201,user_engagement,br.search.yahoo.com,referral,6.0,0.0,3.0
+20261130,first_visit,neumarktshopping.com.br,referral,7.0,0.0,7.0
+20261130,page_view,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,7.0,0.0,7.0
+20261130,scroll,blumenaunorteshopping.com.br,referral,7.0,0.0,1.0
+20261130,user_engagement,gartenshopping.com.br,referral,7.0,0.0,4.0
+20261201,first_visit,gartenshopping.com.br,referral,7.0,0.0,7.0
+20261201,first_visit,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,7.0,0.0,7.0
+20261201,first_visit,lp.ailos.coop.br,referral,7.0,0.0,7.0
+20261201,first_visit,neumarktshopping.com.br,referral,7.0,0.0,7.0
+20261201,scroll,continenteshopping.com.br,referral,7.0,0.0,1.0
+20261201,user_engagement,hs-wif-3l1-02f-46g.wifeed.com.br,referral,7.0,0.0,4.0
 20251202,click,balneariocamboriushopping.com.br,referral,6.0,0.0,3.0
 20251202,first_visit,neumarktshopping.com.br,referral,6.0,0.0,6.0
 20251202,session_start,facebook,cpm,6.0,0.0,5.0
@@ -23152,15 +23120,16 @@
 20261129,scroll,linktr.ee,referral,6.0,0.0,1.0
 20261129,user_engagement,continenteshopping.com.br,referral,6.0,0.0,3.0
 20261129,user_engagement,nacoesshopping.com.br,referral,6.0,0.0,3.0
-20251130,click,balneariocamboriushopping.com.br,referral,5.0,0.0,4.0
-20251130,click,ig,social,5.0,0.0,3.0
-20251130,page_view,display,cpm,5.0,0.0,3.0
-20251201,RD Popup e WhatsApp,blumenaunorteshopping.com.br,referral,5.0,0.0,5.0
-20251201,RD Popup e WhatsApp,continenteshopping.com.br,referral,5.0,0.0,5.0
-20251201,RD Popup e WhatsApp,nacoesshopping.com.br,referral,5.0,0.0,5.0
-20251201,first_visit,bing,organic,5.0,0.0,5.0
-20251201,page_view,chatgpt.com,referral,5.0,0.0,2.0
-20251201,page_view,ig,social,5.0,0.0,3.0
+20261130,first_visit,nacoesshopping.com.br,referral,6.0,0.0,6.0
+20261130,page_view,blumenaunorteshopping.com.br,referral,6.0,0.0,4.0
+20261130,page_view,chatgpt.com,ai-assistant,6.0,0.0,4.0
+20261130,page_view,nacoesshopping.com.br,referral,6.0,0.0,6.0
+20261130,scroll,chatgpt.com,ai-assistant,6.0,0.0,2.0
+20261130,session_start,bing,organic,6.0,0.0,4.0
+20261130,session_start,nacoesshopping.com.br,referral,6.0,0.0,6.0
+20261201,page_view,bing,organic,6.0,0.0,4.0
+20261201,scroll,gartenshopping.com.br,referral,6.0,0.0,2.0
+20261201,scroll,neumarktshopping.com.br,referral,6.0,0.0,2.0
 20251202,RD Popup e WhatsApp,google,organic,5.0,0.0,5.0
 20251202,RD Popup e WhatsApp,nacoesshopping.com.br,referral,5.0,0.0,4.0
 20251202,file_download,nacoesshopping.com.br,referral,5.0,0.0,1.0
@@ -24678,18 +24647,11 @@
 20261128,session_start,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,5.0,0.0,4.0
 20261128,user_engagement,balneariocamboriushopping.com.br,referral,5.0,0.0,4.0
 20261128,user_engagement,gartenshopping.com.br,referral,5.0,0.0,3.0
-20251130,click,continenteshopping.com.br,referral,4.0,0.0,1.0
-20251130,click,neumarktshopping.com.br,referral,4.0,0.0,3.0
-20251130,first_visit,facebook,cpm,4.0,0.0,4.0
-20251130,session_start,facebook,cpm,4.0,0.0,4.0
-20251130,user_engagement,neumarktshopping.com.br,referral,4.0,0.0,4.0
-20251201,page_view,chatgpt.com,(not set),4.0,0.0,1.0
-20251201,page_view,gemini.google.com,referral,4.0,0.0,1.0
-20251201,scroll,brc-excel.officeapps.live.com,referral,4.0,0.0,1.0
-20251201,scroll,fb,paid,4.0,0.0,1.0
-20251201,session_start,adds-ears-additionally-ribbon.trycloudflare.com,referral,4.0,0.0,2.0
-20251201,user_engagement,gemini.google.com,referral,4.0,0.0,1.0
-20251201,user_engagement,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,4.0,0.0,2.0
+20261130,scroll,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,5.0,0.0,2.0
+20261201,click,(direct),(none),5.0,0.0,4.0
+20261201,page_view,blumenaunorteshopping.com.br,referral,5.0,0.0,5.0
+20261201,session_start,blumenaunorteshopping.com.br,referral,5.0,0.0,5.0
+20261201,user_engagement,continenteshopping.com.br,referral,5.0,0.0,3.0
 20251202,RD Popup e WhatsApp,facebook,cpm,4.0,0.0,4.0
 20251202,RD Popup e WhatsApp,gartenshopping.com.br,referral,4.0,0.0,4.0
 20251202,first_visit,ig,social,4.0,0.0,4.0
@@ -26589,24 +26551,19 @@
 20261129,scroll,nacoesshopping.com.br,referral,4.0,0.0,1.0
 20261129,user_engagement,hs-wif-3l1-02f-46g.wifeed.com.br,referral,4.0,0.0,3.0
 20261129,user_engagement,neumarktshopping.com.br,referral,4.0,0.0,2.0
-20251130,RD Popup e WhatsApp,facebook,cpm,3.0,0.0,3.0
-20251130,first_visit,display,cpm,3.0,0.0,3.0
-20251130,generate_lead,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,3.0,0.0,3.0
-20251130,page_view,(not set),(not set),3.0,0.0,1.0
-20251130,scroll,blumenaunorteshopping.com.br,referral,3.0,0.0,1.0
-20251130,session_start,display,cpm,3.0,0.0,3.0
-20251130,user_engagement,ig,social,3.0,0.0,3.0
-20251201,click,nacoesshopping.com.br,referral,3.0,0.0,3.0
-20251201,first_visit,br.search.yahoo.com,referral,3.0,0.0,3.0
-20251201,first_visit,facebook,cpm,3.0,0.0,3.0
-20251201,first_visit,ig,social,3.0,0.0,3.0
-20251201,scroll,(not set),(not set),3.0,0.0,1.0
-20251201,scroll,chatgpt.com,referral,3.0,0.0,1.0
-20251201,session_start,br.search.yahoo.com,referral,3.0,0.0,3.0
-20251201,session_start,facebook,cpm,3.0,0.0,3.0
-20251201,session_start,ig,social,3.0,0.0,3.0
-20251201,user_engagement,blumenaunorteshopping.com.br,referral,3.0,0.0,3.0
-20251201,user_engagement,chatgpt.com,(not set),3.0,0.0,1.0
+20261130,first_visit,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,4.0,0.0,4.0
+20261130,scroll,google,cpc,4.0,0.0,1.0
+20261130,session_start,blumenaunorteshopping.com.br,referral,4.0,0.0,4.0
+20261130,session_start,chatgpt.com,ai-assistant,4.0,0.0,4.0
+20261130,user_engagement,balneariocamboriushopping.com.br,referral,4.0,0.0,3.0
+20261201,first_visit,blumenaunorteshopping.com.br,referral,4.0,0.0,4.0
+20261201,page_view,chatgpt.com,ai-assistant,4.0,0.0,3.0
+20261201,page_view,linkedin.com,referral,4.0,0.0,1.0
+20261201,scroll,bit.ly,referral,4.0,0.0,1.0
+20261201,session_start,bing,organic,4.0,0.0,4.0
+20261201,user_engagement,balneariocamboriushopping.com.br,referral,4.0,0.0,3.0
+20261201,user_engagement,gartenshopping.com.br,referral,4.0,0.0,3.0
+20261201,user_engagement,nacoesshopping.com.br,referral,4.0,0.0,2.0
 20251202,RD Popup e WhatsApp,blumenaunorteshopping.com.br,referral,3.0,0.0,3.0
 20251202,click,bing,organic,3.0,0.0,2.0
 20251202,first_visit,facebook,cpm,3.0,0.0,3.0
@@ -28808,42 +28765,25 @@
 20261129,session_start,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,3.0,0.0,3.0
 20261129,user_engagement,chatgpt.com,ai-assistant,3.0,0.0,2.0
 20261129,user_engagement,gartenshopping.com.br,referral,3.0,0.0,2.0
-20251130,RD Popup e WhatsApp,google,organic,2.0,0.0,2.0
-20251130,RD Popup e WhatsApp,neumarktshopping.com.br,referral,2.0,0.0,2.0
-20251130,download_intention,neumarktshopping.com.br,referral,2.0,0.0,2.0
-20251130,page_view,(data not available),(data not available),2.0,0.0,1.0
-20251130,page_view,chatgpt.com,(not set),2.0,0.0,1.0
-20251130,page_view,linkedin.com,referral,2.0,0.0,1.0
-20251130,session_start,chatgpt.com,(not set),2.0,0.0,1.0
-20251130,user_engagement,hs-wif-cw7-9ma-gdd.wifeed.com.br,referral,2.0,0.0,2.0
-20251201,RD Popup e WhatsApp,facebook,cpm,2.0,0.0,2.0
-20251201,RD Popup e WhatsApp,gartenshopping.com.br,referral,2.0,0.0,1.0
-20251201,RD Popup e WhatsApp,neumarktshopping.com.br,referral,2.0,0.0,2.0
-20251201,click,balneariocamboriushopping.com.br,referral,2.0,0.0,1.0
-20251201,click,br.search.yahoo.com,referral,2.0,0.0,2.0
-20251201,click,continenteshopping.com.br,referral,2.0,0.0,2.0
-20251201,click,gartenshopping.com.br,referral,2.0,0.0,2.0
-20251201,file_download,google,organic,2.0,0.0,1.0
-20251201,first_visit,chatgpt.com,referral,2.0,0.0,2.0
-20251201,first_visit,ig,paid,2.0,0.0,2.0
-20251201,first_visit,m.facebook.com,referral,2.0,0.0,2.0
-20251201,generate_lead,(direct),(none),2.0,0.0,2.0
-20251201,page_view,(data not available),(data not available),2.0,0.0,1.0
-20251201,page_view,display,cpm,2.0,0.0,1.0
-20251201,page_view,ig,paid,2.0,0.0,2.0
-20251201,page_view,m.facebook.com,referral,2.0,0.0,2.0
-20251201,scroll,adds-ears-additionally-ribbon.trycloudflare.com,referral,2.0,0.0,1.0
-20251201,scroll,help.incuca.net,referral,2.0,0.0,1.0
-20251201,scroll,play.google.com,referral,2.0,0.0,1.0
-20251201,select_content,google,organic,2.0,0.0,1.0
-20251201,session_start,chatgpt.com,referral,2.0,0.0,2.0
-20251201,session_start,help.incuca.net,referral,2.0,0.0,1.0
-20251201,session_start,ig,paid,2.0,0.0,2.0
-20251201,session_start,m.facebook.com,referral,2.0,0.0,2.0
-20251201,session_start,play.google.com,referral,2.0,0.0,1.0
-20251201,user_engagement,chatgpt.com,referral,2.0,0.0,2.0
-20251201,user_engagement,fb,paid,2.0,0.0,2.0
-20251201,user_engagement,l.instagram.com,referral,2.0,0.0,2.0
+20261130,first_visit,blumenaunorteshopping.com.br,referral,3.0,0.0,3.0
+20261130,first_visit,chatgpt.com,ai-assistant,3.0,0.0,3.0
+20261130,page_view,br.search.yahoo.com,referral,3.0,0.0,2.0
+20261130,scroll,br.search.yahoo.com,referral,3.0,0.0,2.0
+20261130,scroll,sjagora.com.br,referral,3.0,0.0,1.0
+20261130,user_engagement,blumenaunorteshopping.com.br,referral,3.0,0.0,1.0
+20261201,click,lp.ailos.coop.br,referral,3.0,0.0,3.0
+20261201,first_visit,facebook.com,referral,3.0,0.0,3.0
+20261201,first_visit,google,demandgen,3.0,0.0,3.0
+20261201,page_view,facebook.com,referral,3.0,0.0,3.0
+20261201,page_view,google,demandgen,3.0,0.0,3.0
+20261201,scroll,chatgpt.com,ai-assistant,3.0,0.0,2.0
+20261201,session_start,chatgpt.com,ai-assistant,3.0,0.0,3.0
+20261201,session_start,facebook.com,referral,3.0,0.0,3.0
+20261201,session_start,google,demandgen,3.0,0.0,3.0
+20261201,user_engagement,bing,organic,3.0,0.0,2.0
+20261201,user_engagement,chatgpt.com,ai-assistant,3.0,0.0,3.0
+20261201,user_engagement,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,3.0,0.0,3.0
+20261201,user_engagement,neumarktshopping.com.br,referral,3.0,0.0,3.0
 20251202,RD Popup e WhatsApp,neumarktshopping.com.br,referral,2.0,0.0,2.0
 20251202,first_visit,ig,paid,2.0,0.0,2.0
 20251202,form_franquia,google,cpc,2.0,0.0,2.0
@@ -32334,80 +32274,21 @@
 20261129,page_view,linktr.ee,referral,2.0,0.0,1.0
 20261129,session_start,chatgpt.com,ai-assistant,2.0,0.0,2.0
 20261129,session_start,google,cpc,2.0,0.0,2.0
-20251130,RD Popup e WhatsApp,(data not available),(data not available),1.0,0.0,1.0
-20251130,RD Popup e WhatsApp,(not set),(not set),1.0,0.0,1.0
-20251130,RD Popup e WhatsApp,display,cpm,1.0,0.0,1.0
-20251130,click,gartenshopping.com.br,referral,1.0,0.0,1.0
-20251130,click,nacoesshopping.com.br,referral,1.0,0.0,1.0
-20251130,download_intention,ig,social,1.0,0.0,1.0
-20251130,download_intention,nacoesshopping.com.br,referral,1.0,0.0,1.0
-20251130,file_download,(not set),(not set),1.0,0.0,1.0
-20251130,first_visit,(data not available),(data not available),1.0,0.0,1.0
-20251130,first_visit,chatgpt.com,(not set),1.0,0.0,1.0
-20251130,first_visit,facebook.com,referral,1.0,0.0,1.0
-20251130,first_visit,l.instagram.com,referral,1.0,0.0,1.0
-20251130,first_visit,linkedin.com,referral,1.0,0.0,1.0
-20251130,first_visit,m.facebook.com,referral,1.0,0.0,1.0
-20251130,form_franquia,(direct),(none),1.0,0.0,1.0
-20251130,generate_lead,(direct),(none),1.0,0.0,1.0
-20251130,generate_lead,google,organic,1.0,0.0,1.0
-20251130,page_view,facebook.com,referral,1.0,0.0,1.0
-20251130,page_view,l.instagram.com,referral,1.0,0.0,1.0
-20251130,page_view,m.facebook.com,referral,1.0,0.0,1.0
-20251130,scroll,display,cpm,1.0,0.0,1.0
-20251130,scroll,facebook.com,referral,1.0,0.0,1.0
-20251130,select_content,(not set),(not set),1.0,0.0,1.0
-20251130,session_start,(data not available),(data not available),1.0,0.0,1.0
-20251130,session_start,facebook.com,referral,1.0,0.0,1.0
-20251130,session_start,l.instagram.com,referral,1.0,0.0,1.0
-20251130,session_start,linkedin.com,referral,1.0,0.0,1.0
-20251130,session_start,m.facebook.com,referral,1.0,0.0,1.0
-20251130,user_engagement,(data not available),(data not available),1.0,0.0,1.0
-20251130,user_engagement,(not set),(not set),1.0,0.0,1.0
-20251130,user_engagement,chatgpt.com,(not set),1.0,0.0,1.0
-20251130,user_engagement,facebook.com,referral,1.0,0.0,1.0
-20251130,user_engagement,linkedin.com,referral,1.0,0.0,1.0
-20251201,RD Popup e WhatsApp,chatgpt.com,referral,1.0,0.0,1.0
-20251201,click,google,cpc,1.0,0.0,1.0
-20251201,click,ig,social,1.0,0.0,1.0
-20251201,click,neumarktshopping.com.br,referral,1.0,0.0,1.0
-20251201,download_intention,google,organic,1.0,0.0,1.0
-20251201,download_intention,ig,social,1.0,0.0,1.0
-20251201,first_visit,(data not available),(data not available),1.0,0.0,1.0
-20251201,first_visit,checkout.ingresso.com,referral,1.0,0.0,1.0
-20251201,first_visit,display,cpm,1.0,0.0,1.0
-20251201,first_visit,facebook.com,referral,1.0,0.0,1.0
-20251201,first_visit,gemini.google.com,referral,1.0,0.0,1.0
-20251201,first_visit,instagram.com,referral,1.0,0.0,1.0
-20251201,first_visit,linkedin.com,referral,1.0,0.0,1.0
-20251201,first_visit,play.google.com,referral,1.0,0.0,1.0
-20251201,first_visit,sfmc,email,1.0,0.0,1.0
-20251201,generate_lead,bing,organic,1.0,0.0,1.0
-20251201,generate_lead,br.search.yahoo.com,referral,1.0,0.0,1.0
-20251201,generate_lead,continenteshopping.com.br,referral,1.0,0.0,1.0
-20251201,generate_lead,google,organic,1.0,0.0,1.0
-20251201,page_view,brc-excel.officeapps.live.com,referral,1.0,0.0,1.0
-20251201,page_view,checkout.ingresso.com,referral,1.0,0.0,1.0
-20251201,page_view,facebook.com,referral,1.0,0.0,1.0
-20251201,page_view,instagram.com,referral,1.0,0.0,1.0
-20251201,page_view,linkedin.com,referral,1.0,0.0,1.0
-20251201,page_view,play.google.com,referral,1.0,0.0,1.0
-20251201,page_view,sfmc,email,1.0,0.0,1.0
-20251201,scroll,facebook.com,referral,1.0,0.0,1.0
-20251201,session_start,(data not available),(data not available),1.0,0.0,1.0
-20251201,session_start,brc-excel.officeapps.live.com,referral,1.0,0.0,1.0
-20251201,session_start,chatgpt.com,(not set),1.0,0.0,1.0
-20251201,session_start,checkout.ingresso.com,referral,1.0,0.0,1.0
-20251201,session_start,display,cpm,1.0,0.0,1.0
-20251201,session_start,facebook.com,referral,1.0,0.0,1.0
-20251201,session_start,gemini.google.com,referral,1.0,0.0,1.0
-20251201,session_start,instagram.com,referral,1.0,0.0,1.0
-20251201,session_start,linkedin.com,referral,1.0,0.0,1.0
-20251201,session_start,sfmc,email,1.0,0.0,1.0
-20251201,user_engagement,(data not available),(data not available),1.0,0.0,1.0
-20251201,user_engagement,brc-excel.officeapps.live.com,referral,1.0,0.0,1.0
-20251201,user_engagement,facebook.com,referral,1.0,0.0,1.0
-20251201,user_engagement,play.google.com,referral,1.0,0.0,1.0
+20261130,click,balneariocamboriushopping.com.br,referral,2.0,0.0,1.0
+20261130,first_visit,bing,organic,2.0,0.0,2.0
+20261130,first_visit,br.search.yahoo.com,referral,2.0,0.0,2.0
+20261130,generate_lead,(direct),(none),2.0,0.0,2.0
+20261130,generate_lead,google,organic,2.0,0.0,2.0
+20261130,session_start,br.search.yahoo.com,referral,2.0,0.0,2.0
+20261130,user_engagement,br.search.yahoo.com,referral,2.0,0.0,2.0
+20261130,user_engagement,chatgpt.com,ai-assistant,2.0,0.0,2.0
+20261130,user_engagement,neumarktshopping.com.br,referral,2.0,0.0,2.0
+20261201,click,(not set),(not set),2.0,0.0,2.0
+20261201,first_visit,bing,organic,2.0,0.0,2.0
+20261201,page_view,br.search.yahoo.com,referral,2.0,0.0,1.0
+20261201,page_view,perplexity.ai,ai-assistant,2.0,0.0,1.0
+20261201,scroll,perplexity.ai,ai-assistant,2.0,0.0,1.0
+20261201,user_engagement,perplexity.ai,ai-assistant,2.0,0.0,1.0
 20251202,RD Popup e WhatsApp,(data not available),(data not available),1.0,0.0,1.0
 20251202,RD Popup e WhatsApp,(direct),(none),1.0,0.0,1.0
 20251202,click,gartenshopping.com.br,referral,1.0,0.0,1.0
@@ -39795,3 +39676,56 @@
 20261129,user_engagement,google,cpc,1.0,0.0,1.0
 20261129,user_engagement,linktr.ee,referral,1.0,0.0,1.0
 20261129,user_engagement,sfmc,email,1.0,0.0,1.0
+20261130,click,br.search.yahoo.com,referral,1.0,0.0,1.0
+20261130,click,continenteshopping.com.br,referral,1.0,0.0,1.0
+20261130,file_download,google,organic,1.0,0.0,1.0
+20261130,first_visit,facebook.com,referral,1.0,0.0,1.0
+20261130,first_visit,google,cpc,1.0,0.0,1.0
+20261130,first_visit,lp.ailos.coop.br,referral,1.0,0.0,1.0
+20261130,first_visit,sjagora.com.br,referral,1.0,0.0,1.0
+20261130,form_franquia,neumarktshopping.com.br,referral,1.0,0.0,1.0
+20261130,generate_lead,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,1.0,0.0,1.0
+20261130,page_view,facebook.com,referral,1.0,0.0,1.0
+20261130,page_view,google,cpc,1.0,0.0,1.0
+20261130,page_view,google,demandgen,1.0,0.0,1.0
+20261130,page_view,l.wl.co,referral,1.0,0.0,1.0
+20261130,page_view,lp.ailos.coop.br,referral,1.0,0.0,1.0
+20261130,page_view,sjagora.com.br,referral,1.0,0.0,1.0
+20261130,scroll,facebook.com,referral,1.0,0.0,1.0
+20261130,select_content,google,organic,1.0,0.0,1.0
+20261130,session_start,facebook.com,referral,1.0,0.0,1.0
+20261130,session_start,google,cpc,1.0,0.0,1.0
+20261130,session_start,google,demandgen,1.0,0.0,1.0
+20261130,session_start,l.wl.co,referral,1.0,0.0,1.0
+20261130,session_start,lp.ailos.coop.br,referral,1.0,0.0,1.0
+20261130,session_start,sjagora.com.br,referral,1.0,0.0,1.0
+20261130,user_engagement,facebook.com,referral,1.0,0.0,1.0
+20261130,user_engagement,google,cpc,1.0,0.0,1.0
+20261130,user_engagement,hs-wif-ztr-yrw-7sl.wifeed.com.br,referral,1.0,0.0,1.0
+20261130,user_engagement,sjagora.com.br,referral,1.0,0.0,1.0
+20261201,click,balneariocamboriushopping.com.br,referral,1.0,0.0,1.0
+20261201,click,linkedin.com,referral,1.0,0.0,1.0
+20261201,click,neumarktshopping.com.br,referral,1.0,0.0,1.0
+20261201,download_intention,(direct),(none),1.0,0.0,1.0
+20261201,download_intention,balneariocamboriushopping.com.br,referral,1.0,0.0,1.0
+20261201,download_intention,br.search.yahoo.com,referral,1.0,0.0,1.0
+20261201,first_visit,bit.ly,referral,1.0,0.0,1.0
+20261201,first_visit,br.search.yahoo.com,referral,1.0,0.0,1.0
+20261201,first_visit,chatgpt.com,ai-assistant,1.0,0.0,1.0
+20261201,first_visit,google,cpc,1.0,0.0,1.0
+20261201,first_visit,linkedin.com,referral,1.0,0.0,1.0
+20261201,first_visit,lovable.dev,referral,1.0,0.0,1.0
+20261201,first_visit,perplexity.ai,ai-assistant,1.0,0.0,1.0
+20261201,page_view,bit.ly,referral,1.0,0.0,1.0
+20261201,page_view,google,cpc,1.0,0.0,1.0
+20261201,page_view,lovable.dev,referral,1.0,0.0,1.0
+20261201,scroll,facebook.com,referral,1.0,0.0,1.0
+20261201,session_start,bit.ly,referral,1.0,0.0,1.0
+20261201,session_start,br.search.yahoo.com,referral,1.0,0.0,1.0
+20261201,session_start,google,cpc,1.0,0.0,1.0
+20261201,session_start,linkedin.com,referral,1.0,0.0,1.0
+20261201,session_start,lovable.dev,referral,1.0,0.0,1.0
+20261201,session_start,perplexity.ai,ai-assistant,1.0,0.0,1.0
+20261201,user_engagement,blumenaunorteshopping.com.br,referral,1.0,0.0,1.0
+20261201,user_engagement,facebook.com,referral,1.0,0.0,1.0
+20261201,user_engagement,linkedin.com,referral,1.0,0.0,1.0
