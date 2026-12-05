@@ -143,6 +143,7 @@
 2026-10-30,almeida junior,DESKTOP,9,40,0.225,3.3
 2026-11-10,almeida junior,MOBILE,9,58,0.15517241379310345,4.344827586206897
 2026-12-01,almeida junior,DESKTOP,9,43,0.20930232558139536,2.511627906976744
+2026-12-02,ajfans login,MOBILE,9,9,1.0,1.0
 2025-08-12,almeida junior,DESKTOP,8,52,0.15384615384615385,3.5
 2025-09-15,almeida junior,DESKTOP,8,47,0.1702127659574468,2.5319148936170213
 2025-09-23,almeida junior,DESKTOP,8,43,0.18604651162790697,2.9767441860465116
@@ -212,7 +213,6 @@
 2026-11-13,almeida junior,DESKTOP,8,36,0.2222222222222222,3.2222222222222223
 2026-11-19,almeida junior,DESKTOP,8,28,0.2857142857142857,3.4642857142857144
 2026-11-22,almeida junior,MOBILE,8,62,0.12903225806451613,4.951612903225806
-2025-08-11,almeida junior,DESKTOP,7,56,0.125,3.7142857142857144
 2025-08-22,almeida junior,DESKTOP,7,43,0.16279069767441862,2.3488372093023253
 2025-08-25,grupo almeida junior,DESKTOP,7,16,0.4375,1.0
 2025-08-26,cotton on joinville,MOBILE,7,25,0.28,3.72
@@ -338,7 +338,6 @@
 2026-11-30,aj fans,MOBILE,7,10,0.7,1.3
 2026-11-30,ajfans login,MOBILE,7,7,1.0,1.0
 2026-12-01,aj fans,DESKTOP,7,8,0.875,1.5
-2025-08-11,grupo almeida junior,DESKTOP,6,10,0.6,1.0
 2025-08-18,almeida junior,DESKTOP,6,45,0.13333333333333333,3.022222222222222
 2025-08-19,almeida junior,DESKTOP,6,43,0.13953488372093023,3.0697674418604652
 2025-08-20,almeida junior shopping centers,DESKTOP,6,10,0.6,1.0
@@ -775,9 +774,8 @@
 2026-11-28,almeida junior shopping,MOBILE,5,11,0.45454545454545453,1.0
 2026-11-30,ajfans,MOBILE,5,12,0.4166666666666667,4.333333333333334
 2026-12-01,almeida junior shopping centers,DESKTOP,5,6,0.8333333333333334,1.0
-2025-08-11,almeida junior,MOBILE,4,38,0.10526315789473684,5.605263157894737
-2025-08-11,almeida junior shopping centers,DESKTOP,4,4,1.0,1.0
-2025-08-11,jaimes almeida junior,DESKTOP,4,16,0.25,2.1875
+2026-12-02,aj fans,MOBILE,5,7,0.7142857142857143,1.2857142857142856
+2026-12-02,almeida junior,DESKTOP,5,38,0.13157894736842105,2.0
 2025-08-13,almeida junior trabalhe conosco,MOBILE,4,7,0.5714285714285714,2.2857142857142856
 2025-08-14,ajfans,MOBILE,4,7,0.5714285714285714,2.0
 2025-08-14,grupo almeida junior,DESKTOP,4,5,0.8,1.0
@@ -1226,6 +1224,8 @@
 2026-11-29,aj fans,DESKTOP,4,5,0.8,1.8
 2026-11-30,ajfans,DESKTOP,4,4,1.0,2.0
 2026-11-30,almeida junior,MOBILE,4,53,0.07547169811320754,4.169811320754717
+2026-12-02,ajfans,DESKTOP,4,6,0.6666666666666666,1.5
+2026-12-02,almeida junior,MOBILE,4,37,0.10810810810810811,4.378378378378379
 2025-08-12,almeida jr,DESKTOP,3,5,0.6,1.8
 2025-08-12,almeida junior shopping centers,DESKTOP,3,6,0.5,1.0
 2025-08-12,almeida junior shoppings,DESKTOP,3,4,0.75,1.0
@@ -2011,14 +2011,7 @@
 2026-11-30,almeida junior shopping,MOBILE,3,7,0.42857142857142855,1.0
 2026-11-30,shopping almeida junior,MOBILE,3,6,0.5,1.1666666666666667
 2026-12-01,ajfans login,MOBILE,3,3,1.0,1.0
-2025-08-11,aj fans,DESKTOP,2,2,1.0,1.5
-2025-08-11,aj fans,MOBILE,2,5,0.4,2.0
-2025-08-11,almeida junior ri,DESKTOP,2,2,1.0,1.0
-2025-08-11,almeida junior shopping,MOBILE,2,4,0.5,1.0
-2025-08-11,almeida junior trabalhe conosco,DESKTOP,2,4,0.5,2.0
-2025-08-11,almeida junior vagas,MOBILE,2,2,1.0,2.0
-2025-08-11,almeidajunior,DESKTOP,2,2,1.0,1.0
-2025-08-11,nações shopping,DESKTOP,2,49,0.04081632653061224,7.244897959183674
+2026-12-02,almeida junior shopping centers,DESKTOP,3,11,0.2727272727272727,1.0
 2025-08-12,almeida junior,MOBILE,2,46,0.043478260869565216,5.586956521739131
 2025-08-12,almeida junior shopping,DESKTOP,2,2,1.0,1.0
 2025-08-12,almeida junior vagas,MOBILE,2,5,0.4,2.0
@@ -3689,23 +3682,7 @@
 2026-12-01,grupo almeida junior,MOBILE,2,6,0.3333333333333333,1.6666666666666665
 2026-12-01,shopping almeida junior,DESKTOP,2,2,1.0,1.0
 2026-12-01,shopping almeida junior,MOBILE,2,6,0.3333333333333333,1.6666666666666665
-2025-08-11,ajfans,DESKTOP,1,1,1.0,1.0
-2025-08-11,ajplace,DESKTOP,1,1,1.0,1.0
-2025-08-11,almeida jr,DESKTOP,1,4,0.25,7.0
-2025-08-11,almeida junior shopping,DESKTOP,1,2,0.5,1.0
-2025-08-11,almeida junior shopping,TABLET,1,1,1.0,1.0
-2025-08-11,almeida junior shoppings,DESKTOP,1,1,1.0,1.0
-2025-08-11,almeida junior vagas,DESKTOP,1,3,0.3333333333333333,2.0
-2025-08-11,apresentação comercial pdf,DESKTOP,1,6,0.16666666666666666,2.666666666666667
-2025-08-11,be mall,DESKTOP,1,2,0.5,8.0
-2025-08-11,bemall,DESKTOP,1,3,0.3333333333333333,7.666666666666667
-2025-08-11,colcci joinville,MOBILE,1,2,0.5,5.0
-2025-08-11,continente shopping,MOBILE,1,93,0.010752688172043012,9.580645161290322
-2025-08-11,grupo almeida junior,MOBILE,1,3,0.3333333333333333,1.0
-2025-08-11,rede de shopping,MOBILE,1,1,1.0,5.0
-2025-08-11,shopping almeida junior,DESKTOP,1,1,1.0,1.0
-2025-08-11,shopping almeida junior,MOBILE,1,3,0.3333333333333333,2.0
-2025-08-11,shoppings almeida junior,DESKTOP,1,1,1.0,1.0
+2026-12-02,aj fans,DESKTOP,2,2,1.0,1.0
 2025-08-12,aj fans,DESKTOP,1,1,1.0,2.0
 2025-08-12,ajfans,MOBILE,1,3,0.3333333333333333,2.666666666666667
 2025-08-12,almeida jr shopping,DESKTOP,1,1,1.0,2.0
@@ -10265,866 +10242,15 @@
 2026-12-01,jaimes almeida junior,MOBILE,1,6,0.16666666666666666,1.0
 2026-12-01,sephora balneário camboriú,MOBILE,1,9,0.1111111111111111,8.88888888888889
 2026-12-01,telas para elevadores,DESKTOP,1,1,1.0,6.0
-2025-08-11,a loja centauro,MOBILE,0,1,0.0,7.0
-2025-08-11,abl shopping,DESKTOP,0,1,0.0,31.0
-2025-08-11,academia continente shopping,MOBILE,0,2,0.0,11.0
-2025-08-11,academia shopping continente,MOBILE,0,3,0.0,10.0
-2025-08-11,adcos balneario camboriu,DESKTOP,0,1,0.0,20.0
-2025-08-11,administradora de shopping,DESKTOP,0,2,0.0,55.5
-2025-08-11,administradora de shopping centers,DESKTOP,0,2,0.0,50.0
-2025-08-11,administradoras de shopping centers,DESKTOP,0,1,0.0,52.0
-2025-08-11,administradoras de shoppings,DESKTOP,0,1,0.0,72.0
-2025-08-11,administradoras de shoppings no brasil,DESKTOP,0,1,0.0,93.0
-2025-08-11,administração de shopping centers,DESKTOP,0,1,0.0,92.0
-2025-08-11,aj app,MOBILE,0,1,0.0,3.0
-2025-08-11,aj fan,MOBILE,0,3,0.0,2.0
-2025-08-11,ajfans,MOBILE,0,6,0.0,2.0
-2025-08-11,ajrealty,DESKTOP,0,2,0.0,3.0
-2025-08-11,alemida,MOBILE,0,1,0.0,5.0
-2025-08-11,almeda termos,MOBILE,0,1,0.0,7.0
-2025-08-11,almeida,DESKTOP,0,9,0.0,27.11111111111111
-2025-08-11,almeida,MOBILE,0,15,0.0,7.0
-2025-08-11,almeida ambiental,DESKTOP,0,1,0.0,29.0
-2025-08-11,almeida jr,MOBILE,0,1,0.0,2.0
-2025-08-11,almeida junior,TABLET,0,1,0.0,5.0
-2025-08-11,almeida junior empresa,DESKTOP,0,1,0.0,1.0
-2025-08-11,almeida junior shoppings,MOBILE,0,1,0.0,1.0
-2025-08-11,almeida junior trabalhe conosco,MOBILE,0,5,0.0,1.8
-2025-08-11,almeida júnior,DESKTOP,0,6,0.0,10.333333333333334
-2025-08-11,almeida júnior,MOBILE,0,5,0.0,9.2
-2025-08-11,almeida planilhas,DESKTOP,0,2,0.0,6.0
-2025-08-11,almeida planilhas,MOBILE,0,3,0.0,8.333333333333332
-2025-08-11,amekida,MOBILE,0,1,0.0,11.0
-2025-08-11,app junior,MOBILE,0,1,0.0,8.0
-2025-08-11,apresentacao comercial,DESKTOP,0,1,0.0,60.0
-2025-08-11,apresentação comercial,DESKTOP,0,1,0.0,57.0
-2025-08-11,apresentação comercial,MOBILE,0,1,0.0,71.0
-2025-08-11,apresentação comercial de empresa em pdf,DESKTOP,0,1,0.0,15.0
-2025-08-11,apresentação comercial pdf,MOBILE,0,1,0.0,3.0
-2025-08-11,aramis shopping,MOBILE,0,1,0.0,16.0
-2025-08-11,artefacto loja,DESKTOP,0,1,0.0,22.0
-2025-08-11,artefatos loja,DESKTOP,0,1,0.0,10.0
-2025-08-11,artefatos loja,MOBILE,0,1,0.0,12.0
-2025-08-11,artwalk com br,DESKTOP,0,2,0.0,65.0
-2025-08-11,artwalk norte shopping,MOBILE,0,4,0.0,12.25
-2025-08-11,as almeida,DESKTOP,0,1,0.0,35.0
-2025-08-11,autentic feet,DESKTOP,0,1,0.0,26.0
-2025-08-11,autentic feet,MOBILE,0,1,0.0,26.0
-2025-08-11,autheentic feet,DESKTOP,0,1,0.0,26.0
-2025-08-11,authentic feet,DESKTOP,0,26,0.0,10.115384615384615
-2025-08-11,authentic feet iguatemi porto alegre,MOBILE,0,1,0.0,13.0
-2025-08-11,authentic feet piracicaba,MOBILE,0,1,0.0,14.0
-2025-08-11,authentic fit,MOBILE,0,1,0.0,44.0
-2025-08-11,av brigadeiro faria lima 2277,DESKTOP,0,1,0.0,9.0
-2025-08-11,av brigadeiro faria lima 2277,MOBILE,0,5,0.0,7.6
-2025-08-11,"av brigadeiro faria lima, 2277",DESKTOP,0,2,0.0,9.5
-2025-08-11,av faria lima 2277,DESKTOP,0,1,0.0,8.0
-2025-08-11,"av. brig. faria lima, 2277",DESKTOP,0,5,0.0,7.4
-2025-08-11,"av. brigadeiro faria lima, 2277",DESKTOP,0,2,0.0,9.0
-2025-08-11,avaliações sobre nações shopping,MOBILE,0,1,0.0,12.0
-2025-08-11,avaliações sobre unidade de polícia de imigração - pep garten shopping bom retiro,MOBILE,0,1,0.0,8.0
-2025-08-11,avenida brigadeiro faria lima 2277,DESKTOP,0,2,0.0,9.5
-2025-08-11,avenida brigadeiro faria lima 2277,MOBILE,0,7,0.0,9.571428571428571
-2025-08-11,avenida brigadeiro faria lima 2277 cep,MOBILE,0,3,0.0,7.666666666666667
-2025-08-11,"avenida brigadeiro faria lima, 2277",DESKTOP,0,1,0.0,9.0
-2025-08-11,ações de shopping centers,DESKTOP,0,1,0.0,65.0
-2025-08-11,bacio di latte franquia,DESKTOP,0,2,0.0,11.5
-2025-08-11,bacio di latte joinville,MOBILE,0,2,0.0,10.0
-2025-08-11,bagaggio balneario camboriu,MOBILE,0,3,0.0,5.666666666666667
-2025-08-11,balneario camburiu shopping,DESKTOP,0,1,0.0,10.0
-2025-08-11,balneario shopping,DESKTOP,0,10,0.0,9.8
-2025-08-11,balneario shopping,MOBILE,0,2,0.0,7.5
-2025-08-11,balneario shopping lojas,MOBILE,0,1,0.0,9.0
-2025-08-11,balneario shopping mall,DESKTOP,0,1,0.0,12.0
-2025-08-11,balneário camboriú shopping,DESKTOP,0,3,0.0,12.666666666666666
-2025-08-11,balneário camboriú shopping,MOBILE,0,1,0.0,14.0
-2025-08-11,balneário camboriú tem shopping,DESKTOP,0,1,0.0,6.0
-2025-08-11,balneário shopping,DESKTOP,0,1,0.0,20.0
-2025-08-11,balneário shopping fotos,MOBILE,0,3,0.0,4.666666666666666
-2025-08-11,balneário shopping lojas,MOBILE,0,5,0.0,10.6
-2025-08-11,bar do alemão,DESKTOP,0,1,0.0,26.0
-2025-08-11,bauducco lojas,MOBILE,0,1,0.0,9.0
-2025-08-11,beigaderia,MOBILE,0,2,0.0,11.5
-2025-08-11,bemall,MOBILE,0,1,0.0,8.0
-2025-08-11,bemall login,DESKTOP,0,1,0.0,4.0
-2025-08-11,benefit joinville,DESKTOP,0,1,0.0,59.0
-2025-08-11,bio mundo center norte,MOBILE,0,1,0.0,14.0
-2025-08-11,bio mundo gama,MOBILE,0,1,0.0,12.0
-2025-08-11,biscoitê,DESKTOP,0,9,0.0,3.111111111111111
-2025-08-11,biscoitê,MOBILE,0,6,0.0,5.5
-2025-08-11,biscoitê a biscoiteria,DESKTOP,0,8,0.0,5.0
-2025-08-11,biscoitê a biscoiteria,MOBILE,0,2,0.0,5.5
-2025-08-11,biscoitê franquia,MOBILE,0,2,0.0,4.0
-2025-08-11,blumenau neumarkt,DESKTOP,0,1,0.0,6.0
-2025-08-11,bolsas schutz original,MOBILE,0,1,0.0,3.0
-2025-08-11,bom negócio balneario camboriu,MOBILE,0,1,0.0,87.0
-2025-08-11,boss balneario camboriu,MOBILE,0,1,0.0,8.0
-2025-08-11,boutique do pao,DESKTOP,0,1,0.0,53.0
-2025-08-11,boutique do pao,MOBILE,0,1,0.0,11.0
-2025-08-11,boutique do pao de lo,DESKTOP,0,1,0.0,29.0
-2025-08-11,boutique do pao de lo bc,DESKTOP,0,1,0.0,12.0
-2025-08-11,brasil cacau franquia,DESKTOP,0,1,0.0,35.0
-2025-08-11,brigadeiro faria lima 2277,DESKTOP,0,1,0.0,9.0
-2025-08-11,brigaderia,DESKTOP,0,1,0.0,29.0
-2025-08-11,brigaderia,MOBILE,0,4,0.0,8.75
-2025-08-11,bshope,MOBILE,0,1,0.0,3.0
-2025-08-11,bvmf: azza3,MOBILE,0,1,0.0,4.0
-2025-08-11,c & a celulares,MOBILE,0,1,0.0,79.0
-2025-08-11,c&a neumarkt,DESKTOP,0,1,0.0,10.0
-2025-08-11,calcinhas loungerie,DESKTOP,0,1,0.0,62.0
-2025-08-11,calcinhas loungerie,MOBILE,0,1,0.0,61.0
-2025-08-11,camila angeloni de almeida ferreira,DESKTOP,0,2,0.0,2.0
-2025-08-11,camila angeloni de almeida ferreira,MOBILE,0,3,0.0,1.0
-2025-08-11,canal concept,MOBILE,0,1,0.0,42.0
-2025-08-11,canal concept lojas,MOBILE,0,4,0.0,5.0
-2025-08-11,canal concept lojas,TABLET,0,2,0.0,7.0
-2025-08-11,canal concept outlet,DESKTOP,0,1,0.0,50.0
-2025-08-11,canal concept roupas,MOBILE,0,1,0.0,10.0
-2025-08-11,carl zeiss vision trabalhe conosco,DESKTOP,0,1,0.0,17.0
-2025-08-11,carol trentini,DESKTOP,0,1,0.0,36.0
-2025-08-11,carol trentini,MOBILE,0,1,0.0,35.0
-2025-08-11,casa riachuelo,DESKTOP,0,1,0.0,83.0
-2025-08-11,casa riachuelo,MOBILE,0,1,0.0,33.0
-2025-08-11,casa riachuelo lojas,MOBILE,0,9,0.0,6.444444444444445
-2025-08-11,casa riachuelo lojas fisicas,DESKTOP,0,1,0.0,6.0
-2025-08-11,casa riachuelo lojas fisicas,MOBILE,0,4,0.0,5.25
-2025-08-11,casas riachuelo,DESKTOP,0,3,0.0,6.333333333333333
-2025-08-11,casas riachuelo,MOBILE,0,9,0.0,4.333333333333334
-2025-08-11,cea criciuma,DESKTOP,0,1,0.0,7.0
-2025-08-11,cea criciuma,MOBILE,0,2,0.0,11.5
-2025-08-11,centauro balneario camboriu,MOBILE,0,1,0.0,72.0
-2025-08-11,centauro balneário camboriú,DESKTOP,0,3,0.0,52.666666666666664
-2025-08-11,centauro florianopolis,DESKTOP,0,1,0.0,80.0
-2025-08-11,centauro loja,MOBILE,0,6,0.0,8.666666666666668
-2025-08-11,centauro nações shopping,DESKTOP,0,1,0.0,21.0
-2025-08-11,centauro no shopping,MOBILE,0,1,0.0,7.0
-2025-08-11,centauros loja,MOBILE,0,3,0.0,6.333333333333333
-2025-08-11,centers,DESKTOP,0,1,0.0,91.0
-2025-08-11,chilli beans,DESKTOP,0,1,0.0,10.0
-2025-08-11,chilly beans,DESKTOP,0,1,0.0,9.0
-2025-08-11,cia maritima balneario camboriu,MOBILE,0,1,0.0,12.0
-2025-08-11,cia marítima beachwear,DESKTOP,0,1,0.0,94.0
-2025-08-11,cidades que tem shopping,DESKTOP,0,1,0.0,12.0
-2025-08-11,cinema balneario shopping,DESKTOP,0,2,0.0,10.0
-2025-08-11,cinema vip balneario shopping,MOBILE,0,1,0.0,10.0
-2025-08-11,cinépolis continente park shopping,MOBILE,0,1,0.0,54.0
-2025-08-11,cities in santa catarina brazil,DESKTOP,0,1,0.0,25.0
-2025-08-11,clube melissa,DESKTOP,0,2,0.0,16.5
-2025-08-11,cobasi blumenau,MOBILE,0,2,0.0,10.0
-2025-08-11,cobasi blumenau neumarkt,DESKTOP,0,4,0.0,7.25
-2025-08-11,cobasi blumenau neumarkt,MOBILE,0,2,0.0,11.0
-2025-08-11,cobasi blumenau norte shopping,DESKTOP,0,1,0.0,1.0
-2025-08-11,cobasi neumarkt,DESKTOP,0,2,0.0,8.0
-2025-08-11,cobasi neumarkt,MOBILE,0,3,0.0,11.0
-2025-08-11,cobasi shopping neumarkt,DESKTOP,0,2,0.0,7.0
-2025-08-11,cobasi shopping neumarkt,MOBILE,0,1,0.0,10.0
-2025-08-11,colcci blumenau,DESKTOP,0,1,0.0,3.0
-2025-08-11,como economizar no material escolar,DESKTOP,0,1,0.0,39.0
-2025-08-11,como economizar no material escolar​,DESKTOP,0,1,0.0,39.0
-2025-08-11,como marcas,DESKTOP,0,1,0.0,64.0
-2025-08-11,como treinar seu dragão continente shopping,MOBILE,0,1,0.0,10.0
-2025-08-11,compra do material escolar,MOBILE,0,1,0.0,54.0
-2025-08-11,compras em balneário camboriú,MOBILE,0,1,0.0,31.0
-2025-08-11,compras em camboriú,MOBILE,0,1,0.0,70.0
-2025-08-11,constance norte shopping,MOBILE,0,2,0.0,12.0
-2025-08-11,continente ahopping,MOBILE,0,1,0.0,8.0
-2025-08-11,continente norteshopping,DESKTOP,0,1,0.0,12.0
-2025-08-11,continente park,DESKTOP,0,1,0.0,12.0
-2025-08-11,continente park shopping,DESKTOP,0,3,0.0,9.0
-2025-08-11,continente park shopping,MOBILE,0,9,0.0,11.88888888888889
-2025-08-11,continente shopping,DESKTOP,0,37,0.0,6.108108108108108
-2025-08-11,continente shopping florianopolis,MOBILE,0,1,0.0,8.0
-2025-08-11,continente shopping florianópolis,DESKTOP,0,2,0.0,5.5
-2025-08-11,continente shopping florianópolis,MOBILE,0,3,0.0,9.666666666666666
-2025-08-11,continente shopping floripa,MOBILE,0,1,0.0,9.0
-2025-08-11,cotton on balneario shopping,DESKTOP,0,1,0.0,11.0
-2025-08-11,cotton on belo horizonte,MOBILE,0,1,0.0,12.0
-2025-08-11,cotton on cascavel,MOBILE,0,1,0.0,11.0
-2025-08-11,cotton on de onde é,MOBILE,0,1,0.0,11.0
-2025-08-11,cotton on lojas,MOBILE,0,1,0.0,42.0
-2025-08-11,cotton on mueller,MOBILE,0,1,0.0,12.0
-2025-08-11,cotton on piracicaba,MOBILE,0,3,0.0,9.666666666666666
-2025-08-11,cotton on rio de janeiro,MOBILE,0,1,0.0,10.0
-2025-08-11,cotton on salvador,MOBILE,0,2,0.0,9.5
-2025-08-11,cotton on sao paulo,MOBILE,0,1,0.0,12.0
-2025-08-11,cotton on shopping jk,MOBILE,0,1,0.0,14.0
-2025-08-11,cotton on é de onde,DESKTOP,0,1,0.0,10.0
-2025-08-11,cri almeida junior,DESKTOP,0,1,0.0,1.0
-2025-08-11,cri ri,DESKTOP,0,1,0.0,31.0
-2025-08-11,criciuma shopping nacoes,MOBILE,0,1,0.0,7.0
-2025-08-11,crocs,MOBILE,0,1,0.0,10.0
-2025-08-11,crocs franquia,DESKTOP,0,1,0.0,3.0
-2025-08-11,crocs joinville,MOBILE,0,2,0.0,11.0
-2025-08-11,cs residences,DESKTOP,0,7,0.0,3.857142857142857
-2025-08-11,cs residences,MOBILE,0,4,0.0,7.5
-2025-08-11,cs residences florianopolis,DESKTOP,0,1,0.0,9.0
-2025-08-11,csresidences,MOBILE,0,1,0.0,7.0
-2025-08-11,cupom otica grandvision,DESKTOP,0,1,0.0,36.0
-2025-08-11,decoração riachuelo,MOBILE,0,2,0.0,2.0
-2025-08-11,degalls,MOBILE,0,1,0.0,9.0
-2025-08-11,dengo chocolates loja,DESKTOP,0,1,0.0,76.0
-2025-08-11,dengo chocolates | fábrica de dengo fotos,MOBILE,0,1,0.0,6.0
-2025-08-11,dfps,DESKTOP,0,1,0.0,9.0
-2025-08-11,dfps,MOBILE,0,2,0.0,9.0
-2025-08-11,diniz otica,DESKTOP,0,1,0.0,10.0
-2025-08-11,diniz oticas,MOBILE,0,2,0.0,3.0
-2025-08-11,diniz ótica,MOBILE,0,1,0.0,3.0
-2025-08-11,diretório de nações shopping,MOBILE,0,1,0.0,10.0
-2025-08-11,divino fogao beiramar shopping,DESKTOP,0,1,0.0,10.0
-2025-08-11,divulgar franquia,DESKTOP,0,1,0.0,69.0
-2025-08-11,douq,MOBILE,0,1,0.0,5.0
-2025-08-11,dress to shop online,MOBILE,0,1,0.0,46.0
-2025-08-11,economizar na compra de um celular usado,DESKTOP,0,1,0.0,72.0
-2025-08-11,eichards,MOBILE,0,1,0.0,5.0
-2025-08-11,empreendimento continente shopping,DESKTOP,0,1,0.0,9.0
-2025-08-11,empresa almeida junior,DESKTOP,0,1,0.0,1.0
-2025-08-11,empresa almeida junior,MOBILE,0,1,0.0,1.0
-2025-08-11,empresas de shopping,DESKTOP,0,1,0.0,39.0
-2025-08-11,estacionamento balneário shopping,MOBILE,0,1,0.0,11.0
-2025-08-11,estacionamento shopping garten,MOBILE,0,1,0.0,1.0
-2025-08-11,estacionamento shopping neumarkt,MOBILE,0,3,0.0,12.333333333333334
-2025-08-11,exposição mundo jurássico,DESKTOP,0,2,0.0,31.0
-2025-08-11,faria lima 2277,DESKTOP,0,5,0.0,10.8
-2025-08-11,faria lima 2277,MOBILE,0,2,0.0,8.5
-2025-08-11,farm loja shopping,DESKTOP,0,2,0.0,86.5
-2025-08-11,flávia alessandra atriz,DESKTOP,0,1,0.0,53.0
-2025-08-11,forum continente,DESKTOP,0,1,0.0,7.0
-2025-08-11,franquia artex,MOBILE,0,1,0.0,11.0
-2025-08-11,franquia bauducco,MOBILE,0,3,0.0,10.0
-2025-08-11,franquia bauduco,DESKTOP,0,1,0.0,26.0
-2025-08-11,franquia casa bauducco,DESKTOP,0,1,0.0,6.0
-2025-08-11,franquia casa bauducco,MOBILE,0,4,0.0,7.25
-2025-08-11,franquia crocs,DESKTOP,0,1,0.0,4.0
-2025-08-11,franquia crocs,MOBILE,0,1,0.0,3.0
-2025-08-11,franquia crocs brasil,MOBILE,0,3,0.0,4.333333333333334
-2025-08-11,franquia crocs valor,MOBILE,0,2,0.0,9.0
-2025-08-11,franquia da spoleto,MOBILE,0,1,0.0,13.0
-2025-08-11,franquia dengo,MOBILE,0,3,0.0,12.0
-2025-08-11,franquia dengo valor,MOBILE,0,2,0.0,10.5
-2025-08-11,franquia do popeyes,DESKTOP,0,1,0.0,10.0
-2025-08-11,franquia em shopping,DESKTOP,0,2,0.0,31.5
-2025-08-11,franquia em shopping,MOBILE,0,2,0.0,30.5
-2025-08-11,franquia imaginarium,MOBILE,0,1,0.0,12.0
-2025-08-11,franquia lança perfume,MOBILE,0,1,0.0,1.0
-2025-08-11,franquia levis,DESKTOP,0,2,0.0,6.5
-2025-08-11,franquia lilica e tigor valor,MOBILE,0,1,0.0,8.0
-2025-08-11,franquia luz da lua,MOBILE,0,1,0.0,7.0
-2025-08-11,franquia luz da lua valor,MOBILE,0,1,0.0,8.0
-2025-08-11,franquia melissa,MOBILE,0,1,0.0,30.0
-2025-08-11,franquia mundo verde,DESKTOP,0,2,0.0,23.5
-2025-08-11,franquia mundo verde,MOBILE,0,1,0.0,20.0
-2025-08-11,franquia mundo verde preço,DESKTOP,0,1,0.0,30.0
-2025-08-11,franquia mundo verde preço,MOBILE,0,1,0.0,28.0
-2025-08-11,franquia mundo verde vale a pena,DESKTOP,0,1,0.0,12.0
-2025-08-11,franquia petite jolie,MOBILE,0,2,0.0,6.0
-2025-08-11,franquia quem disse berenice,DESKTOP,0,1,0.0,31.0
-2025-08-11,franquia quem disse berenice,MOBILE,0,1,0.0,32.0
-2025-08-11,franquia santa lolla,MOBILE,0,3,0.0,10.0
-2025-08-11,franquia santa lolla valor,MOBILE,0,1,0.0,8.0
-2025-08-11,franquia spoleto,DESKTOP,0,1,0.0,37.0
-2025-08-11,franquia uza shoes,MOBILE,0,1,0.0,8.0
-2025-08-11,franquia vans,MOBILE,0,1,0.0,7.0
-2025-08-11,franquias de macarrão,MOBILE,0,1,0.0,90.0
-2025-08-11,franquias em shoppings,DESKTOP,0,1,0.0,59.0
-2025-08-11,franquias em shoppings,MOBILE,0,1,0.0,59.0
-2025-08-11,franquias havanna,DESKTOP,0,1,0.0,34.0
-2025-08-11,franquias havanna,MOBILE,0,1,0.0,32.0
-2025-08-11,franquias milon,DESKTOP,0,1,0.0,41.0
-2025-08-11,franquias milon,MOBILE,0,1,0.0,26.0
-2025-08-11,fundos imobiliarios shopping,DESKTOP,0,1,0.0,51.0
-2025-08-11,fórum de franquias,DESKTOP,0,1,0.0,42.0
-2025-08-11,garden shopping joinville,MOBILE,0,3,0.0,11.666666666666666
-2025-08-11,garten,DESKTOP,0,8,0.0,8.75
-2025-08-11,garten,MOBILE,0,19,0.0,10.105263157894736
-2025-08-11,garten center,DESKTOP,0,1,0.0,8.0
-2025-08-11,garten joinville,MOBILE,0,2,0.0,10.5
-2025-08-11,garten shopping,DESKTOP,0,34,0.0,6.294117647058823
-2025-08-11,garten shopping,MOBILE,0,43,0.0,9.837209302325581
-2025-08-11,garten shopping fotos,MOBILE,0,1,0.0,6.0
-2025-08-11,garten shopping joinville,DESKTOP,0,3,0.0,7.666666666666667
-2025-08-11,garten shopping joinville,MOBILE,0,3,0.0,9.333333333333334
-2025-08-11,garten shopping joinville lojas,DESKTOP,0,11,0.0,7.636363636363637
-2025-08-11,garten shopping lojas,MOBILE,0,2,0.0,12.5
-2025-08-11,gartrn,MOBILE,0,1,0.0,11.0
-2025-08-11,girafas menu,DESKTOP,0,1,0.0,66.0
-2025-08-11,giraffas,DESKTOP,0,6,0.0,35.0
-2025-08-11,giraffas,MOBILE,0,3,0.0,20.333333333333332
-2025-08-11,giraffas alphaville,DESKTOP,0,1,0.0,10.0
-2025-08-11,giraffas joinville,MOBILE,0,1,0.0,11.0
-2025-08-11,giraffas lajeado fotos,MOBILE,0,1,0.0,4.0
-2025-08-11,giraffas norte shopping,DESKTOP,0,1,0.0,10.0
-2025-08-11,giraffas onde tem,MOBILE,0,1,0.0,10.0
-2025-08-11,giraffas restaurante,DESKTOP,0,1,0.0,46.0
-2025-08-11,giraffas restaurante,MOBILE,0,1,0.0,19.0
-2025-08-11,gnc garten jlle,MOBILE,0,1,0.0,27.0
-2025-08-11,gogood,MOBILE,0,1,0.0,8.0
-2025-08-11,goldko franquia,DESKTOP,0,1,0.0,12.0
-2025-08-11,goldko franquia,MOBILE,0,1,0.0,11.0
-2025-08-11,goldko lojas,MOBILE,0,1,0.0,2.0
-2025-08-11,grand cru bh shopping,DESKTOP,0,2,0.0,11.0
-2025-08-11,grand cru morumbi,MOBILE,0,1,0.0,14.0
-2025-08-11,griletto,MOBILE,0,1,0.0,7.0
-2025-08-11,groupon balneario camboriu,DESKTOP,0,1,0.0,40.0
-2025-08-11,grupo almeida,DESKTOP,0,1,0.0,8.0
-2025-08-11,grupo almeida,MOBILE,0,1,0.0,7.0
-2025-08-11,grupo shopping,DESKTOP,0,1,0.0,19.0
-2025-08-11,guraffas,MOBILE,0,1,0.0,7.0
-2025-08-11,historia da marca calvin klein,DESKTOP,0,1,0.0,76.0
-2025-08-11,hope continente shopping,MOBILE,0,1,0.0,11.0
-2025-08-11,hoteis almeida,MOBILE,0,1,0.0,85.0
-2025-08-11,hugo boss balneario camboriu,DESKTOP,0,1,0.0,7.0
-2025-08-11,imagens de ana shopping,MOBILE,0,1,0.0,3.0
-2025-08-11,imagens de balneário shopping,MOBILE,0,7,0.0,3.2857142857142856
-2025-08-11,imagens de cobasi norte shopping,MOBILE,0,1,0.0,3.0
-2025-08-11,imagens de garten shopping,MOBILE,0,2,0.0,3.0
-2025-08-11,imagens de shopping casa e design,MOBILE,0,1,0.0,4.0
-2025-08-11,imagens de shopping neumarkt,MOBILE,0,3,0.0,4.0
-2025-08-11,imagens de shopping santa ursula,MOBILE,0,1,0.0,2.0
-2025-08-11,imaginario loja,MOBILE,0,1,0.0,6.0
-2025-08-11,imaginarium joinville,DESKTOP,0,3,0.0,7.666666666666667
-2025-08-11,imaginarium loja,MOBILE,0,3,0.0,6.666666666666667
-2025-08-11,inauguração norte shopping,TABLET,0,1,0.0,6.0
-2025-08-11,jaime almeida junior,MOBILE,0,1,0.0,2.0
-2025-08-11,jaimes,TABLET,0,1,0.0,7.0
-2025-08-11,jaimes almeida junior,MOBILE,0,6,0.0,1.6666666666666665
-2025-08-11,jaimes almeida junior filhos,MOBILE,0,1,0.0,5.0
-2025-08-11,jaj brasil investimentos e participacoes ltda,DESKTOP,0,2,0.0,9.0
-2025-08-11,jaj brasil investimentos e participacoes ltda,MOBILE,0,1,0.0,9.0
-2025-08-11,james almeida,MOBILE,0,1,0.0,1.0
-2025-08-11,james almeida junior,DESKTOP,0,1,0.0,1.0
-2025-08-11,james almeida junior,MOBILE,0,1,0.0,4.0
-2025-08-11,joge,DESKTOP,0,15,0.0,12.066666666666666
-2025-08-11,joge,MOBILE,0,11,0.0,9.363636363636363
-2025-08-11,joinville garten shopping,DESKTOP,0,1,0.0,5.0
-2025-08-11,joinville garten shopping,MOBILE,0,1,0.0,11.0
-2025-08-11,joinville garten shopping cinema,DESKTOP,0,1,0.0,21.0
-2025-08-11,joinville garten shopping cinema,MOBILE,0,1,0.0,22.0
-2025-08-11,joinville tem shopping,MOBILE,0,1,0.0,12.0
-2025-08-11,jr center,MOBILE,0,2,0.0,6.5
-2025-08-11,jr malls,DESKTOP,0,2,0.0,9.0
-2025-08-11,jr ri,DESKTOP,0,1,0.0,3.0
-2025-08-11,ju privacy,DESKTOP,0,1,0.0,15.0
-2025-08-11,junior almeida,DESKTOP,0,1,0.0,31.0
-2025-08-11,kfc santa catarina,MOBILE,0,1,0.0,6.0
-2025-08-11,kopenhagen joinville,DESKTOP,0,1,0.0,8.0
-2025-08-11,kopenhagen joinville,MOBILE,0,1,0.0,6.0
-2025-08-11,lacoste shopping,MOBILE,0,1,0.0,12.0
-2025-08-11,lauf loja,MOBILE,0,4,0.0,6.5
-2025-08-11,lavanderia,DESKTOP,0,1,0.0,11.0
-2025-08-11,lavanderia,MOBILE,0,12,0.0,6.583333333333333
-2025-08-11,lavanderia norte shopping,MOBILE,0,1,0.0,14.0
-2025-08-11,lavanderia santa catarina,MOBILE,0,1,0.0,8.0
-2025-08-11,lavandrria,MOBILE,0,1,0.0,8.0
-2025-08-11,levi levi jeans,MOBILE,0,1,0.0,54.0
-2025-08-11,levi s jeans,DESKTOP,0,1,0.0,35.0
-2025-08-11,levis,DESKTOP,0,2,0.0,10.5
-2025-08-11,levis juniors,DESKTOP,0,1,0.0,3.0
-2025-08-11,lez a lez lojas,DESKTOP,0,2,0.0,11.0
-2025-08-11,lez a lez lojas,MOBILE,0,9,0.0,12.222222222222221
-2025-08-11,lez a lez significado,MOBILE,0,1,0.0,11.0
-2025-08-11,lilica e tigor,DESKTOP,0,1,0.0,22.0
-2025-08-11,lilica e tigor,MOBILE,0,1,0.0,25.0
-2025-08-11,lilica loja,MOBILE,0,2,0.0,12.5
-2025-08-11,lilica ripilica tigor,DESKTOP,0,1,0.0,2.0
-2025-08-11,lilica&tigor,MOBILE,0,1,0.0,9.0
-2025-08-11,lindt balneário camboriú,MOBILE,0,2,0.0,6.5
-2025-08-11,lindt balneário camboriú,TABLET,0,1,0.0,6.0
-2025-08-11,livros de séries,DESKTOP,0,1,0.0,86.0
-2025-08-11,livros de séries,MOBILE,0,1,0.0,86.0
-2025-08-11,logo almeida,DESKTOP,0,2,0.0,8.5
-2025-08-11,loja ao lado do shopping neumarkt,MOBILE,0,1,0.0,11.0
-2025-08-11,loja artwalk,MOBILE,0,1,0.0,11.0
-2025-08-11,loja casa das cuecas,DESKTOP,0,1,0.0,27.0
-2025-08-11,loja centauro,DESKTOP,0,9,0.0,32.55555555555556
-2025-08-11,loja centauro,MOBILE,0,201,0.0,7.243781094527363
-2025-08-11,loja centauro,TABLET,0,1,0.0,3.0
-2025-08-11,loja centauro no shopping,MOBILE,0,1,0.0,6.0
-2025-08-11,loja centauros,MOBILE,0,1,0.0,7.0
-2025-08-11,loja centaurus,MOBILE,0,1,0.0,7.0
-2025-08-11,loja colcci,MOBILE,0,1,0.0,9.0
-2025-08-11,loja crocks,DESKTOP,0,1,0.0,9.0
-2025-08-11,loja crocs,MOBILE,0,1,0.0,8.0
-2025-08-11,loja crocs joinville,MOBILE,0,1,0.0,12.0
-2025-08-11,loja da centauro,MOBILE,0,16,0.0,6.3125
-2025-08-11,loja da centauros,MOBILE,0,4,0.0,3.5
-2025-08-11,loja da colcci,MOBILE,0,1,0.0,6.0
-2025-08-11,loja da forum,DESKTOP,0,1,0.0,67.0
-2025-08-11,loja da lilica ripilica,MOBILE,0,2,0.0,8.5
-2025-08-11,loja da taco,DESKTOP,0,1,0.0,9.0
-2025-08-11,loja da vans,DESKTOP,0,2,0.0,4.0
-2025-08-11,loja da vans,MOBILE,0,17,0.0,7.0588235294117645
-2025-08-11,loja de bebê balneário camboriú shopping,DESKTOP,0,1,0.0,47.0
-2025-08-11,loja de bebê continente shopping - são josé,DESKTOP,0,1,0.0,20.0
-2025-08-11,loja de crocs no shopping,MOBILE,0,3,0.0,6.0
-2025-08-11,loja de moveis artefacto,MOBILE,0,1,0.0,9.0
-2025-08-11,loja de tacos,MOBILE,0,1,0.0,11.0
-2025-08-11,loja lança perfume,MOBILE,0,9,0.0,7.111111111111111
-2025-08-11,loja lauf,MOBILE,0,1,0.0,7.0
-2025-08-11,loja lilica e tigor,MOBILE,0,1,0.0,9.0
-2025-08-11,loja lilica ripilica,MOBILE,0,5,0.0,7.8
-2025-08-11,loja melissa joinville,MOBILE,0,1,0.0,8.0
-2025-08-11,loja oceane,MOBILE,0,1,0.0,15.0
-2025-08-11,loja petite jolie norte shopping,MOBILE,0,1,0.0,9.0
-2025-08-11,loja riachuelo casa,MOBILE,0,3,0.0,6.666666666666667
-2025-08-11,loja richards,DESKTOP,0,3,0.0,14.0
-2025-08-11,loja richards,MOBILE,0,9,0.0,7.888888888888889
-2025-08-11,loja richards outlet,MOBILE,0,1,0.0,12.0
-2025-08-11,loja santa catarina,DESKTOP,0,1,0.0,43.0
-2025-08-11,loja shopping continente,MOBILE,0,1,0.0,100.0
-2025-08-11,loja shopping neumarkt,MOBILE,0,2,0.0,9.0
-2025-08-11,loja taco,MOBILE,0,1,0.0,6.0
-2025-08-11,loja vams,MOBILE,0,1,0.0,5.0
-2025-08-11,loja vans,DESKTOP,0,29,0.0,4.379310344827586
-2025-08-11,loja vans,MOBILE,0,50,0.0,9.52
-2025-08-11,lojas - continente shopping,MOBILE,0,2,0.0,14.0
-2025-08-11,lojas balneario shopping,MOBILE,0,2,0.0,9.5
-2025-08-11,lojas bauducco,DESKTOP,0,2,0.0,22.0
-2025-08-11,lojas canal concept,MOBILE,0,1,0.0,7.0
-2025-08-11,lojas centauro,DESKTOP,0,1,0.0,25.0
-2025-08-11,lojas centauro,MOBILE,0,6,0.0,7.0
-2025-08-11,lojas centauro norte shopping,MOBILE,0,1,0.0,105.0
-2025-08-11,lojas centauros,MOBILE,0,6,0.0,6.0
-2025-08-11,lojas continente shopping,DESKTOP,0,1,0.0,11.0
-2025-08-11,lojas continente shopping,MOBILE,0,5,0.0,13.4
-2025-08-11,lojas da centauro,MOBILE,0,1,0.0,12.0
-2025-08-11,lojas do continente shopping,MOBILE,0,1,0.0,10.0
-2025-08-11,lojas do shopping neumarkt,DESKTOP,0,1,0.0,9.0
-2025-08-11,lojas do shopping neumarkt,MOBILE,0,2,0.0,7.5
-2025-08-11,lojas em balneário camboriú,DESKTOP,0,1,0.0,31.0
-2025-08-11,lojas lilica e tigor,DESKTOP,0,1,0.0,23.0
-2025-08-11,lojas luz da lua,MOBILE,0,2,0.0,11.0
-2025-08-11,lojas maria filó,DESKTOP,0,1,0.0,50.0
-2025-08-11,lojas nacoes shopping,MOBILE,0,1,0.0,11.0
-2025-08-11,lojas naçoes shopping,MOBILE,0,2,0.0,10.5
-2025-08-11,lojas nações shopping criciuma,MOBILE,0,1,0.0,12.0
-2025-08-11,lojas neumarkt,DESKTOP,0,1,0.0,7.0
-2025-08-11,lojas no balneário shopping,MOBILE,0,1,0.0,14.0
-2025-08-11,lojas no shopping continente,MOBILE,0,2,0.0,36.5
-2025-08-11,lojas no shopping garten joinville,MOBILE,0,1,0.0,12.0
-2025-08-11,lojas precolandia,DESKTOP,0,1,0.0,51.0
-2025-08-11,lojas preçolandia,DESKTOP,0,1,0.0,59.0
-2025-08-11,lojas shopping balneario,DESKTOP,0,1,0.0,8.0
-2025-08-11,lojas shopping continente,MOBILE,0,1,0.0,10.0
-2025-08-11,lojas shopping nações,MOBILE,0,1,0.0,12.0
-2025-08-11,lojas shopping neumarkt,DESKTOP,0,1,0.0,6.0
-2025-08-11,lojas shopping neumarkt,MOBILE,0,1,0.0,8.0
-2025-08-11,lojas shopping norte blumenau,DESKTOP,0,1,0.0,9.0
-2025-08-11,lojas vans,DESKTOP,0,2,0.0,6.5
-2025-08-11,lojas vans,MOBILE,0,4,0.0,7.75
-2025-08-11,lojas vans shopping,MOBILE,0,1,0.0,5.0
-2025-08-11,lola santa,DESKTOP,0,1,0.0,2.0
-2025-08-11,loungerie calcinhas,DESKTOP,0,2,0.0,62.5
-2025-08-11,loungerie calcinhas,MOBILE,0,1,0.0,64.0
-2025-08-11,loungerie norte shopping,DESKTOP,0,1,0.0,10.0
-2025-08-11,magazine luiza balneário shopping,MOBILE,0,1,0.0,13.0
-2025-08-11,maior empresa de shopping,DESKTOP,0,1,0.0,46.0
-2025-08-11,maior shopping balneário camboriú,DESKTOP,0,1,0.0,12.0
-2025-08-11,maior shopping balneário camboriú,MOBILE,0,1,0.0,13.0
-2025-08-11,maior shopping blumenau,DESKTOP,0,2,0.0,8.0
-2025-08-11,maior shopping blumenau,MOBILE,0,3,0.0,9.666666666666666
-2025-08-11,maior shopping de blumenau,DESKTOP,0,1,0.0,10.0
-2025-08-11,maior shopping de blumenau,MOBILE,0,2,0.0,8.5
-2025-08-11,maior shopping de santa catarina,DESKTOP,0,1,0.0,1.0
-2025-08-11,maior shopping de santa catarina,MOBILE,0,3,0.0,9.0
-2025-08-11,mall malls,DESKTOP,0,1,0.0,46.0
-2025-08-11,marca de roupa canal,MOBILE,0,1,0.0,5.0
-2025-08-11,marca santa lolla,MOBILE,0,4,0.0,5.25
-2025-08-11,maria filó loja,MOBILE,0,1,0.0,74.0
-2025-08-11,market sh,MOBILE,0,1,0.0,68.0
-2025-08-11,mascote da sipat,DESKTOP,0,1,0.0,85.0
-2025-08-11,mc donalds shopping boa vista,MOBILE,0,2,0.0,15.0
-2025-08-11,mega fan app,DESKTOP,0,1,0.0,8.0
-2025-08-11,melissa almeida,MOBILE,0,1,0.0,18.0
-2025-08-11,melissa franquia,DESKTOP,0,1,0.0,28.0
-2025-08-11,melissa shop,MOBILE,0,4,0.0,6.75
-2025-08-11,melissa shopping palladium,DESKTOP,0,1,0.0,10.0
-2025-08-11,mercado continente shopping,MOBILE,0,1,0.0,11.0
-2025-08-11,mk innovates photos,MOBILE,0,1,0.0,3.0
-2025-08-11,moda casa riachuelo,MOBILE,0,1,0.0,4.0
-2025-08-11,montana gril,MOBILE,0,1,0.0,5.0
-2025-08-11,montana grill,DESKTOP,0,10,0.0,10.0
-2025-08-11,montana grill,MOBILE,0,12,0.0,4.166666666666666
-2025-08-11,montanha grill,MOBILE,0,4,0.0,8.0
-2025-08-11,mr cheney norte shopping,MOBILE,0,3,0.0,10.0
-2025-08-11,mundo jurrasico,MOBILE,0,1,0.0,11.0
-2025-08-11,mundo jurássico,DESKTOP,0,1,0.0,12.0
-2025-08-11,mundo jurássico,MOBILE,0,4,0.0,4.75
-2025-08-11,mundo verde - joinville,DESKTOP,0,2,0.0,10.0
-2025-08-11,mundo verde - joinville,MOBILE,0,1,0.0,10.0
-2025-08-11,mundo verde americas shopping,MOBILE,0,1,0.0,7.0
-2025-08-11,mundo verde franquia,DESKTOP,0,1,0.0,21.0
-2025-08-11,museu da ilusão,DESKTOP,0,1,0.0,53.0
-2025-08-11,nacho men,MOBILE,0,2,0.0,8.5
-2025-08-11,nachomen,MOBILE,0,1,0.0,10.0
-2025-08-11,nacoes,DESKTOP,0,1,0.0,6.0
-2025-08-11,nacoes,MOBILE,0,2,0.0,9.0
-2025-08-11,nacoes shoping,MOBILE,0,3,0.0,9.0
-2025-08-11,nacoes shopping,DESKTOP,0,6,0.0,7.166666666666667
-2025-08-11,nacoes shopping,MOBILE,0,15,0.0,10.933333333333334
-2025-08-11,nacoes shopping criciuma,MOBILE,0,4,0.0,7.25
-2025-08-11,nações shopping criciúma,DESKTOP,0,5,0.0,6.6
-2025-08-11,naçoes,DESKTOP,0,2,0.0,6.5
-2025-08-11,naçoes,MOBILE,0,1,0.0,12.0
-2025-08-11,naçoes shopping,DESKTOP,0,4,0.0,5.0
-2025-08-11,naçoes shopping,MOBILE,0,5,0.0,7.8
-2025-08-11,nações,DESKTOP,0,2,0.0,10.5
-2025-08-11,nações,MOBILE,0,2,0.0,14.0
-2025-08-11,nações shopping,MOBILE,0,116,0.0,10.775862068965518
-2025-08-11,nações shopping criciuma,DESKTOP,0,1,0.0,3.0
-2025-08-11,nações shopping criciuma,MOBILE,0,12,0.0,5.083333333333333
-2025-08-11,nações shopping criciuma,TABLET,0,1,0.0,5.0
-2025-08-11,nações shopping criciúma,DESKTOP,0,1,0.0,3.0
-2025-08-11,nações shopping criciúma,MOBILE,0,1,0.0,9.0
-2025-08-11,nações shopping fotos,MOBILE,0,1,0.0,7.0
-2025-08-11,nações shopping lojas,DESKTOP,0,1,0.0,9.0
-2025-08-11,nações shopping lojas,MOBILE,0,2,0.0,11.5
-2025-08-11,nba store brasil,DESKTOP,0,1,0.0,59.0
-2025-08-11,nemarkt,MOBILE,0,1,0.0,7.0
-2025-08-11,neumarket,DESKTOP,0,3,0.0,6.333333333333333
-2025-08-11,neumarket,MOBILE,0,2,0.0,6.5
-2025-08-11,neumarket shopping,DESKTOP,0,2,0.0,4.5
-2025-08-11,neumarkt,DESKTOP,0,26,0.0,5.3076923076923075
-2025-08-11,neumarkt,MOBILE,0,33,0.0,9.363636363636363
-2025-08-11,neumarkt blumenau,DESKTOP,0,1,0.0,4.0
-2025-08-11,neumarkt lojas,DESKTOP,0,2,0.0,9.0
-2025-08-11,neumarkt lojas,MOBILE,0,1,0.0,11.0
-2025-08-11,neumarkt shopping,DESKTOP,0,14,0.0,7.0
-2025-08-11,neumarkt shopping,MOBILE,0,61,0.0,10.737704918032787
-2025-08-11,neumarkt shopping blumenau,MOBILE,0,9,0.0,8.11111111111111
-2025-08-11,neumartk,DESKTOP,0,1,0.0,4.0
-2025-08-11,newbalance,DESKTOP,0,1,0.0,10.0
-2025-08-11,newmarkt,MOBILE,0,3,0.0,6.333333333333333
-2025-08-11,norte shopping blumenau,DESKTOP,0,1,0.0,6.0
-2025-08-11,norte shopping blumenau,MOBILE,0,4,0.0,10.25
-2025-08-11,norte shopping blumenau lojas,MOBILE,0,2,0.0,12.0
-2025-08-11,o que significa santa lolla,MOBILE,0,1,0.0,9.0
-2025-08-11,oaklen,DESKTOP,0,1,0.0,3.0
-2025-08-11,oaklen,MOBILE,0,3,0.0,8.666666666666668
-2025-08-11,oceane loja,DESKTOP,0,7,0.0,57.714285714285715
-2025-08-11,oceane trabalhe conosco,DESKTOP,0,1,0.0,17.0
-2025-08-11,onde tem loja da centauro,MOBILE,0,2,0.0,9.0
-2025-08-11,osklen balneario camboriu,MOBILE,0,1,0.0,11.0
-2025-08-11,otica diniz,DESKTOP,0,6,0.0,10.0
-2025-08-11,otica diniz,MOBILE,0,26,0.0,3.076923076923077
-2025-08-11,otica diniz conjunto nacional,DESKTOP,0,1,0.0,11.0
-2025-08-11,otica diniz cuiabá,DESKTOP,0,1,0.0,25.0
-2025-08-11,otica diniz itatiba,DESKTOP,0,1,0.0,10.0
-2025-08-11,oticas diniz,DESKTOP,0,5,0.0,20.4
-2025-08-11,oticas diniz,MOBILE,0,36,0.0,3.0
-2025-08-11,pampili franquia,DESKTOP,0,1,0.0,22.0
-2025-08-11,papel craft papelaria,MOBILE,0,1,0.0,71.0
-2025-08-11,paris 6 bistro balneario camboriu fotos,MOBILE,0,1,0.0,8.0
-2025-08-11,paris 6 restaurante sao paulo,DESKTOP,0,1,0.0,98.0
-2025-08-11,parmeggio,MOBILE,0,1,0.0,3.0
-2025-08-11,passaporte joinville,MOBILE,0,1,0.0,13.0
-2025-08-11,passaporte joinville garten,MOBILE,0,1,0.0,10.0
-2025-08-11,pep garten shopping,DESKTOP,0,1,0.0,9.0
-2025-08-11,photos de wok de jin,MOBILE,0,1,0.0,3.0
-2025-08-11,pizza hut norte shopping,DESKTOP,0,1,0.0,31.0
-2025-08-11,pizzaria hurt,DESKTOP,0,1,0.0,4.0
-2025-08-11,pizzaria hut,MOBILE,0,7,0.0,6.571428571428571
-2025-08-11,pizzaria shopping,MOBILE,0,1,0.0,11.0
-2025-08-11,plataformas de benefícios que incluem programas de condicionamento físico,DESKTOP,0,1,0.0,18.0
-2025-08-11,plie shopping,MOBILE,0,1,0.0,12.0
-2025-08-11,policia federal de joinville,MOBILE,0,6,0.0,13.0
-2025-08-11,policia federal garten shopping,MOBILE,0,1,0.0,6.0
-2025-08-11,policia federal horário de atendimento,DESKTOP,0,1,0.0,11.0
-2025-08-11,policia federal joinville,DESKTOP,0,1,0.0,62.0
-2025-08-11,policia federal joinville,MOBILE,0,1,0.0,54.0
-2025-08-11,policia federal joinville garten shopping,MOBILE,0,1,0.0,7.0
-2025-08-11,policia federal nacoes shopping,DESKTOP,0,3,0.0,9.333333333333334
-2025-08-11,policia federal passaporte joinville,MOBILE,0,2,0.0,13.0
-2025-08-11,policia federal shopping garten,MOBILE,0,4,0.0,6.5
-2025-08-11,polícia federal joinville garten shopping telefone,DESKTOP,0,5,0.0,8.4
-2025-08-11,polícia federal joinville passaporte horário de atendimento,DESKTOP,0,1,0.0,11.0
-2025-08-11,popeyes,MOBILE,0,3,0.0,2.0
-2025-08-11,popeyes joinville,MOBILE,0,5,0.0,7.4
-2025-08-11,portal almeida,DESKTOP,0,2,0.0,8.5
-2025-08-11,portal almeida,MOBILE,0,6,0.0,7.666666666666667
-2025-08-11,portalalmeida,DESKTOP,0,1,0.0,9.0
-2025-08-11,premio abrasce,DESKTOP,0,1,0.0,20.0
-2025-08-11,presentes para encantar,DESKTOP,0,1,0.0,45.0
-2025-08-11,preçolandia lojas,DESKTOP,0,1,0.0,64.0
-2025-08-11,preçolandia lojas,MOBILE,0,1,0.0,54.0
-2025-08-11,preçolandia lojas shopping,DESKTOP,0,1,0.0,42.0
-2025-08-11,preçolandia presentes,MOBILE,0,1,0.0,35.0
-2025-08-11,privacy @almeidal,MOBILE,0,2,0.0,7.0
-2025-08-11,pro quality,MOBILE,0,2,0.0,10.0
-2025-08-11,pro quality academia,MOBILE,0,1,0.0,8.0
-2025-08-11,promoção cinema balneário shopping,MOBILE,0,1,0.0,14.0
-2025-08-11,promoção garten shopping joinville,MOBILE,0,1,0.0,8.0
-2025-08-11,promoção shopping balneario camboriu,DESKTOP,0,1,0.0,3.0
-2025-08-11,promoção veja um milhão,MOBILE,0,1,0.0,28.0
-2025-08-11,proquality,MOBILE,0,2,0.0,18.5
-2025-08-11,proquality academia,MOBILE,0,1,0.0,14.0
-2025-08-11,puket joinville,MOBILE,0,1,0.0,7.0
-2025-08-11,quais shoppings tem centauro,MOBILE,0,1,0.0,4.0
-2025-08-11,qual maior shopping de balneário camboriú,MOBILE,0,1,0.0,15.0
-2025-08-11,qual melhor shopping de joinville,MOBILE,0,1,0.0,12.0
-2025-08-11,qual o maior shopping de blumenau,MOBILE,0,1,0.0,12.0
-2025-08-11,qual o maior shopping de santa catarina,MOBILE,0,1,0.0,10.0
-2025-08-11,qual o maior shopping de santa catarina,TABLET,0,1,0.0,9.0
-2025-08-11,qual o melhor shopping de balneário camboriú,MOBILE,0,1,0.0,18.0
-2025-08-11,qual o melhor shopping de blumenau,DESKTOP,0,1,0.0,16.0
-2025-08-11,qual o melhor shopping de joinville,MOBILE,0,1,0.0,15.0
-2025-08-11,qual o melhor shopping em balneário camboriú,DESKTOP,0,1,0.0,16.0
-2025-08-11,qual tag estavionamento shopping.continente,MOBILE,0,2,0.0,9.0
-2025-08-11,qual é o maior shopping de santa catarina,MOBILE,0,1,0.0,1.0
-2025-08-11,quality shopping center fotos,MOBILE,0,1,0.0,4.0
-2025-08-11,quanto custa uma franquia da petite jolie,MOBILE,0,1,0.0,7.0
-2025-08-11,quanto custa uma franquia da santa lolla,MOBILE,0,1,0.0,12.0
-2025-08-11,quantos shopping tem em blumenau,MOBILE,0,1,0.0,10.0
-2025-08-11,quantos shopping tem em florianópolis,MOBILE,0,2,0.0,11.0
-2025-08-11,quantos shopping tem em joinville,MOBILE,0,2,0.0,10.5
-2025-08-11,quantos shoppings tem em balneário camboriú,MOBILE,0,3,0.0,13.0
-2025-08-11,quantos shoppings tem em joinville,MOBILE,0,1,0.0,7.0
-2025-08-11,quiosque brasil cacau,DESKTOP,0,1,0.0,13.0
-2025-08-11,quiosque franquias,DESKTOP,0,1,0.0,98.0
-2025-08-11,quiosque franquias,MOBILE,0,1,0.0,90.0
-2025-08-11,rede de shopping,DESKTOP,0,1,0.0,9.0
-2025-08-11,resort of hope,DESKTOP,0,1,0.0,72.0
-2025-08-11,restaurantes norte shopping blumenau,MOBILE,0,2,0.0,8.5
-2025-08-11,resultado ju,MOBILE,0,1,0.0,7.0
-2025-08-11,resultados junio,DESKTOP,0,1,0.0,12.0
-2025-08-11,riachuelo casa,MOBILE,0,47,0.0,6.148936170212766
-2025-08-11,riachuelo casa,TABLET,0,1,0.0,6.0
-2025-08-11,riachuelo casa decoração,MOBILE,0,1,0.0,6.0
-2025-08-11,riachuelo casa florianopolis,MOBILE,0,1,0.0,5.0
-2025-08-11,riachuelo casa lojas,MOBILE,0,2,0.0,7.5
-2025-08-11,riachuelo casas,DESKTOP,0,2,0.0,4.5
-2025-08-11,riachuelo casas,MOBILE,0,1,0.0,8.0
-2025-08-11,riachuelo dentro de 1,DESKTOP,0,1,0.0,54.0
-2025-08-11,riachuelo dentro de 1,MOBILE,0,1,0.0,50.0
-2025-08-11,riachuelo garten,DESKTOP,0,1,0.0,11.0
-2025-08-11,riachuelo garten,MOBILE,0,1,0.0,13.0
-2025-08-11,riachuelo home,MOBILE,0,2,0.0,9.0
-2025-08-11,riachuelo moda casa,DESKTOP,0,1,0.0,6.0
-2025-08-11,riachuelo moda casa,MOBILE,0,1,0.0,15.0
-2025-08-11,riachuelocasa,DESKTOP,0,2,0.0,6.0
-2025-08-11,riachuelocasa,MOBILE,0,4,0.0,6.0
-2025-08-11,ricahrds,MOBILE,0,3,0.0,6.0
-2025-08-11,richards,DESKTOP,0,1,0.0,5.0
-2025-08-11,richards,MOBILE,0,277,0.0,6.054151624548736
-2025-08-11,richards,TABLET,0,5,0.0,6.4
-2025-08-11,richards loja,DESKTOP,0,1,0.0,9.0
-2025-08-11,richards loja,MOBILE,0,43,0.0,7.116279069767442
-2025-08-11,richards shopping recife,MOBILE,0,3,0.0,12.0
-2025-08-11,richarfs,MOBILE,0,1,0.0,6.0
-2025-08-11,richats,MOBILE,0,1,0.0,6.0
-2025-08-11,ricjards,MOBILE,0,1,0.0,5.0
-2025-08-11,rixhards,MOBILE,0,1,0.0,5.0
-2025-08-11,rochards,MOBILE,0,2,0.0,6.0
-2025-08-11,ruchards,MOBILE,0,1,0.0,6.0
-2025-08-11,salinas loja,MOBILE,0,1,0.0,11.0
-2025-08-11,salinas shopping,DESKTOP,0,1,0.0,25.0
-2025-08-11,salinas shopping,MOBILE,0,1,0.0,27.0
-2025-08-11,santa lolla,DESKTOP,0,1,0.0,9.0
-2025-08-11,santa lolla fotos,MOBILE,0,1,0.0,2.0
-2025-08-11,santa lolla lojas,DESKTOP,0,1,0.0,43.0
-2025-08-11,santa ursula ribeirao preto,DESKTOP,0,5,0.0,21.4
-2025-08-11,santa ursula ribeirao preto,MOBILE,0,1,0.0,22.0
-2025-08-11,santa ursula ribeirão preto,DESKTOP,0,1,0.0,6.0
-2025-08-11,santa ursula shopping ribeirão preto,DESKTOP,0,1,0.0,14.0
-2025-08-11,santa ursula shopping ribeirão preto,MOBILE,0,1,0.0,17.0
-2025-08-11,schutz,DESKTOP,0,13,0.0,2.8461538461538463
-2025-08-11,schutz,MOBILE,0,17,0.0,2.5882352941176467
-2025-08-11,schutz continente shopping,MOBILE,0,1,0.0,9.0
-2025-08-11,schutz é brasileira,DESKTOP,0,2,0.0,1.0
-2025-08-11,schutz é brasileira,MOBILE,0,2,0.0,5.0
-2025-08-11,schutz é uma marca brasileira,MOBILE,0,1,0.0,12.0
-2025-08-11,secadora omo,MOBILE,0,1,0.0,6.0
-2025-08-11,sephora balneario,DESKTOP,0,1,0.0,20.0
-2025-08-11,sephora camboriu,DESKTOP,0,1,0.0,27.0
-2025-08-11,sho center,DESKTOP,0,1,0.0,48.0
-2025-08-11,shoopings,MOBILE,0,1,0.0,3.0
-2025-08-11,shoping em blumenau,DESKTOP,0,1,0.0,9.0
-2025-08-11,shoping garten,DESKTOP,0,1,0.0,5.0
-2025-08-11,shoping garten,MOBILE,0,1,0.0,8.0
-2025-08-11,shoping joinville,MOBILE,0,1,0.0,12.0
-2025-08-11,shoping neumarkt,DESKTOP,0,1,0.0,4.0
-2025-08-11,shopins,MOBILE,0,2,0.0,3.0
-2025-08-11,shopping almeida junior balneario camboriu,DESKTOP,0,1,0.0,2.0
-2025-08-11,shopping balneario,DESKTOP,0,2,0.0,13.5
-2025-08-11,shopping balneario camboriu,DESKTOP,0,7,0.0,7.428571428571429
-2025-08-11,shopping balneario camboriu,MOBILE,0,2,0.0,13.5
-2025-08-11,shopping balneário,DESKTOP,0,2,0.0,62.5
-2025-08-11,shopping balneário camboriú,DESKTOP,0,12,0.0,7.166666666666667
-2025-08-11,shopping balneário camboriú,MOBILE,0,8,0.0,11.125
-2025-08-11,shopping blumenau,DESKTOP,0,1,0.0,17.0
-2025-08-11,shopping blumenau neumarkt,DESKTOP,0,2,0.0,3.0
-2025-08-11,shopping blumenau neumarkt,MOBILE,0,6,0.0,6.0
-2025-08-11,shopping camboriu,MOBILE,0,4,0.0,10.5
-2025-08-11,shopping centauro,MOBILE,0,1,0.0,15.0
-2025-08-11,shopping center,DESKTOP,0,2,0.0,28.0
-2025-08-11,shopping center,MOBILE,0,1,0.0,50.0
-2025-08-11,shopping center balneário camboriú,MOBILE,0,2,0.0,10.5
-2025-08-11,shopping center esg strategies,DESKTOP,0,1,0.0,55.0
-2025-08-11,shopping center florianopolis,MOBILE,0,1,0.0,12.0
-2025-08-11,shopping center mall near me,DESKTOP,0,1,0.0,6.0
-2025-08-11,shopping centers,DESKTOP,0,14,0.0,13.214285714285714
-2025-08-11,shopping centers and malls,DESKTOP,0,1,0.0,39.0
-2025-08-11,shopping centers em florianópolis,DESKTOP,0,1,0.0,9.0
-2025-08-11,shopping centers em florianópolis,MOBILE,0,1,0.0,10.0
-2025-08-11,"shopping centers, brazil",DESKTOP,0,1,0.0,38.0
-2025-08-11,shopping com lavanderia,MOBILE,0,1,0.0,3.0
-2025-08-11,shopping continente,DESKTOP,0,24,0.0,5.666666666666667
-2025-08-11,shopping continente,MOBILE,0,125,0.0,8.64
-2025-08-11,shopping continente,TABLET,0,3,0.0,10.666666666666666
-2025-08-11,shopping continente florianópolis,DESKTOP,0,1,0.0,7.0
-2025-08-11,shopping continente florianópolis,MOBILE,0,5,0.0,9.4
-2025-08-11,shopping continente lojas,DESKTOP,0,1,0.0,11.0
-2025-08-11,shopping continente lojas,TABLET,0,1,0.0,27.0
-2025-08-11,shopping continente sc,DESKTOP,0,1,0.0,5.0
-2025-08-11,shopping continente sc,MOBILE,0,2,0.0,11.0
-2025-08-11,shopping continete,MOBILE,0,1,0.0,8.0
-2025-08-11,shopping criciuma nações,MOBILE,0,1,0.0,10.0
-2025-08-11,shopping das nacoes,DESKTOP,0,1,0.0,4.0
-2025-08-11,shopping das naçoes,MOBILE,0,1,0.0,8.0
-2025-08-11,shopping das nações,DESKTOP,0,1,0.0,5.0
-2025-08-11,shopping das nações,MOBILE,0,7,0.0,10.142857142857142
-2025-08-11,shopping das nações criciuma,MOBILE,0,1,0.0,7.0
-2025-08-11,shopping das nações em criciúma,MOBILE,0,1,0.0,8.0
-2025-08-11,shopping de balneário camboriú,MOBILE,0,1,0.0,12.0
-2025-08-11,shopping em balneário camboriú,MOBILE,0,2,0.0,15.5
-2025-08-11,shopping em bc,DESKTOP,0,1,0.0,12.0
-2025-08-11,shopping em blumenau,MOBILE,0,3,0.0,12.0
-2025-08-11,shopping em blumenau santa catarina,DESKTOP,0,1,0.0,2.0
-2025-08-11,shopping em blumenau santa catarina,MOBILE,0,4,0.0,11.25
-2025-08-11,shopping em florianopolis,MOBILE,0,1,0.0,17.0
-2025-08-11,shopping em joinville,DESKTOP,0,1,0.0,11.0
-2025-08-11,shopping em joinville,MOBILE,0,8,0.0,10.875
-2025-08-11,shopping em joinville santa catarina,MOBILE,0,1,0.0,12.0
-2025-08-11,shopping em joinville sc,MOBILE,0,2,0.0,11.0
-2025-08-11,shopping em santa catarina,DESKTOP,0,1,0.0,10.0
-2025-08-11,shopping em santa catarina,MOBILE,0,1,0.0,12.0
-2025-08-11,shopping florianopolis,DESKTOP,0,2,0.0,17.0
-2025-08-11,shopping florianopolis,MOBILE,0,5,0.0,12.8
-2025-08-11,shopping florianópolis,DESKTOP,0,1,0.0,19.0
-2025-08-11,shopping garden joinville,MOBILE,0,3,0.0,11.666666666666666
-2025-08-11,shopping gartem,MOBILE,0,3,0.0,7.0
-2025-08-11,shopping garten,DESKTOP,0,15,0.0,5.466666666666667
-2025-08-11,shopping garten,MOBILE,0,52,0.0,7.865384615384615
-2025-08-11,shopping garten joinville,DESKTOP,0,8,0.0,6.375
-2025-08-11,shopping garten joinville,MOBILE,0,12,0.0,9.083333333333334
-2025-08-11,shopping garten joinville horario de atendimento,DESKTOP,0,1,0.0,33.0
-2025-08-11,shopping garten joinville horario de atendimento,MOBILE,0,1,0.0,34.0
-2025-08-11,shopping garten joinville lojas,DESKTOP,0,1,0.0,11.0
-2025-08-11,shopping joinvile,MOBILE,0,3,0.0,12.0
-2025-08-11,shopping joinville,DESKTOP,0,8,0.0,11.0
-2025-08-11,shopping joinville,MOBILE,0,37,0.0,11.81081081081081
-2025-08-11,shopping joinville sc,MOBILE,0,1,0.0,11.0
-2025-08-11,shopping joiville,MOBILE,0,2,0.0,12.0
-2025-08-11,shopping mall,DESKTOP,0,2,0.0,11.0
-2025-08-11,shopping mall,MOBILE,0,4,0.0,7.25
-2025-08-11,shopping nacoes,MOBILE,0,3,0.0,6.666666666666667
-2025-08-11,shopping nacoes criciuma,DESKTOP,0,1,0.0,5.0
-2025-08-11,shopping naçoes,MOBILE,0,1,0.0,8.0
-2025-08-11,shopping nações,DESKTOP,0,6,0.0,4.166666666666666
-2025-08-11,shopping nações,MOBILE,0,23,0.0,8.652173913043478
-2025-08-11,shopping nações criciúma,DESKTOP,0,3,0.0,4.0
-2025-08-11,shopping nações criciúma,MOBILE,0,6,0.0,7.666666666666667
-2025-08-11,shopping nações unidas,DESKTOP,0,1,0.0,77.0
-2025-08-11,shopping neumark,DESKTOP,0,1,0.0,5.0
-2025-08-11,shopping neumark,MOBILE,0,1,0.0,8.0
-2025-08-11,shopping neumarket,DESKTOP,0,1,0.0,4.0
-2025-08-11,shopping neumarkt,DESKTOP,0,33,0.0,4.363636363636363
-2025-08-11,shopping neumarkt,MOBILE,0,125,0.0,8.888
-2025-08-11,shopping neumarkt blumenau,DESKTOP,0,4,0.0,3.75
-2025-08-11,shopping neumarkt blumenau,MOBILE,0,5,0.0,6.4
-2025-08-11,shopping neumarkt blumenau lojas,DESKTOP,0,2,0.0,7.5
-2025-08-11,shopping neumarkt blumenau lojas,MOBILE,0,5,0.0,8.2
-2025-08-11,shopping neumarkt lojas,DESKTOP,0,4,0.0,6.5
-2025-08-11,shopping no centro de florianópolis,DESKTOP,0,2,0.0,26.0
-2025-08-11,shopping norte blumenau,DESKTOP,0,2,0.0,10.5
-2025-08-11,shopping norte blumenau,MOBILE,0,1,0.0,23.0
-2025-08-11,shopping santa catarina,DESKTOP,0,1,0.0,30.0
-2025-08-11,shopping santa ursula ribeirão preto,MOBILE,0,1,0.0,19.0
-2025-08-11,shopping santa ursula ribeirão preto lojas,MOBILE,0,1,0.0,41.0
-2025-08-11,shoppings,DESKTOP,0,8,0.0,13.625
-2025-08-11,shoppings,MOBILE,0,24,0.0,3.2083333333333335
-2025-08-11,shoppings balneário camboriú,DESKTOP,0,1,0.0,11.0
-2025-08-11,shoppings balneário camboriú,MOBILE,0,1,0.0,11.0
-2025-08-11,shoppings blumenau,MOBILE,0,1,0.0,11.0
-2025-08-11,shoppings centers,DESKTOP,0,2,0.0,29.5
-2025-08-11,shoppings de balneário camboriú,MOBILE,0,1,0.0,12.0
-2025-08-11,shoppings de blumenau,DESKTOP,0,1,0.0,11.0
-2025-08-11,shoppings de blumenau,MOBILE,0,1,0.0,12.0
-2025-08-11,shoppings de santa catarina,DESKTOP,0,1,0.0,5.0
-2025-08-11,shoppings de santa catarina,MOBILE,0,2,0.0,5.0
-2025-08-11,shoppings em balneário camboriú,DESKTOP,0,1,0.0,13.0
-2025-08-11,shoppings em balneário camboriú,MOBILE,0,1,0.0,13.0
-2025-08-11,shoppings em blumenau,DESKTOP,0,1,0.0,10.0
-2025-08-11,shoppings em blumenau,MOBILE,0,2,0.0,10.5
-2025-08-11,shoppings em joinville,DESKTOP,0,1,0.0,11.0
-2025-08-11,shoppings em joinville,MOBILE,0,1,0.0,11.0
-2025-08-11,shoppings florianópolis,MOBILE,0,2,0.0,20.0
-2025-08-11,shoppings no brasil,DESKTOP,0,1,0.0,43.0
-2025-08-11,shuts,MOBILE,0,1,0.0,3.0
-2025-08-11,shutsz,DESKTOP,0,1,0.0,2.0
-2025-08-11,shutz,MOBILE,0,1,0.0,3.0
-2025-08-11,simple organic balneário camboriú,MOBILE,0,1,0.0,12.0
-2025-08-11,site da lez a lez,DESKTOP,0,1,0.0,58.0
-2025-08-11,site imaginarium loja,DESKTOP,0,1,0.0,75.0
-2025-08-11,site imaginarium loja,MOBILE,0,1,0.0,75.0
-2025-08-11,site junior,DESKTOP,0,3,0.0,58.666666666666664
-2025-08-11,site preçolandia,DESKTOP,0,1,0.0,92.0
-2025-08-11,sorteio 4,DESKTOP,0,1,0.0,77.0
-2025-08-11,sorteio de carro,DESKTOP,0,1,0.0,63.0
-2025-08-11,sorteio do carro,DESKTOP,0,2,0.0,93.5
-2025-08-11,soulq,MOBILE,0,1,0.0,3.0
-2025-08-11,souq,DESKTOP,0,11,0.0,6.545454545454546
-2025-08-11,souq,MOBILE,0,74,0.0,4.324324324324325
-2025-08-11,souq significado,MOBILE,0,1,0.0,12.0
-2025-08-11,spoleto blumenau,DESKTOP,0,1,0.0,10.0
-2025-08-11,spoleto blumenau,MOBILE,0,3,0.0,9.333333333333334
-2025-08-11,spoleto joinville,DESKTOP,0,2,0.0,7.0
-2025-08-11,spoleto joinville,MOBILE,0,1,0.0,8.0
-2025-08-11,spoleto shopping itaquera,MOBILE,0,1,0.0,15.0
-2025-08-11,superman continente shopping,MOBILE,0,1,0.0,10.0
-2025-08-11,taco bell and,DESKTOP,0,1,0.0,63.0
-2025-08-11,taco bell loja,MOBILE,0,1,0.0,8.0
-2025-08-11,taco norte shopping,MOBILE,0,1,0.0,10.0
-2025-08-11,tasty salad shop,DESKTOP,0,2,0.0,13.5
-2025-08-11,telefone shopping garten joinville,MOBILE,0,1,0.0,12.0
-2025-08-11,the spot one,DESKTOP,0,1,0.0,36.0
-2025-08-11,trade center shopping,MOBILE,0,1,0.0,14.0
-2025-08-11,turcambio shopping continente,DESKTOP,0,1,0.0,11.0
-2025-08-11,turcambio shopping continente,MOBILE,0,2,0.0,13.5
-2025-08-11,unidade de polícia de imigração - pep garten shopping bom retiro,MOBILE,0,2,0.0,8.5
-2025-08-11,unidade de polícia de imigração - pep garten shopping fotos,MOBILE,0,2,0.0,9.0
-2025-08-11,unternehmen shopping,DESKTOP,0,1,0.0,44.0
-2025-08-11,uza shoes site,DESKTOP,0,1,0.0,8.0
-2025-08-11,uza shoes site,MOBILE,0,1,0.0,8.0
-2025-08-11,vagas almeida junior,DESKTOP,0,1,0.0,2.0
-2025-08-11,vagas almeida junior,MOBILE,0,2,0.0,2.5
-2025-08-11,valisere barra shopping,MOBILE,0,1,0.0,10.0
-2025-08-11,valisere recife,MOBILE,0,1,0.0,9.0
-2025-08-11,valor franquia crocs,DESKTOP,0,1,0.0,12.0
-2025-08-11,valor franquia crocs,MOBILE,0,1,0.0,10.0
-2025-08-11,valor franquia santa lolla,MOBILE,0,1,0.0,11.0
-2025-08-11,vans balneario camboriu,DESKTOP,0,1,0.0,8.0
-2025-08-11,vans balneario camboriu,MOBILE,0,2,0.0,8.0
-2025-08-11,vans balneario shopping,DESKTOP,0,3,0.0,8.333333333333332
-2025-08-11,vans balneario shopping,MOBILE,0,2,0.0,9.0
-2025-08-11,vans balneário camboriú,MOBILE,0,1,0.0,6.0
-2025-08-11,vans lancamentos,MOBILE,0,1,0.0,99.0
-2025-08-11,vans loja,DESKTOP,0,3,0.0,11.0
-2025-08-11,vans loja,MOBILE,0,17,0.0,6.0
-2025-08-11,vans lojas,DESKTOP,0,1,0.0,54.0
-2025-08-11,vans lojas,MOBILE,0,3,0.0,10.666666666666666
-2025-08-11,vans norte shopping,MOBILE,0,1,0.0,6.0
-2025-08-11,varejo tech day,DESKTOP,0,1,0.0,10.0
-2025-08-11,way model,DESKTOP,0,1,0.0,18.0
-2025-08-11,world wine balneario,MOBILE,0,2,0.0,10.5
-2025-08-11,zeedog lojas,DESKTOP,0,1,0.0,48.0
-2025-08-11,zeiss recife,DESKTOP,0,2,0.0,24.0
-2025-08-11,ótica diniz,DESKTOP,0,1,0.0,18.0
-2025-08-11,ótica diniz,MOBILE,0,21,0.0,3.0
-2025-08-11,óticadiniz,MOBILE,0,1,0.0,3.0
-2025-08-11,óticas de diniz,MOBILE,0,2,0.0,4.0
-2025-08-11,óticas diniz,DESKTOP,0,3,0.0,4.0
-2025-08-11,óticas diniz,MOBILE,0,6,0.0,3.0
-2025-08-11,óticas diniz trabalhe conosco,DESKTOP,0,2,0.0,29.0
+2026-12-02,aj fan,MOBILE,1,1,1.0,2.0
+2026-12-02,ajfans,MOBILE,1,3,0.3333333333333333,1.3333333333333333
+2026-12-02,almeida junior ri,DESKTOP,1,1,1.0,1.0
+2026-12-02,almeida junior shopping,MOBILE,1,5,0.2,1.0
+2026-12-02,almeida junior vagas,DESKTOP,1,1,1.0,5.0
+2026-12-02,criamigos,DESKTOP,1,84,0.011904761904761904,8.904761904761905
+2026-12-02,jaimes almeida junior,DESKTOP,1,6,0.16666666666666666,2.833333333333333
+2026-12-02,nações shopping,DESKTOP,1,6,0.16666666666666666,8.0
+2026-12-02,shopping almeida junior,DESKTOP,1,1,1.0,1.0
 2025-08-12,10 pasteis sh jve garten shopping,MOBILE,0,1,0.0,13.0
 2025-08-12,a riachuelo,MOBILE,0,2,0.0,9.5
 2025-08-12,abl shopping,DESKTOP,0,1,0.0,25.0
@@ -332605,3 +331731,747 @@
 2026-12-01,ótica diniz,MOBILE,0,6,0.0,7.5
 2026-12-01,óticas diniz,DESKTOP,0,3,0.0,9.666666666666666
 2026-12-01,óticas diniz,MOBILE,0,3,0.0,6.0
+2026-12-02,4a81,DESKTOP,0,1,0.0,1.0
+2026-12-02,a aj,MOBILE,0,1,0.0,7.0
+2026-12-02,a jun,MOBILE,0,1,0.0,10.0
+2026-12-02,abl shopping,DESKTOP,0,1,0.0,5.0
+2026-12-02,administradora de shopping,DESKTOP,0,1,0.0,20.0
+2026-12-02,aj,DESKTOP,0,1,0.0,10.0
+2026-12-02,aj,MOBILE,0,12,0.0,10.833333333333334
+2026-12-02,aj login,DESKTOP,0,1,0.0,8.0
+2026-12-02,aj marketplace,MOBILE,0,1,0.0,19.0
+2026-12-02,alameda junior,DESKTOP,0,1,0.0,1.0
+2026-12-02,almeida,DESKTOP,0,7,0.0,8.714285714285715
+2026-12-02,almeida,MOBILE,0,68,0.0,9.220588235294118
+2026-12-02,almeida app,MOBILE,0,3,0.0,67.33333333333333
+2026-12-02,almeida bueno,DESKTOP,0,1,0.0,14.0
+2026-12-02,almeida jr,DESKTOP,0,1,0.0,1.0
+2026-12-02,almeida jr,MOBILE,0,3,0.0,3.6666666666666665
+2026-12-02,almeida junio,MOBILE,0,1,0.0,4.0
+2026-12-02,almeida junior,TABLET,0,1,0.0,3.0
+2026-12-02,almeida junior cnpj,DESKTOP,0,1,0.0,1.0
+2026-12-02,almeida junior empresa,MOBILE,0,4,0.0,1.25
+2026-12-02,almeida junior shopping,DESKTOP,0,2,0.0,1.0
+2026-12-02,almeida junior shopping centers,MOBILE,0,1,0.0,2.0
+2026-12-02,almeida junior shoppings,DESKTOP,0,1,0.0,1.0
+2026-12-02,almeida junior trabalhe conosco,MOBILE,0,1,0.0,2.0
+2026-12-02,almeida junior vagas,MOBILE,0,1,0.0,4.0
+2026-12-02,almeida júnior,DESKTOP,0,7,0.0,4.857142857142858
+2026-12-02,almeida júnior,MOBILE,0,8,0.0,5.625
+2026-12-02,amekida,MOBILE,0,1,0.0,11.0
+2026-12-02,analista controladoria,MOBILE,0,1,0.0,3.0
+2026-12-02,app junior,MOBILE,0,1,0.0,7.0
+2026-12-02,aramis blumenau,DESKTOP,0,1,0.0,11.0
+2026-12-02,artealk,MOBILE,0,1,0.0,7.0
+2026-12-02,artwalk,DESKTOP,0,24,0.0,7.083333333333333
+2026-12-02,artwalk,MOBILE,0,24,0.0,8.0
+2026-12-02,atrações de ilusão de ótica para shopping centers,DESKTOP,0,1,0.0,4.0
+2026-12-02,aumeida,MOBILE,0,1,0.0,9.0
+2026-12-02,auteentic feet,DESKTOP,0,1,0.0,9.0
+2026-12-02,autenthic feet,DESKTOP,0,4,0.0,9.5
+2026-12-02,autenthic fit,DESKTOP,0,1,0.0,10.0
+2026-12-02,autentic fee,DESKTOP,0,1,0.0,10.0
+2026-12-02,autentic feet,DESKTOP,0,25,0.0,9.4
+2026-12-02,autentic fit,DESKTOP,0,4,0.0,9.75
+2026-12-02,autenticfeet,DESKTOP,0,3,0.0,9.666666666666666
+2026-12-02,autenticfit,DESKTOP,0,2,0.0,10.0
+2026-12-02,autentich feet,DESKTOP,0,2,0.0,9.5
+2026-12-02,autentifit,DESKTOP,0,1,0.0,10.0
+2026-12-02,autentique feet,DESKTOP,0,6,0.0,9.166666666666666
+2026-12-02,autheentic feet,DESKTOP,0,3,0.0,9.333333333333334
+2026-12-02,authentc feet,DESKTOP,0,2,0.0,9.5
+2026-12-02,authentic feat,DESKTOP,0,1,0.0,10.0
+2026-12-02,authentic fee,DESKTOP,0,1,0.0,9.0
+2026-12-02,authentic feeet,DESKTOP,0,1,0.0,9.0
+2026-12-02,authentic feer,DESKTOP,0,1,0.0,11.0
+2026-12-02,authentic feet,DESKTOP,0,752,0.0,9.457446808510639
+2026-12-02,authentic feet aricanduva,MOBILE,0,1,0.0,8.0
+2026-12-02,authentic feet eldorado,MOBILE,0,1,0.0,14.0
+2026-12-02,authentic fett,DESKTOP,0,1,0.0,9.0
+2026-12-02,authenticfeet,DESKTOP,0,25,0.0,8.92
+2026-12-02,authentich feet,DESKTOP,0,1,0.0,10.0
+2026-12-02,authetic feet,DESKTOP,0,3,0.0,6.666666666666667
+2026-12-02,authetic fit,DESKTOP,0,1,0.0,9.0
+2026-12-02,av almeida junior,MOBILE,0,1,0.0,8.0
+2026-12-02,avaliações sobre paris 6 bistro balneario camboriu,MOBILE,0,1,0.0,9.0
+2026-12-02,avatim norte shopping,MOBILE,0,1,0.0,28.0
+2026-12-02,avenida brigadeiro faria lima 2277,MOBILE,0,1,0.0,9.0
+2026-12-02,avenida santa ursula,DESKTOP,0,1,0.0,11.0
+2026-12-02,bacio di latte joinville,DESKTOP,0,1,0.0,1.0
+2026-12-02,bacio di latte joinville,MOBILE,0,2,0.0,8.0
+2026-12-02,bailinha,MOBILE,0,5,0.0,6.0
+2026-12-02,balboa shopping center,MOBILE,0,1,0.0,28.0
+2026-12-02,balde kfc,DESKTOP,0,1,0.0,1.0
+2026-12-02,balneario shopping,DESKTOP,0,3,0.0,7.333333333333333
+2026-12-02,balneario shopping,MOBILE,0,7,0.0,7.857142857142857
+2026-12-02,balneario shopping lojas,DESKTOP,0,1,0.0,11.0
+2026-12-02,balneario shopping lojas,MOBILE,0,2,0.0,11.5
+2026-12-02,balneario shopping mall,DESKTOP,0,1,0.0,7.0
+2026-12-02,balneário camboriú para crianças,MOBILE,0,1,0.0,12.0
+2026-12-02,balneário camboriú shopping,DESKTOP,0,1,0.0,7.0
+2026-12-02,balneário camboriú shopping,MOBILE,0,3,0.0,8.666666666666668
+2026-12-02,balneário shopping,DESKTOP,0,2,0.0,4.5
+2026-12-02,balneário shopping,MOBILE,0,7,0.0,8.285714285714285
+2026-12-02,balneário shopping,TABLET,0,1,0.0,8.0
+2026-12-02,balneário shopping camboriú,DESKTOP,0,4,0.0,54.0
+2026-12-02,balneário shopping camboriú,MOBILE,0,1,0.0,9.0
+2026-12-02,balneário shopping fotos,MOBILE,0,4,0.0,6.0
+2026-12-02,balneário shopping lojas,DESKTOP,0,1,0.0,11.0
+2026-12-02,balneário shopping lojas,MOBILE,0,5,0.0,12.0
+2026-12-02,bar do alemão blumenau,MOBILE,0,1,0.0,6.0
+2026-12-02,bateas,MOBILE,0,1,0.0,4.0
+2026-12-02,bauducco casa,MOBILE,0,1,0.0,6.0
+2026-12-02,bayard,DESKTOP,0,2,0.0,32.0
+2026-12-02,bayard,MOBILE,0,1,0.0,77.0
+2026-12-02,bb basico,DESKTOP,0,1,0.0,10.0
+2026-12-02,bb basico,MOBILE,0,1,0.0,11.0
+2026-12-02,bb basico lojas,MOBILE,0,1,0.0,8.0
+2026-12-02,bb básico,MOBILE,0,1,0.0,5.0
+2026-12-02,bebe basico,MOBILE,0,8,0.0,11.125
+2026-12-02,bebe basico lojas,MOBILE,0,1,0.0,11.0
+2026-12-02,bemall,DESKTOP,0,2,0.0,9.5
+2026-12-02,bemall,MOBILE,0,1,0.0,3.0
+2026-12-02,bemall login,DESKTOP,0,4,0.0,7.0
+2026-12-02,bemall login,MOBILE,0,3,0.0,8.0
+2026-12-02,bemall login,TABLET,0,2,0.0,8.0
+2026-12-02,bibi junior,DESKTOP,0,1,0.0,1.0
+2026-12-02,bio mundo asa norte,MOBILE,0,1,0.0,11.0
+2026-12-02,bio site grupo aj,MOBILE,0,2,0.0,9.5
+2026-12-02,biomundo asa norte,MOBILE,0,3,0.0,11.333333333333334
+2026-12-02,biscoite balneario shopping,DESKTOP,0,2,0.0,8.5
+2026-12-02,biscoite balneario shopping,MOBILE,0,2,0.0,11.5
+2026-12-02,biscoite franquia,DESKTOP,0,1,0.0,6.0
+2026-12-02,biscoite logo,DESKTOP,0,1,0.0,1.0
+2026-12-02,biscoitie,DESKTOP,0,1,0.0,5.0
+2026-12-02,biscoitte,DESKTOP,0,2,0.0,5.0
+2026-12-02,biscoitê,DESKTOP,0,154,0.0,4.123376623376624
+2026-12-02,biscoitê a biscoiteria,DESKTOP,0,9,0.0,6.777777777777778
+2026-12-02,biscoitê a biscoiteria,MOBILE,0,12,0.0,6.75
+2026-12-02,biscoitê franquia,MOBILE,0,1,0.0,9.0
+2026-12-02,biscoitê logo,DESKTOP,0,2,0.0,1.0
+2026-12-02,biscotê,MOBILE,0,1,0.0,6.0
+2026-12-02,blumenau shopping neumarkt,MOBILE,0,1,0.0,1.0
+2026-12-02,blumenau shopping norte,DESKTOP,0,1,0.0,7.0
+2026-12-02,boali,DESKTOP,0,37,0.0,6.297297297297297
+2026-12-02,boali,MOBILE,0,35,0.0,7.828571428571428
+2026-12-02,boali alimentação saudável,MOBILE,0,1,0.0,9.0
+2026-12-02,boalli,MOBILE,0,1,0.0,10.0
+2026-12-02,bobs joinville,DESKTOP,0,1,0.0,10.0
+2026-12-02,bobs joinville,MOBILE,0,2,0.0,9.5
+2026-12-02,boss ferramentas,MOBILE,0,1,0.0,1.0
+2026-12-02,boutique do pao de lo,DESKTOP,0,3,0.0,8.666666666666668
+2026-12-02,boutique do pao de lo,MOBILE,0,13,0.0,9.23076923076923
+2026-12-02,boutique do pão de ló,DESKTOP,0,1,0.0,7.0
+2026-12-02,boutique pão de ló,DESKTOP,0,1,0.0,10.0
+2026-12-02,brasil cacau,MOBILE,0,1,0.0,3.0
+2026-12-02,brasil cacau joinville,DESKTOP,0,1,0.0,7.0
+2026-12-02,brasil cacau joinville,MOBILE,0,4,0.0,7.0
+2026-12-02,brigadeiria,DESKTOP,0,1,0.0,8.0
+2026-12-02,brigaderia,DESKTOP,0,1,0.0,7.0
+2026-12-02,bruno camara,DESKTOP,0,1,0.0,4.0
+2026-12-02,bscoitê,DESKTOP,0,3,0.0,4.666666666666666
+2026-12-02,c&a criciuma,DESKTOP,0,1,0.0,8.0
+2026-12-02,c&a santa catarina,DESKTOP,0,1,0.0,1.0
+2026-12-02,cacau noir,DESKTOP,0,28,0.0,4.392857142857142
+2026-12-02,cacau noir,MOBILE,0,26,0.0,6.6923076923076925
+2026-12-02,cacau noit,MOBILE,0,2,0.0,6.5
+2026-12-02,cacau show continente shopping,MOBILE,0,1,0.0,6.0
+2026-12-02,cacau show garten,MOBILE,0,2,0.0,11.0
+2026-12-02,cacau show shopping continente,MOBILE,0,1,0.0,8.0
+2026-12-02,calvin klein norte shopping,MOBILE,0,1,0.0,9.0
+2026-12-02,camboriú shopping,MOBILE,0,1,0.0,11.0
+2026-12-02,cardápio de paris 6 bistro balneario camboriu,MOBILE,0,3,0.0,9.333333333333334
+2026-12-02,casa bauducco,DESKTOP,0,1,0.0,16.0
+2026-12-02,casa bauducco,MOBILE,0,1,0.0,5.0
+2026-12-02,casa das cuecas oscar freire,MOBILE,0,1,0.0,7.0
+2026-12-02,casabauducco,DESKTOP,0,2,0.0,12.0
+2026-12-02,casas bauducco,DESKTOP,0,1,0.0,9.0
+2026-12-02,cea criciuma,MOBILE,0,7,0.0,6.857142857142857
+2026-12-02,cecconcelo,DESKTOP,0,1,0.0,7.0
+2026-12-02,cecconello,DESKTOP,0,102,0.0,4.0
+2026-12-02,cecconello,MOBILE,0,89,0.0,6.348314606741573
+2026-12-02,cecconello,TABLET,0,1,0.0,3.0
+2026-12-02,cecconello loja,DESKTOP,0,2,0.0,6.5
+2026-12-02,cecconelo,DESKTOP,0,11,0.0,3.6363636363636362
+2026-12-02,cecconelo,MOBILE,0,5,0.0,5.2
+2026-12-02,ceconcello,DESKTOP,0,3,0.0,6.0
+2026-12-02,ceconelli,MOBILE,0,1,0.0,6.0
+2026-12-02,ceconello,DESKTOP,0,25,0.0,4.4399999999999995
+2026-12-02,ceconello,MOBILE,0,4,0.0,7.0
+2026-12-02,ceconelo,DESKTOP,0,9,0.0,4.0
+2026-12-02,ceconelo,MOBILE,0,2,0.0,8.0
+2026-12-02,ceconnello,DESKTOP,0,2,0.0,5.0
+2026-12-02,ceconnelo,MOBILE,0,2,0.0,5.0
+2026-12-02,centauro continente shopping,MOBILE,0,1,0.0,10.0
+2026-12-02,centauro lojas,MOBILE,0,1,0.0,37.0
+2026-12-02,centauro shopping balneario,DESKTOP,0,2,0.0,10.5
+2026-12-02,centauro shopping continental,MOBILE,0,2,0.0,12.5
+2026-12-02,centauro shopping continente,MOBILE,0,3,0.0,9.0
+2026-12-02,ceo criciuma,MOBILE,0,4,0.0,46.0
+2026-12-02,cep almeida junior,DESKTOP,0,1,0.0,8.0
+2026-12-02,cia maritima,DESKTOP,0,3,0.0,14.0
+2026-12-02,cia maritima,MOBILE,0,1,0.0,5.0
+2026-12-02,cia maritima joinville,MOBILE,0,1,0.0,5.0
+2026-12-02,cia marítima,DESKTOP,0,5,0.0,5.2
+2026-12-02,cia. marítima,DESKTOP,0,1,0.0,5.0
+2026-12-02,ciamaritima,DESKTOP,0,7,0.0,5.285714285714286
+2026-12-02,ciamaritima,MOBILE,0,8,0.0,7.625
+2026-12-02,club melissa,MOBILE,0,1,0.0,1.0
+2026-12-02,clube melissa,MOBILE,0,3,0.0,11.333333333333334
+2026-12-02,cobasi blumenau,DESKTOP,0,3,0.0,10.666666666666666
+2026-12-02,cobasi blumenau,MOBILE,0,9,0.0,11.0
+2026-12-02,cobasi blumenau neumarkt,MOBILE,0,2,0.0,14.0
+2026-12-02,cobasi nacoes,MOBILE,0,3,0.0,9.0
+2026-12-02,cobasi neumarkt,DESKTOP,0,2,0.0,7.5
+2026-12-02,cobasi norte shopping,DESKTOP,0,2,0.0,10.0
+2026-12-02,cobasi norte shopping,MOBILE,0,2,0.0,11.0
+2026-12-02,cobasi norte shopping blumenau,MOBILE,0,1,0.0,8.0
+2026-12-02,coccinelo,DESKTOP,0,1,0.0,3.0
+2026-12-02,colcci,DESKTOP,0,1,0.0,26.0
+2026-12-02,colcci blumenau,DESKTOP,0,1,0.0,5.0
+2026-12-02,colcci loja,MOBILE,0,1,0.0,7.0
+2026-12-02,companhia maritima,DESKTOP,0,6,0.0,6.333333333333333
+2026-12-02,companhia maritma,DESKTOP,0,1,0.0,5.0
+2026-12-02,companhia marítima,DESKTOP,0,2,0.0,5.0
+2026-12-02,consumer week,DESKTOP,0,1,0.0,9.0
+2026-12-02,consumer week,MOBILE,0,2,0.0,5.5
+2026-12-02,continente forum,MOBILE,0,1,0.0,12.0
+2026-12-02,continente shopping,DESKTOP,0,9,0.0,7.666666666666667
+2026-12-02,continente shopping,MOBILE,0,1,0.0,9.0
+2026-12-02,continente shopping,TABLET,0,1,0.0,6.0
+2026-12-02,continente shopping estacionamento,DESKTOP,0,1,0.0,1.0
+2026-12-02,continente shopping são josé,DESKTOP,0,1,0.0,5.0
+2026-12-02,cri amigos,DESKTOP,0,1,0.0,10.0
+2026-12-02,cria amigos,DESKTOP,0,6,0.0,9.5
+2026-12-02,cria migos,DESKTOP,0,1,0.0,9.0
+2026-12-02,criaamigos,DESKTOP,0,4,0.0,9.25
+2026-12-02,criamihos,DESKTOP,0,1,0.0,9.0
+2026-12-02,crie amigos,DESKTOP,0,2,0.0,9.0
+2026-12-02,crieamigos,DESKTOP,0,2,0.0,9.0
+2026-12-02,cs residence,DESKTOP,0,1,0.0,9.0
+2026-12-02,degalls,DESKTOP,0,5,0.0,5.0
+2026-12-02,degalls,MOBILE,0,9,0.0,8.777777777777779
+2026-12-02,degals,MOBILE,0,1,0.0,9.0
+2026-12-02,diniz otica,DESKTOP,0,2,0.0,9.0
+2026-12-02,diretório de continente shopping,MOBILE,0,2,0.0,10.0
+2026-12-02,dono de shopping,MOBILE,0,1,0.0,8.0
+2026-12-02,dono do norte shopping,MOBILE,0,2,0.0,8.5
+2026-12-02,dono do shopping,MOBILE,0,2,0.0,7.5
+2026-12-02,dress to loja,MOBILE,0,1,0.0,38.0
+2026-12-02,dress to lojas fisicas,MOBILE,0,2,0.0,12.0
+2026-12-02,e em dezembro,DESKTOP,0,1,0.0,2.0
+2026-12-02,e em timon?,MOBILE,0,1,0.0,2.0
+2026-12-02,e o norte shopping,MOBILE,0,1,0.0,3.0
+2026-12-02,edifício trade center,MOBILE,0,1,0.0,11.0
+2026-12-02,eichards,MOBILE,0,1,0.0,10.0
+2026-12-02,eminent shopping mall,MOBILE,0,2,0.0,57.0
+2026-12-02,empresa almeida,MOBILE,0,1,0.0,9.0
+2026-12-02,empresa almeida junior,MOBILE,0,1,0.0,1.0
+2026-12-02,endereço paris 6,MOBILE,0,1,0.0,8.0
+2026-12-02,espoleto,DESKTOP,0,1,0.0,2.0
+2026-12-02,estacionamento balneário camboriú shopping,MOBILE,0,1,0.0,1.0
+2026-12-02,estacionamento balneário shopping,MOBILE,0,1,0.0,10.0
+2026-12-02,estacionamento garten,MOBILE,0,2,0.0,1.0
+2026-12-02,estacionamento gratuito continente shopping,MOBILE,0,1,0.0,12.0
+2026-12-02,estacionamento nações shopping,MOBILE,0,1,0.0,9.0
+2026-12-02,estacionamento neumarkt,MOBILE,0,1,0.0,9.0
+2026-12-02,estacionamento shopping continente,MOBILE,0,1,0.0,1.0
+2026-12-02,farm balneario shopping,DESKTOP,0,1,0.0,5.0
+2026-12-02,farm balneario shopping,MOBILE,0,5,0.0,6.6
+2026-12-02,farm balneário camboriú,DESKTOP,0,1,0.0,9.0
+2026-12-02,farm balneário camboriú,MOBILE,0,1,0.0,11.0
+2026-12-02,farm bc,MOBILE,0,1,0.0,10.0
+2026-12-02,farm rio balneario camboriu,MOBILE,0,2,0.0,10.0
+2026-12-02,foxton,DESKTOP,0,1,0.0,1.0
+2026-12-02,foxton,MOBILE,0,5,0.0,10.6
+2026-12-02,foxton brasil,DESKTOP,0,12,0.0,18.083333333333332
+2026-12-02,foxton brasil,MOBILE,0,5,0.0,14.2
+2026-12-02,foxton ribeirao preto,DESKTOP,0,1,0.0,6.0
+2026-12-02,foxton villa lobos,DESKTOP,0,2,0.0,8.0
+2026-12-02,foxton villa lobos,MOBILE,0,2,0.0,4.5
+2026-12-02,franquia crocs,MOBILE,0,1,0.0,9.0
+2026-12-02,franquia milon,DESKTOP,0,1,0.0,8.0
+2026-12-02,franquia quem disse berenice,MOBILE,0,1,0.0,2.0
+2026-12-02,franquias milon,DESKTOP,0,1,0.0,13.0
+2026-12-02,franquias milon,MOBILE,0,1,0.0,17.0
+2026-12-02,garden shopping joinville,DESKTOP,0,2,0.0,6.5
+2026-12-02,garden shopping joinville,MOBILE,0,1,0.0,8.0
+2026-12-02,gardens robotic ice cream kiosk,DESKTOP,0,4,0.0,16.25
+2026-12-02,gardens robotic ice cream kiosk us,DESKTOP,0,1,0.0,50.0
+2026-12-02,garten joinville,DESKTOP,0,1,0.0,8.0
+2026-12-02,garten joinville,MOBILE,0,3,0.0,29.666666666666668
+2026-12-02,garten shopping,DESKTOP,0,9,0.0,7.444444444444445
+2026-12-02,garten shopping,MOBILE,0,9,0.0,6.777777777777778
+2026-12-02,garten shopping joinville,DESKTOP,0,2,0.0,9.0
+2026-12-02,garten shopping lojas,DESKTOP,0,1,0.0,6.0
+2026-12-02,german quiroga,DESKTOP,0,1,0.0,7.0
+2026-12-02,giraffas,MOBILE,0,1,0.0,9.0
+2026-12-02,giraffas joinville,DESKTOP,0,1,0.0,8.0
+2026-12-02,goldko santos,DESKTOP,0,3,0.0,10.333333333333334
+2026-12-02,grow up,DESKTOP,0,2,0.0,9.0
+2026-12-02,grow up,MOBILE,0,2,0.0,11.0
+2026-12-02,grupo almeida,DESKTOP,0,9,0.0,7.555555555555555
+2026-12-02,grupo almeida,MOBILE,0,4,0.0,8.0
+2026-12-02,grupo almeida junior,DESKTOP,0,4,0.0,1.0
+2026-12-02,grupo shopping,DESKTOP,0,1,0.0,6.0
+2026-12-02,grupo vip,MOBILE,0,1,0.0,7.0
+2026-12-02,havanna é de onde,DESKTOP,0,1,0.0,10.0
+2026-12-02,hemanito,MOBILE,0,1,0.0,6.0
+2026-12-02,hermanito,DESKTOP,0,1,0.0,10.0
+2026-12-02,hermanito,MOBILE,0,1,0.0,7.0
+2026-12-02,hope continente shopping,MOBILE,0,1,0.0,9.0
+2026-12-02,hope resort,DESKTOP,0,1,0.0,10.0
+2026-12-02,hope resort lojas,MOBILE,0,2,0.0,11.5
+2026-12-02,how much should i spend on back-to-school supplies in portugal?,DESKTOP,0,1,0.0,5.0
+2026-12-02,ibscoitê,DESKTOP,0,4,0.0,3.0
+2026-12-02,imagens de balneário shopping,MOBILE,0,3,0.0,4.0
+2026-12-02,imaginaium,DESKTOP,0,1,0.0,9.0
+2026-12-02,imaginarim,MOBILE,0,1,0.0,4.0
+2026-12-02,imaginarium,DESKTOP,0,96,0.0,9.052083333333334
+2026-12-02,imaginarium,MOBILE,0,138,0.0,5.659420289855072
+2026-12-02,imaginarium loja,MOBILE,0,1,0.0,47.0
+2026-12-02,imaginarium lojas,MOBILE,0,1,0.0,23.0
+2026-12-02,imaginariun,DESKTOP,0,1,0.0,9.0
+2026-12-02,imaginariun,MOBILE,0,2,0.0,9.5
+2026-12-02,imajinarium,DESKTOP,0,1,0.0,9.0
+2026-12-02,imajinarium,MOBILE,0,29,0.0,5.310344827586207
+2026-12-02,inaginarium,MOBILE,0,2,0.0,5.0
+2026-12-02,inauguracao,DESKTOP,0,1,0.0,9.0
+2026-12-02,jaimes almeida junior,MOBILE,0,5,0.0,1.6
+2026-12-02,joge,DESKTOP,0,1,0.0,10.0
+2026-12-02,joge,MOBILE,0,9,0.0,8.666666666666668
+2026-12-02,jogê,DESKTOP,0,1,0.0,1.0
+2026-12-02,jogê,MOBILE,0,9,0.0,8.333333333333332
+2026-12-02,joinville garten shopping,DESKTOP,0,2,0.0,7.0
+2026-12-02,jr marketplace,MOBILE,0,2,0.0,39.0
+2026-12-02,jr shopping,DESKTOP,0,1,0.0,7.0
+2026-12-02,kfc balneario,MOBILE,0,1,0.0,12.0
+2026-12-02,kopenhagen é brasileira,MOBILE,0,1,0.0,10.0
+2026-12-02,le briju,DESKTOP,0,3,0.0,8.0
+2026-12-02,le briju,MOBILE,0,1,0.0,9.0
+2026-12-02,levi's norte shopping fotos,MOBILE,0,1,0.0,4.0
+2026-12-02,levis norte shopping,MOBILE,0,4,0.0,10.75
+2026-12-02,levis rondonopolis,DESKTOP,0,1,0.0,10.0
+2026-12-02,lez a lez joinville,MOBILE,0,1,0.0,15.0
+2026-12-02,lilica e tigor,DESKTOP,0,1,0.0,8.0
+2026-12-02,lilica e tigor,MOBILE,0,2,0.0,10.0
+2026-12-02,lilica e tigor lojas,MOBILE,0,1,0.0,10.0
+2026-12-02,lilica e tigor site oficial,TABLET,0,1,0.0,10.0
+2026-12-02,lilica ripilica,MOBILE,0,3,0.0,32.66666666666667
+2026-12-02,lilica ripilica e tigor,DESKTOP,0,1,0.0,8.0
+2026-12-02,lilica ripilica e tigor,MOBILE,0,2,0.0,13.5
+2026-12-02,lilica ripilica loja fisica,MOBILE,0,1,0.0,12.0
+2026-12-02,lilica tigor,DESKTOP,0,1,0.0,9.0
+2026-12-02,lilica tigor,MOBILE,0,3,0.0,12.0
+2026-12-02,lindt balneário camboriú,DESKTOP,0,1,0.0,10.0
+2026-12-02,lindt balneário camboriú,MOBILE,0,2,0.0,9.5
+2026-12-02,lindt catarina,MOBILE,0,1,0.0,11.0
+2026-12-02,lindt joao pessoa,MOBILE,0,1,0.0,11.0
+2026-12-02,lmeida,MOBILE,0,1,0.0,10.0
+2026-12-02,logo almeida junior,DESKTOP,0,1,0.0,1.0
+2026-12-02,logo almeida junior,MOBILE,0,1,0.0,1.0
+2026-12-02,logo biscoitê,DESKTOP,0,1,0.0,1.0
+2026-12-02,loja artex,MOBILE,0,1,0.0,10.0
+2026-12-02,loja cecconello,DESKTOP,0,3,0.0,7.0
+2026-12-02,loja cecconello,MOBILE,0,4,0.0,7.75
+2026-12-02,loja centauro,MOBILE,0,10,0.0,7.7
+2026-12-02,loja centauros,MOBILE,0,2,0.0,6.0
+2026-12-02,loja cia maritima,MOBILE,0,1,0.0,8.0
+2026-12-02,loja cobasi blumenau,DESKTOP,0,1,0.0,10.0
+2026-12-02,loja cobasi blumenau,MOBILE,0,1,0.0,11.0
+2026-12-02,loja colcci,MOBILE,0,4,0.0,9.75
+2026-12-02,loja constance norte shopping,MOBILE,0,1,0.0,12.0
+2026-12-02,loja da lilica,MOBILE,0,2,0.0,12.5
+2026-12-02,loja da lilica ripilica,MOBILE,0,2,0.0,10.0
+2026-12-02,loja da santa lolla,MOBILE,0,1,0.0,7.0
+2026-12-02,loja da vans,DESKTOP,0,1,0.0,12.0
+2026-12-02,loja da vans,MOBILE,0,11,0.0,10.727272727272727
+2026-12-02,loja de biquini balneario camboriu,MOBILE,0,1,0.0,11.0
+2026-12-02,loja de biquini shopping mooca,DESKTOP,0,1,0.0,9.0
+2026-12-02,loja dengo perto de mim,MOBILE,0,1,0.0,11.0
+2026-12-02,loja foxton,MOBILE,0,1,0.0,22.0
+2026-12-02,loja hope resort,MOBILE,0,1,0.0,6.0
+2026-12-02,loja lança perfume,MOBILE,0,1,0.0,13.0
+2026-12-02,loja levis norte shopping,MOBILE,0,1,0.0,11.0
+2026-12-02,loja lilica,MOBILE,0,2,0.0,12.0
+2026-12-02,loja lilica ripilica,MOBILE,0,4,0.0,13.25
+2026-12-02,loja lilica ripilica,TABLET,0,1,0.0,13.0
+2026-12-02,loja maria filo,MOBILE,0,1,0.0,8.0
+2026-12-02,loja melissa joinville,MOBILE,0,1,0.0,10.0
+2026-12-02,loja milon,MOBILE,0,2,0.0,9.5
+2026-12-02,loja natura balneário camboriú,MOBILE,0,2,0.0,11.5
+2026-12-02,loja natura oscar freire,DESKTOP,0,1,0.0,41.0
+2026-12-02,loja nba,DESKTOP,0,1,0.0,28.0
+2026-12-02,loja new balance,DESKTOP,0,1,0.0,13.0
+2026-12-02,loja oceane,MOBILE,0,2,0.0,13.0
+2026-12-02,loja petite jolie shopping,MOBILE,0,1,0.0,13.0
+2026-12-02,loja richards,DESKTOP,0,1,0.0,11.0
+2026-12-02,loja richards,MOBILE,0,7,0.0,9.714285714285714
+2026-12-02,loja santa lola,MOBILE,0,2,0.0,9.0
+2026-12-02,loja santa lolla,MOBILE,0,2,0.0,13.0
+2026-12-02,loja souq,MOBILE,0,4,0.0,11.25
+2026-12-02,loja taco,DESKTOP,0,1,0.0,5.0
+2026-12-02,loja tip top perto de mim,MOBILE,0,1,0.0,10.0
+2026-12-02,loja uza shoes,MOBILE,0,3,0.0,8.666666666666668
+2026-12-02,loja valisere shopping,MOBILE,0,1,0.0,9.0
+2026-12-02,loja vans,DESKTOP,0,17,0.0,8.235294117647058
+2026-12-02,loja vans,MOBILE,0,53,0.0,7.735849056603773
+2026-12-02,lojas balneario shopping,DESKTOP,0,2,0.0,10.5
+2026-12-02,lojas balneario shopping,MOBILE,0,3,0.0,10.666666666666666
+2026-12-02,lojas balneário shopping,DESKTOP,0,1,0.0,10.0
+2026-12-02,lojas centauro,MOBILE,0,26,0.0,5.730769230769231
+2026-12-02,lojas da centauro,MOBILE,0,1,0.0,7.0
+2026-12-02,lojas da vans,MOBILE,0,3,0.0,8.333333333333332
+2026-12-02,lojas do shopping neumarkt,DESKTOP,0,2,0.0,2.5
+2026-12-02,lojas em balneário camboriú,MOBILE,0,1,0.0,15.0
+2026-12-02,lojas mormaii,MOBILE,0,1,0.0,46.0
+2026-12-02,lojas no shopping balneário camboriú,DESKTOP,0,1,0.0,1.0
+2026-12-02,lojas no shopping balneário camboriú,MOBILE,0,1,0.0,2.0
+2026-12-02,lojas petite jolie,MOBILE,0,1,0.0,13.0
+2026-12-02,lojas preçolandia,MOBILE,0,1,0.0,45.0
+2026-12-02,lojas santa lola,MOBILE,0,1,0.0,9.0
+2026-12-02,lojas shopping balneario,MOBILE,0,1,0.0,9.0
+2026-12-02,lojas shopping balneario camboriu,DESKTOP,0,1,0.0,10.0
+2026-12-02,lojas shopping bc,DESKTOP,0,1,0.0,11.0
+2026-12-02,lojas shopping continente,MOBILE,0,1,0.0,36.0
+2026-12-02,lojas shopping garten,DESKTOP,0,2,0.0,11.0
+2026-12-02,lojas shopping neumarkt,DESKTOP,0,1,0.0,4.0
+2026-12-02,lojas vans,MOBILE,0,3,0.0,11.333333333333334
+2026-12-02,lojas vans rio de janeiro,DESKTOP,0,1,0.0,29.0
+2026-12-02,loungerie joinville,MOBILE,0,1,0.0,11.0
+2026-12-02,luiza barcelos balneario camboriu,MOBILE,0,1,0.0,12.0
+2026-12-02,maior shopping de balneário camboriú,MOBILE,0,1,0.0,8.0
+2026-12-02,maior shopping de joinville,MOBILE,0,4,0.0,9.5
+2026-12-02,maior shopping de santa catarina,MOBILE,0,5,0.0,1.8
+2026-12-02,maior shopping joinville,DESKTOP,0,1,0.0,9.0
+2026-12-02,marca lilica ripilica,MOBILE,0,2,0.0,1.0
+2026-12-02,marca puket,MOBILE,0,3,0.0,5.0
+2026-12-02,marca santa lolla,MOBILE,0,1,0.0,8.0
+2026-12-02,maria filo,DESKTOP,0,1,0.0,2.0
+2026-12-02,me nota way,MOBILE,0,1,0.0,4.0
+2026-12-02,me store history,DESKTOP,0,1,0.0,3.0
+2026-12-02,melhor shopping de balneário camboriú,MOBILE,0,1,0.0,20.0
+2026-12-02,melissa balneario shopping,DESKTOP,0,1,0.0,10.0
+2026-12-02,melissa clube,MOBILE,0,2,0.0,8.0
+2026-12-02,melissa franquia,MOBILE,0,2,0.0,8.0
+2026-12-02,melissa garten,MOBILE,0,3,0.0,7.333333333333333
+2026-12-02,melissa joinville,MOBILE,0,1,0.0,7.0
+2026-12-02,melissa norte shopping,DESKTOP,0,1,0.0,11.0
+2026-12-02,"mercado proximo a mim dentro de 1,6 km",MOBILE,0,1,0.0,4.0
+2026-12-02,midia elevador,DESKTOP,0,2,0.0,3.5
+2026-12-02,midia elevador,MOBILE,0,1,0.0,10.0
+2026-12-02,midia elevadores,DESKTOP,0,2,0.0,5.0
+2026-12-02,midia elevadores,MOBILE,0,1,0.0,4.0
+2026-12-02,midia em elevador,DESKTOP,0,1,0.0,6.0
+2026-12-02,midia em elevadores,DESKTOP,0,3,0.0,6.333333333333333
+2026-12-02,milon blumenau,MOBILE,0,1,0.0,4.0
+2026-12-02,montana grill,MOBILE,0,7,0.0,9.428571428571429
+2026-12-02,montanha grill,MOBILE,0,1,0.0,12.0
+2026-12-02,mr cheney norte shopping,DESKTOP,0,1,0.0,8.0
+2026-12-02,mídia em elevadores,DESKTOP,0,2,0.0,4.5
+2026-12-02,mídia em elevadores residenciais,DESKTOP,0,2,0.0,8.0
+2026-12-02,mídia em elevadores residenciais,MOBILE,0,1,0.0,7.0
+2026-12-02,nacoes shopping,MOBILE,0,1,0.0,2.0
+2026-12-02,nacoes shopping criciuma,DESKTOP,0,1,0.0,7.0
+2026-12-02,natura balneario shopping,MOBILE,0,2,0.0,13.0
+2026-12-02,natura sudoeste,DESKTOP,0,3,0.0,15.666666666666666
+2026-12-02,naçoes shopping,DESKTOP,0,1,0.0,9.0
+2026-12-02,nações,DESKTOP,0,1,0.0,10.0
+2026-12-02,nações,MOBILE,0,1,0.0,9.0
+2026-12-02,nações shopping,MOBILE,0,12,0.0,5.166666666666667
+2026-12-02,nações shopping criciuma,DESKTOP,0,3,0.0,8.0
+2026-12-02,nações shopping criciuma,MOBILE,0,1,0.0,1.0
+2026-12-02,nações shopping estacionamento,MOBILE,0,1,0.0,11.0
+2026-12-02,"nações shopping, criciúma",MOBILE,0,1,0.0,8.0
+2026-12-02,neumarket shopping,DESKTOP,0,1,0.0,6.0
+2026-12-02,neumarkt,DESKTOP,0,2,0.0,8.5
+2026-12-02,neumarkt,MOBILE,0,3,0.0,6.333333333333333
+2026-12-02,neumarkt shopping,DESKTOP,0,4,0.0,7.75
+2026-12-02,neumarkt shopping,MOBILE,0,5,0.0,1.0
+2026-12-02,neumarkt shopping blumenau,DESKTOP,0,2,0.0,7.0
+2026-12-02,neumarkt trade and financial center,DESKTOP,0,1,0.0,10.0
+2026-12-02,neumarkt trade center,MOBILE,0,1,0.0,4.0
+2026-12-02,neunmarkt,DESKTOP,0,1,0.0,8.0
+2026-12-02,new balance loja,MOBILE,0,2,0.0,6.5
+2026-12-02,new balance shopping,MOBILE,0,1,0.0,20.0
+2026-12-02,new market shopping,DESKTOP,0,1,0.0,7.0
+2026-12-02,new trade centers,MOBILE,0,1,0.0,86.0
+2026-12-02,newmarket art walk,MOBILE,0,1,0.0,34.0
+2026-12-02,norte shopping,MOBILE,0,1,0.0,1.0
+2026-12-02,norte shopping blumenau,DESKTOP,0,5,0.0,6.4
+2026-12-02,norte shopping blumenau,MOBILE,0,6,0.0,5.0
+2026-12-02,norte shopping blumenau lojas,MOBILE,0,3,0.0,13.0
+2026-12-02,north shopping blumenau,MOBILE,0,1,0.0,10.0
+2026-12-02,não tem outro método?,MOBILE,0,1,0.0,4.0
+2026-12-02,o que fazer em balneário camboriú com criança,MOBILE,0,1,0.0,14.0
+2026-12-02,o que fazer em balneário camboriú com crianças,MOBILE,0,2,0.0,12.0
+2026-12-02,o que fazer no norte shopping,MOBILE,0,1,0.0,3.0
+2026-12-02,organic shopping,DESKTOP,0,1,0.0,10.0
+2026-12-02,orica diniz,DESKTOP,0,1,0.0,5.0
+2026-12-02,otica chilli beans,DESKTOP,0,1,0.0,7.0
+2026-12-02,otica chilli beans,MOBILE,0,2,0.0,7.5
+2026-12-02,otica diniz,DESKTOP,0,33,0.0,10.696969696969697
+2026-12-02,otica diniz,MOBILE,0,20,0.0,9.4
+2026-12-02,otica diniz norte shopping,MOBILE,0,1,0.0,11.0
+2026-12-02,oticas chilli beans,MOBILE,0,1,0.0,10.0
+2026-12-02,oticas diniz,DESKTOP,0,7,0.0,13.571428571428571
+2026-12-02,oticas diniz,MOBILE,0,2,0.0,12.0
+2026-12-02,pajolla midia,DESKTOP,0,1,0.0,33.0
+2026-12-02,pampilli,MOBILE,0,1,0.0,6.0
+2026-12-02,papel kraft loja,DESKTOP,0,8,0.0,10.875
+2026-12-02,paris 6,MOBILE,0,2,0.0,11.0
+2026-12-02,paris 6 balneario,DESKTOP,0,1,0.0,10.0
+2026-12-02,paris 6 balneario,MOBILE,0,1,0.0,9.0
+2026-12-02,paris 6 balneário camboriú,MOBILE,0,7,0.0,8.571428571428571
+2026-12-02,paris 6 bc,DESKTOP,0,1,0.0,7.0
+2026-12-02,paris 6 bc,MOBILE,0,6,0.0,9.833333333333334
+2026-12-02,paris 6 bistro balneario camboriu,MOBILE,0,3,0.0,11.0
+2026-12-02,paris 6 bistro balneario camboriu fotos,MOBILE,0,2,0.0,9.5
+2026-12-02,paris 6 santa catarina,DESKTOP,0,1,0.0,7.0
+2026-12-02,paris 6 santa catarina,MOBILE,0,1,0.0,9.0
+2026-12-02,paris6 bc,MOBILE,0,1,0.0,1.0
+2026-12-02,pep garten shopping,MOBILE,0,1,0.0,5.0
+2026-12-02,petit jolie,DESKTOP,0,2,0.0,16.0
+2026-12-02,petite jolie loja,MOBILE,0,1,0.0,26.0
+2026-12-02,policia federal em joinville,MOBILE,0,1,0.0,12.0
+2026-12-02,policia federal garten,DESKTOP,0,1,0.0,1.0
+2026-12-02,policia federal garten,MOBILE,0,2,0.0,4.0
+2026-12-02,policia federal joinville,MOBILE,0,1,0.0,12.0
+2026-12-02,policia federal passaporte joinville,DESKTOP,0,3,0.0,5.666666666666667
+2026-12-02,policia federal passaporte joinville,MOBILE,0,1,0.0,8.0
+2026-12-02,policia federal shopping garten,MOBILE,0,4,0.0,6.25
+2026-12-02,polícia federal garten shopping,MOBILE,0,1,0.0,5.0
+2026-12-02,popeyes origem,MOBILE,0,1,0.0,11.0
+2026-12-02,pro quality premium,MOBILE,0,1,0.0,11.0
+2026-12-02,promoção garten shopping joinville,MOBILE,0,1,0.0,3.0
+2026-12-02,promoção shopping balneario camboriu,MOBILE,0,1,0.0,11.0
+2026-12-02,promoções balneario shopping,MOBILE,0,1,0.0,11.0
+2026-12-02,pticas diniz,MOBILE,0,1,0.0,9.0
+2026-12-02,qual maior shopping de blumenau,MOBILE,0,1,0.0,10.0
+2026-12-02,qual maior shopping de santa catarina,DESKTOP,0,1,0.0,4.0
+2026-12-02,qual o maior shopping de joinville,MOBILE,0,1,0.0,10.0
+2026-12-02,qual o segundo maior shopping do brasil,DESKTOP,0,1,0.0,17.0
+2026-12-02,qual o segundo maior shopping do brasil,MOBILE,0,1,0.0,24.0
+2026-12-02,qual valor do estacionamento?,MOBILE,0,1,0.0,2.0
+2026-12-02,qual é o maior shopping de joinville,DESKTOP,0,2,0.0,5.5
+2026-12-02,quando inaugurou o norte shopping,MOBILE,0,1,0.0,7.0
+2026-12-02,quantas lojas tem no norte shopping,DESKTOP,0,1,0.0,1.0
+2026-12-02,quantos shopping tem em balneário camboriú,MOBILE,0,2,0.0,8.0
+2026-12-02,quantos shopping tem em blumenau,MOBILE,0,2,0.0,9.0
+2026-12-02,quantos shopping tem em joinville,MOBILE,0,1,0.0,11.0
+2026-12-02,quantos shoppings tem em balneário camboriú,MOBILE,0,2,0.0,7.5
+2026-12-02,quantos shoppings tem em blumenau,MOBILE,0,1,0.0,9.0
+2026-12-02,quantos shoppings tem em santa catarina,DESKTOP,0,1,0.0,1.0
+2026-12-02,quantos shoppings tem em santa catarina,MOBILE,0,1,0.0,4.0
+2026-12-02,quem disse berenice lojas,MOBILE,0,1,0.0,43.0
+2026-12-02,quem é o dono do norte shopping,MOBILE,0,1,0.0,8.0
+2026-12-02,quem é o dono do shopping?,MOBILE,0,1,0.0,8.0
+2026-12-02,recco loja,MOBILE,0,1,0.0,5.0
+2026-12-02,restaurante shopping continente,MOBILE,0,1,0.0,9.0
+2026-12-02,ricardo almeida,MOBILE,0,1,0.0,3.0
+2026-12-02,richardas,DESKTOP,0,1,0.0,7.0
+2026-12-02,richards,DESKTOP,0,209,0.0,5.363636363636363
+2026-12-02,richards,MOBILE,0,215,0.0,7.4511627906976745
+2026-12-02,richards,TABLET,0,6,0.0,6.666666666666667
+2026-12-02,richards loja,DESKTOP,0,1,0.0,8.0
+2026-12-02,richards loja,MOBILE,0,1,0.0,8.0
+2026-12-02,richatds,MOBILE,0,1,0.0,8.0
+2026-12-02,richrads,DESKTOP,0,1,0.0,7.0
+2026-12-02,rochards,MOBILE,0,2,0.0,7.0
+2026-12-02,ruchards,DESKTOP,0,1,0.0,5.0
+2026-12-02,sabta lolla,MOBILE,0,1,0.0,2.0
+2026-12-02,salinas shopping iguatemi,MOBILE,0,1,0.0,12.0
+2026-12-02,santa catarina tem shopping,DESKTOP,0,1,0.0,9.0
+2026-12-02,santa catarina tem shopping,MOBILE,0,1,0.0,9.0
+2026-12-02,santa lola,DESKTOP,0,1,0.0,8.0
+2026-12-02,santa lola,MOBILE,0,5,0.0,7.0
+2026-12-02,santa lolla,DESKTOP,0,12,0.0,4.25
+2026-12-02,santa lolla,MOBILE,0,11,0.0,5.818181818181818
+2026-12-02,santa lolla balneario,MOBILE,0,2,0.0,6.0
+2026-12-02,santa lolla balneário camboriú,MOBILE,0,2,0.0,8.0
+2026-12-02,santa lolla bc,DESKTOP,0,1,0.0,6.0
+2026-12-02,santa lolla bc,MOBILE,0,1,0.0,8.0
+2026-12-02,santa lolla brasil,MOBILE,0,1,0.0,7.0
+2026-12-02,santa lolla fotos,DESKTOP,0,2,0.0,6.0
+2026-12-02,santa lolla fotos,MOBILE,0,3,0.0,5.0
+2026-12-02,santa lolla itajai,DESKTOP,0,1,0.0,5.0
+2026-12-02,santa lolla joinville,MOBILE,0,6,0.0,13.666666666666666
+2026-12-02,santa lolla lojas,MOBILE,0,2,0.0,13.0
+2026-12-02,santa lolla shopping internacional,MOBILE,0,2,0.0,13.0
+2026-12-02,santa ursula ribeirão preto,MOBILE,0,1,0.0,10.0
+2026-12-02,santa ursula shopping,MOBILE,0,1,0.0,48.0
+2026-12-02,santalolla,DESKTOP,0,47,0.0,2.574468085106383
+2026-12-02,santalolla,MOBILE,0,89,0.0,7.168539325842697
+2026-12-02,sauq,MOBILE,0,1,0.0,8.0
+2026-12-02,schutz balneario shopping,MOBILE,0,2,0.0,10.5
+2026-12-02,schutz continente shopping,MOBILE,0,3,0.0,8.666666666666668
+2026-12-02,schutz de onde é,MOBILE,0,2,0.0,10.5
+2026-12-02,schutz loja,MOBILE,0,2,0.0,50.0
+2026-12-02,schutz é brasileira,MOBILE,0,2,0.0,6.0
+2026-12-02,sephora balneario,DESKTOP,0,3,0.0,6.0
+2026-12-02,sephora balneario,MOBILE,0,3,0.0,9.333333333333334
+2026-12-02,sephora balneário camboriú,DESKTOP,0,2,0.0,8.0
+2026-12-02,sephora balneário camboriú,MOBILE,0,5,0.0,12.8
+2026-12-02,sephora bc,MOBILE,0,2,0.0,11.0
+2026-12-02,sephora camboriu,DESKTOP,0,1,0.0,11.0
+2026-12-02,sephora camboriu,MOBILE,0,2,0.0,11.0
+2026-12-02,sephora em balneário camboriú,MOBILE,0,1,0.0,10.0
+2026-12-02,serviços de mídia digital para elevadores,DESKTOP,0,1,0.0,11.0
+2026-12-02,shopping,MOBILE,0,3,0.0,10.333333333333334
+2026-12-02,shopping almeida junior,MOBILE,0,1,0.0,1.0
+2026-12-02,shopping balneario,DESKTOP,0,1,0.0,4.0
+2026-12-02,shopping balneario,MOBILE,0,6,0.0,8.833333333333332
+2026-12-02,shopping balneario camboriu,MOBILE,0,2,0.0,9.0
+2026-12-02,shopping balneário camboriu,DESKTOP,0,1,0.0,9.0
+2026-12-02,shopping balneário camboriú,DESKTOP,0,2,0.0,10.0
+2026-12-02,shopping balneário camboriú,MOBILE,0,11,0.0,7.818181818181818
+2026-12-02,shopping balneário camboriú lojas,MOBILE,0,1,0.0,14.0
+2026-12-02,shopping bc,DESKTOP,0,1,0.0,9.0
+2026-12-02,shopping blumenau,MOBILE,0,6,0.0,10.5
+2026-12-02,shopping camboriu,MOBILE,0,4,0.0,9.25
+2026-12-02,shopping camboriú,MOBILE,0,1,0.0,11.0
+2026-12-02,shopping camboriú sc,MOBILE,0,1,0.0,8.0
+2026-12-02,shopping center balneário camboriú,MOBILE,0,1,0.0,9.0
+2026-12-02,shopping center joinville,MOBILE,0,1,0.0,11.0
+2026-12-02,shopping centers,DESKTOP,0,3,0.0,21.333333333333332
+2026-12-02,shopping centers,MOBILE,0,1,0.0,6.0
+2026-12-02,shopping centers em florianópolis,DESKTOP,0,1,0.0,11.0
+2026-12-02,shopping continente,DESKTOP,0,4,0.0,6.0
+2026-12-02,shopping continente,MOBILE,0,2,0.0,10.0
+2026-12-02,shopping continente estacionamento gratuito,MOBILE,0,1,0.0,1.0
+2026-12-02,shopping continente restaurantes,MOBILE,0,1,0.0,10.0
+2026-12-02,shopping continente sc,DESKTOP,0,2,0.0,8.0
+2026-12-02,shopping continente são josé,DESKTOP,0,1,0.0,10.0
+2026-12-02,shopping das nações,DESKTOP,0,1,0.0,11.0
+2026-12-02,shopping das nações,MOBILE,0,2,0.0,4.0
+2026-12-02,shopping das nações criciúma,MOBILE,0,1,0.0,9.0
+2026-12-02,shopping das nações em criciúma,MOBILE,0,1,0.0,8.0
+2026-12-02,shopping de balneário,MOBILE,0,2,0.0,11.0
+2026-12-02,shopping de balneário camboriú,MOBILE,0,1,0.0,11.0
+2026-12-02,shopping de blumenau,MOBILE,0,7,0.0,6.571428571428571
+2026-12-02,shopping de criciúma sc,MOBILE,0,1,0.0,10.0
+2026-12-02,shopping de joinville,MOBILE,0,1,0.0,12.0
+2026-12-02,shopping de santa catarina,MOBILE,0,2,0.0,5.5
+2026-12-02,shopping em balneario,MOBILE,0,1,0.0,11.0
+2026-12-02,shopping em balneário camboriú,MOBILE,0,1,0.0,20.0
+2026-12-02,shopping em bc,MOBILE,0,1,0.0,11.0
+2026-12-02,shopping em blumenau,MOBILE,0,1,0.0,10.0
+2026-12-02,shopping em camboriú,MOBILE,0,1,0.0,12.0
+2026-12-02,shopping em criciúma,MOBILE,0,2,0.0,8.0
+2026-12-02,shopping em joinville,MOBILE,0,7,0.0,11.285714285714286
+2026-12-02,shopping em santa catarina,MOBILE,0,2,0.0,6.0
+2026-12-02,shopping em são josé sc,MOBILE,0,3,0.0,9.0
+2026-12-02,shopping garden joinville,MOBILE,0,6,0.0,14.333333333333334
+2026-12-02,shopping garten,DESKTOP,0,7,0.0,6.142857142857143
+2026-12-02,shopping garten,MOBILE,0,14,0.0,6.857142857142857
+2026-12-02,shopping joinville,DESKTOP,0,1,0.0,27.0
+2026-12-02,shopping joinville,MOBILE,0,5,0.0,27.0
+2026-12-02,shopping joinville garten,DESKTOP,0,1,0.0,7.0
+2026-12-02,shopping joinville garten,MOBILE,0,2,0.0,9.0
+2026-12-02,shopping nacoes,MOBILE,0,2,0.0,8.0
+2026-12-02,shopping nações,DESKTOP,0,1,0.0,12.0
+2026-12-02,shopping nações,MOBILE,0,3,0.0,7.666666666666667
+2026-12-02,shopping nações criciúma,MOBILE,0,3,0.0,7.0
+2026-12-02,shopping neumark,MOBILE,0,1,0.0,1.0
+2026-12-02,shopping neumarkt,DESKTOP,0,10,0.0,8.0
+2026-12-02,shopping neumarkt,MOBILE,0,12,0.0,2.833333333333333
+2026-12-02,shopping neumarkt blumenau,DESKTOP,0,2,0.0,9.0
+2026-12-02,shopping newmarketing,MOBILE,0,1,0.0,1.0
+2026-12-02,shopping norte blumenau,DESKTOP,0,2,0.0,4.0
+2026-12-02,shopping norte blumenau,MOBILE,0,3,0.0,16.333333333333336
+2026-12-02,shopping santa catarina,MOBILE,0,3,0.0,9.666666666666666
+2026-12-02,shopping santa úrsula,MOBILE,0,1,0.0,14.0
+2026-12-02,shopping sc,MOBILE,0,1,0.0,5.0
+2026-12-02,shoppings almeida junior,MOBILE,0,1,0.0,1.0
+2026-12-02,shoppings balneário camboriú,MOBILE,0,1,0.0,15.0
+2026-12-02,shoppings de balneário camboriú,MOBILE,0,1,0.0,16.0
+2026-12-02,shoppings de blumenau,MOBILE,0,1,0.0,11.0
+2026-12-02,shoppings em balneário camboriú,MOBILE,0,2,0.0,11.0
+2026-12-02,shoppings em blumenau,MOBILE,0,1,0.0,11.0
+2026-12-02,sim,MOBILE,0,1,0.0,2.0
+2026-12-02,site:gartenshopping.com.br,DESKTOP,0,1,0.0,3.0
+2026-12-02,souq,DESKTOP,0,8,0.0,25.25
+2026-12-02,souq,MOBILE,0,5,0.0,35.8
+2026-12-02,souq loja,MOBILE,0,6,0.0,8.166666666666668
+2026-12-02,souq loja online,DESKTOP,0,1,0.0,5.0
+2026-12-02,souq lojas,MOBILE,0,9,0.0,10.222222222222221
+2026-12-02,spoleto blumenau,MOBILE,0,1,0.0,12.0
+2026-12-02,spoleto joinville,DESKTOP,0,1,0.0,6.0
+2026-12-02,spoleto shopping,DESKTOP,0,1,0.0,8.0
+2026-12-02,spot balneario camboriu,MOBILE,0,2,0.0,8.5
+2026-12-02,spot one,DESKTOP,0,2,0.0,8.5
+2026-12-02,spot one,MOBILE,0,1,0.0,13.0
+2026-12-02,spot one balneario camboriu,MOBILE,0,1,0.0,10.0
+2026-12-02,susana barbisa,MOBILE,0,4,0.0,6.0
+2026-12-02,susana barbosa,DESKTOP,0,2,0.0,6.0
+2026-12-02,susana barbosa,MOBILE,0,102,0.0,5.882352941176471
+2026-12-02,susana barbosa,TABLET,0,1,0.0,6.0
+2026-12-02,susana barbosa elle,DESKTOP,0,1,0.0,10.0
+2026-12-02,susana barbosa por,MOBILE,0,1,0.0,9.0
+2026-12-02,suthentic feet,DESKTOP,0,5,0.0,9.2
+2026-12-02,suzana barbisa,MOBILE,0,1,0.0,6.0
+2026-12-02,suzana_barbosa,MOBILE,0,1,0.0,3.0
+2026-12-02,taco bell santa catarina,MOBILE,0,1,0.0,8.0
+2026-12-02,taco loja,DESKTOP,0,1,0.0,10.0
+2026-12-02,tasty salad shop,DESKTOP,0,1,0.0,10.0
+2026-12-02,tasty salad shop,MOBILE,0,1,0.0,5.0
+2026-12-02,tela de elevador,DESKTOP,0,1,0.0,3.0
+2026-12-02,tela de elevador,MOBILE,0,1,0.0,2.0
+2026-12-02,tela para elevador,MOBILE,0,1,0.0,1.0
+2026-12-02,telas de elevador,DESKTOP,0,1,0.0,5.0
+2026-12-02,telas para elevadores,DESKTOP,0,1,0.0,6.0
+2026-12-02,tem cacau show no continente shopping,MOBILE,0,2,0.0,8.5
+2026-12-02,tem zara em balneário camboriú,DESKTOP,0,1,0.0,10.0
+2026-12-02,the spot one,DESKTOP,0,1,0.0,10.0
+2026-12-02,the spot one,MOBILE,0,2,0.0,11.5
+2026-12-02,the spot one balneário camboriú,DESKTOP,0,1,0.0,10.0
+2026-12-02,the spot one | balneário shopping,MOBILE,0,2,0.0,10.5
+2026-12-02,tichards,DESKTOP,0,1,0.0,7.0
+2026-12-02,uathentic feet,DESKTOP,0,5,0.0,9.6
+2026-12-02,uma das especialidades da marca argentina havanna,MOBILE,0,1,0.0,7.0
+2026-12-02,unidade de polícia de imigração - pep garten shopping bom retiro,MOBILE,0,1,0.0,2.0
+2026-12-02,uvline,DESKTOP,0,48,0.0,7.270833333333333
+2026-12-02,uvline,MOBILE,0,80,0.0,10.0375
+2026-12-02,uvline lojas,MOBILE,0,4,0.0,11.5
+2026-12-02,uza shoes lojas,DESKTOP,0,2,0.0,6.0
+2026-12-02,uza shoes lojas sp,MOBILE,0,2,0.0,14.0
+2026-12-02,vagas almeida junior,MOBILE,0,2,0.0,4.5
+2026-12-02,vagas de emprego sao jose,MOBILE,0,1,0.0,1.0
+2026-12-02,valisere,DESKTOP,0,2,0.0,7.5
+2026-12-02,valisere brasil,MOBILE,0,1,0.0,18.0
+2026-12-02,valiserre,MOBILE,0,1,0.0,3.0
+2026-12-02,valisre,DESKTOP,0,1,0.0,2.0
+2026-12-02,valor do estacionamento do shopping balneário camboriú,MOBILE,0,1,0.0,10.0
+2026-12-02,valor estacionamento balneário shopping,MOBILE,0,1,0.0,10.0
+2026-12-02,valor estacionamento shopping balneário camboriú,MOBILE,0,3,0.0,1.0
+2026-12-02,valor estacionamento shopping continente,DESKTOP,0,1,0.0,9.0
+2026-12-02,valor estacionamento shopping continente,MOBILE,0,1,0.0,9.0
+2026-12-02,vans balneario shopping,DESKTOP,0,1,0.0,11.0
+2026-12-02,vans balneario shopping,MOBILE,0,2,0.0,12.0
+2026-12-02,vans bc,MOBILE,0,2,0.0,8.0
+2026-12-02,vans loja,DESKTOP,0,3,0.0,10.666666666666666
+2026-12-02,vans loja,MOBILE,0,12,0.0,8.666666666666668
+2026-12-02,vans loja,TABLET,0,1,0.0,9.0
+2026-12-02,vans shopping da ilha,MOBILE,0,1,0.0,12.0
+2026-12-02,westfield sc,MOBILE,0,1,0.0,16.0
+2026-12-02,what level is sephora on,MOBILE,0,1,0.0,9.0
+2026-12-02,world wine barra shopping,DESKTOP,0,3,0.0,22.0
+2026-12-02,zapalla,DESKTOP,0,6,0.0,4.5
+2026-12-02,zapalla loja,DESKTOP,0,1,0.0,9.0
+2026-12-02,zapalla loja,MOBILE,0,3,0.0,10.0
+2026-12-02,zara balneario,DESKTOP,0,1,0.0,9.0
+2026-12-02,zara balneario,MOBILE,0,2,0.0,11.5
+2026-12-02,zara balneario camboriu,DESKTOP,0,1,0.0,11.0
+2026-12-02,zara balneario camboriu,MOBILE,0,3,0.0,10.666666666666666
+2026-12-02,zara balneario shopping,MOBILE,0,2,0.0,13.0
+2026-12-02,zara bc,MOBILE,0,1,0.0,11.0
+2026-12-02,zara home balneario,MOBILE,0,2,0.0,10.0
+2026-12-02,zara home balneario camboriu,DESKTOP,0,1,0.0,1.0
+2026-12-02,zara home balneario camboriu,MOBILE,0,1,0.0,9.0
+2026-12-02,zara shopping balneario,MOBILE,0,1,0.0,12.0
+2026-12-02,ótica chilli beans,DESKTOP,0,1,0.0,7.0
+2026-12-02,ótica diniz,DESKTOP,0,1,0.0,6.0
+2026-12-02,ótica diniz,MOBILE,0,6,0.0,7.833333333333333
+2026-12-02,óticas diniz,DESKTOP,0,4,0.0,9.25
+2026-12-02,óticas diniz,MOBILE,0,1,0.0,10.0
+2026-12-02,óticas diniz fotos,MOBILE,0,1,0.0,3.0
