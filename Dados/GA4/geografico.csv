@@ -1,6 +1,8 @@
 ﻿date,city,region,country,sessions,totalUsers,bounceRate,averageSessionDuration,conversions,totalRevenue
+20261205,Blumenau,State of Santa Catarina,Brazil,540.0,517.0,0.8740740740740741,11.055762159259258,37.0,0.0
 20260825,Blumenau,State of Santa Catarina,Brazil,442.0,427.0,0.5610859728506787,139.8673074004525,134.0,0.0
 20261121,Blumenau,State of Santa Catarina,Brazil,423.0,389.0,0.7163120567375887,77.80643924113475,21.0,0.0
+20261205,Criciuma,State of Santa Catarina,Brazil,376.0,372.0,0.8430851063829787,9.202519305851064,32.0,0.0
 20261115,Blumenau,State of Santa Catarina,Brazil,353.0,332.0,0.660056657223796,67.1481528611898,7.0,0.0
 20261115,Criciuma,State of Santa Catarina,Brazil,352.0,338.0,0.7414772727272727,84.30190715340909,17.0,0.0
 20261116,Blumenau,State of Santa Catarina,Brazil,346.0,330.0,0.6213872832369942,93.01187252601156,14.0,0.0
@@ -850,7 +852,6 @@
 20260911,Florianopolis,State of Santa Catarina,Brazil,59.0,55.0,0.576271186440678,48.748098152542376,2.0,0.0
 20260915,Sao Paulo,State of Sao Paulo,Brazil,59.0,54.0,0.423728813559322,139.6945611355932,0.0,0.0
 20261103,Sao Jose,State of Santa Catarina,Brazil,59.0,49.0,0.6101694915254238,92.68017723728812,6.0,0.0
-20251205,Sao Paulo,State of Sao Paulo,Brazil,58.0,50.0,0.5172413793103449,132.5969179137931,0.0,0.0
 20251217,Sao Jose,State of Santa Catarina,Brazil,58.0,43.0,0.3620689655172414,142.3917063275862,3.0,0.0
 20260104,Sao Paulo,State of Sao Paulo,Brazil,58.0,58.0,0.7241379310344828,19.836199551724135,0.0,0.0
 20260120,Criciuma,State of Santa Catarina,Brazil,58.0,55.0,0.6896551724137931,12.458213103448276,6.0,0.0
@@ -963,6 +964,7 @@
 20260917,Criciuma,State of Santa Catarina,Brazil,54.0,52.0,0.7222222222222222,20.230894907407407,13.0,0.0
 20260930,Sao Jose,State of Santa Catarina,Brazil,54.0,47.0,0.5925925925925926,29.588929537037036,0.0,0.0
 20261120,Sao Jose,State of Santa Catarina,Brazil,54.0,52.0,0.7592592592592593,108.54814016666667,14.0,0.0
+20261205,Joinville,State of Santa Catarina,Brazil,54.0,54.0,0.6296296296296297,58.16001385185185,3.0,0.0
 20251215,Florianopolis,State of Santa Catarina,Brazil,53.0,51.0,0.32075471698113206,133.84726118867925,2.0,0.0
 20251215,Sao Paulo,State of Sao Paulo,Brazil,53.0,48.0,0.4716981132075472,99.43087322641512,0.0,0.0
 20251218,Sao Jose,State of Santa Catarina,Brazil,53.0,47.0,0.4528301886792453,130.17406409433963,1.0,0.0
@@ -1163,6 +1165,7 @@
 20261112,Joinville,State of Santa Catarina,Brazil,47.0,41.0,0.6808510638297872,50.565091255319146,2.0,0.0
 20261128,Joinville,State of Santa Catarina,Brazil,47.0,42.0,0.7446808510638298,35.524384638297875,1.0,0.0
 20261130,Joinville,State of Santa Catarina,Brazil,47.0,44.0,0.7021276595744681,32.69955638297872,1.0,0.0
+20261205,Florianopolis,State of Santa Catarina,Brazil,47.0,42.0,0.5957446808510638,102.079278,0.0,0.0
 20251219,Sao Paulo,State of Sao Paulo,Brazil,46.0,44.0,0.717391304347826,103.21695806521738,0.0,0.0
 20251226,Criciuma,State of Santa Catarina,Brazil,46.0,44.0,0.6304347826086957,40.09075717391304,3.0,0.0
 20251226,Sao Paulo,State of Sao Paulo,Brazil,46.0,44.0,0.6739130434782609,27.79707297826087,0.0,0.0
@@ -1313,7 +1316,6 @@
 20261020,Balneario Camboriu,State of Santa Catarina,Brazil,43.0,43.0,0.6976744186046512,43.90379965116279,8.0,0.0
 20261026,Itajai,State of Santa Catarina,Brazil,43.0,43.0,0.627906976744186,35.36623962790698,11.0,0.0
 20261120,Joinville,State of Santa Catarina,Brazil,43.0,42.0,0.5813953488372093,121.05664258139535,4.0,0.0
-20251205,Blumenau,State of Santa Catarina,Brazil,42.0,39.0,0.3333333333333333,73.88932630952381,0.0,0.0
 20251218,Florianopolis,State of Santa Catarina,Brazil,42.0,40.0,0.42857142857142855,179.46534035714288,0.0,0.0
 20251221,Sao Paulo,State of Sao Paulo,Brazil,42.0,38.0,0.5238095238095238,187.16933676190476,0.0,0.0
 20251222,Florianopolis,State of Santa Catarina,Brazil,42.0,41.0,0.42857142857142855,76.77841035714286,1.0,0.0
@@ -1430,7 +1432,6 @@
 20261128,Sao Paulo,State of Sao Paulo,Brazil,40.0,40.0,0.55,44.53570875,0.0,0.0
 20261130,Sao Paulo,State of Sao Paulo,Brazil,40.0,40.0,0.5,159.747296925,0.0,0.0
 20261201,Sao Paulo,State of Sao Paulo,Brazil,40.0,39.0,0.6,81.99763345,0.0,0.0
-20251205,Florianopolis,State of Santa Catarina,Brazil,39.0,38.0,0.38461538461538464,126.58470076923079,1.0,0.0
 20251227,Sao Jose,State of Santa Catarina,Brazil,39.0,35.0,0.8717948717948718,39.11546920512821,0.0,0.0
 20260117,Florianopolis,State of Santa Catarina,Brazil,39.0,39.0,0.6153846153846154,104.28450612820514,0.0,0.0
 20260127,Biguacu,State of Santa Catarina,Brazil,39.0,35.0,0.7692307692307693,34.83555264102564,3.0,0.0
@@ -1474,6 +1475,7 @@
 20261115,Sao Paulo,State of Sao Paulo,Brazil,39.0,37.0,0.48717948717948717,174.43716843589743,13.0,0.0
 20261116,Gaspar,State of Santa Catarina,Brazil,39.0,37.0,0.5384615384615384,80.19598335897435,1.0,0.0
 20261117,Palhoca,State of Santa Catarina,Brazil,39.0,38.0,0.48717948717948717,97.41413446153847,0.0,0.0
+20261205,Sao Paulo,State of Sao Paulo,Brazil,39.0,38.0,0.5897435897435898,48.62786074358975,0.0,0.0
 20251217,Blumenau,State of Santa Catarina,Brazil,38.0,37.0,0.5789473684210527,66.13244294736843,0.0,0.0
 20251220,Joinville,State of Santa Catarina,Brazil,38.0,37.0,0.3684210526315789,121.39789557894737,1.0,0.0
 20251223,Blumenau,State of Santa Catarina,Brazil,38.0,37.0,0.6052631578947368,124.8632262631579,1.0,0.0
@@ -1880,7 +1882,6 @@
 20261023,Sao Jose,State of Santa Catarina,Brazil,32.0,24.0,0.625,126.11069540624999,0.0,0.0
 20261112,Florianopolis,State of Santa Catarina,Brazil,32.0,31.0,0.65625,131.60912953125,2.0,0.0
 20261117,Sao Paulo,State of Sao Paulo,Brazil,32.0,30.0,0.46875,247.53309584375,1.0,0.0
-20251205,Sao Jose,State of Santa Catarina,Brazil,31.0,25.0,0.2903225806451613,96.50302990322581,1.0,0.0
 20251218,Joinville,State of Santa Catarina,Brazil,31.0,29.0,0.3870967741935484,102.09623209677419,4.0,0.0
 20260110,Criciuma,State of Santa Catarina,Brazil,31.0,30.0,0.7096774193548387,10.811811354838708,0.0,0.0
 20260113,Criciuma,State of Santa Catarina,Brazil,31.0,31.0,0.3548387096774194,107.04098422580644,0.0,0.0
@@ -2448,6 +2449,7 @@
 20261117,Navegantes,State of Santa Catarina,Brazil,23.0,22.0,0.6086956521739131,210.18521504347828,0.0,0.0
 20261128,Balneario Camboriu,State of Santa Catarina,Brazil,23.0,19.0,0.782608695652174,78.17799717391304,1.0,0.0
 20261202,Palhoca,State of Santa Catarina,Brazil,23.0,22.0,0.6956521739130435,41.11928956521739,0.0,0.0
+20261205,Sao Jose,State of Santa Catarina,Brazil,23.0,23.0,0.782608695652174,98.26704126086956,0.0,0.0
 20251210,Blumenau,State of Santa Catarina,Brazil,22.0,21.0,0.5454545454545454,158.1200016818182,1.0,0.0
 20251211,Blumenau,State of Santa Catarina,Brazil,22.0,21.0,0.22727272727272727,168.30772154545454,2.0,0.0
 20260104,Criciuma,State of Santa Catarina,Brazil,22.0,22.0,0.7272727272727273,21.343268090909092,0.0,0.0
@@ -2668,7 +2670,6 @@
 20261121,Indaial,State of Santa Catarina,Brazil,20.0,19.0,0.55,283.75423715,0.0,0.0
 20261123,Palhoca,State of Santa Catarina,Brazil,20.0,18.0,0.5,174.061866,0.0,0.0
 20261203,Palhoca,State of Santa Catarina,Brazil,20.0,17.0,0.55,171.97765975,0.0,0.0
-20251205,Joinville,State of Santa Catarina,Brazil,19.0,19.0,0.21052631578947367,15.323464578947368,0.0,0.0
 20251206,Blumenau,State of Santa Catarina,Brazil,19.0,19.0,0.3684210526315789,184.45362821052632,1.0,0.0
 20251209,Criciuma,State of Santa Catarina,Brazil,19.0,18.0,0.42105263157894735,176.0681015263158,1.0,0.0
 20251216,Criciuma,State of Santa Catarina,Brazil,19.0,17.0,0.5789473684210527,46.75003257894737,0.0,0.0
@@ -2933,7 +2934,6 @@
 20261126,Joinville,State of Santa Catarina,Brazil,17.0,16.0,0.47058823529411764,54.25936888235294,0.0,0.0
 20261128,Itajai,State of Santa Catarina,Brazil,17.0,17.0,0.35294117647058826,46.65559670588235,3.0,0.0
 20261130,Palhoca,State of Santa Catarina,Brazil,17.0,17.0,0.5294117647058824,39.91544476470589,0.0,0.0
-20251205,Criciuma,State of Santa Catarina,Brazil,16.0,16.0,0.3125,70.53942793750001,0.0,0.0
 20251208,Itajai,State of Santa Catarina,Brazil,16.0,14.0,0.25,64.27680825,0.0,0.0
 20251211,Criciuma,State of Santa Catarina,Brazil,16.0,16.0,0.5,197.92669612499998,0.0,0.0
 20251213,Sao Jose,State of Santa Catarina,Brazil,16.0,14.0,0.5,63.36059725,1.0,0.0
@@ -3014,6 +3014,7 @@
 20261116,Icara,State of Santa Catarina,Brazil,16.0,15.0,0.25,274.89233774999997,0.0,0.0
 20261117,Porto Alegre,State of Rio Grande do Sul,Brazil,16.0,15.0,0.5625,73.23215037499999,0.0,0.0
 20261204,Balneario Camboriu,State of Santa Catarina,Brazil,16.0,15.0,0.625,114.14269549999999,0.0,0.0
+20261205,Itajai,State of Santa Catarina,Brazil,16.0,15.0,0.75,166.0337171875,0.0,0.0
 20251206,Criciuma,State of Santa Catarina,Brazil,15.0,15.0,0.4666666666666667,10.4675734,1.0,0.0
 20251207,Balneario Camboriu,State of Santa Catarina,Brazil,15.0,14.0,0.2,85.84269379999999,3.0,0.0
 20251208,Criciuma,State of Santa Catarina,Brazil,15.0,14.0,0.3333333333333333,54.460215133333335,3.0,0.0
@@ -3221,7 +3222,7 @@
 20261126,Porto Alegre,State of Rio Grande do Sul,Brazil,14.0,12.0,0.7857142857142857,100.59687999999998,0.0,0.0
 20261127,Balneario Camboriu,State of Santa Catarina,Brazil,14.0,13.0,0.7857142857142857,8.188407142857143,0.0,0.0
 20261129,Itajai,State of Santa Catarina,Brazil,14.0,14.0,0.6428571428571429,39.82393957142857,0.0,0.0
-20251205,Palhoca,State of Santa Catarina,Brazil,13.0,13.0,0.6923076923076923,2.989733307692308,0.0,0.0
+20261205,Porto Alegre,State of Rio Grande do Sul,Brazil,14.0,14.0,0.5714285714285714,8.314023,0.0,0.0
 20251206,Sao Jose,State of Santa Catarina,Brazil,13.0,13.0,0.5384615384615384,18.564219230769233,0.0,0.0
 20251207,Sao Jose,State of Santa Catarina,Brazil,13.0,13.0,0.38461538461538464,116.25095276923078,0.0,0.0
 20251208,Palhoca,State of Santa Catarina,Brazil,13.0,13.0,0.5384615384615384,18.434447923076924,0.0,0.0
@@ -3348,6 +3349,7 @@
 20261129,Curitiba,State of Parana,Brazil,13.0,11.0,0.6923076923076923,111.21580238461539,0.0,0.0
 20261129,Palhoca,State of Santa Catarina,Brazil,13.0,13.0,0.6153846153846154,124.30452638461537,1.0,0.0
 20261203,Balneario Camboriu,State of Santa Catarina,Brazil,13.0,13.0,0.6923076923076923,225.61043146153847,0.0,0.0
+20261205,Palhoca,State of Santa Catarina,Brazil,13.0,12.0,0.9230769230769231,4.747178384615385,0.0,0.0
 20251206,Porto Alegre,State of Rio Grande do Sul,Brazil,12.0,12.0,0.5,31.397444250000003,0.0,0.0
 20251207,Palhoca,State of Santa Catarina,Brazil,12.0,12.0,0.5,36.91793558333333,0.0,0.0
 20251208,Balneario Camboriu,State of Santa Catarina,Brazil,12.0,12.0,0.25,244.9799895,2.0,0.0
@@ -3495,6 +3497,7 @@
 20261122,Porto Alegre,State of Rio Grande do Sul,Brazil,12.0,12.0,0.5,56.02932016666667,1.0,0.0
 20261201,Porto Alegre,State of Rio Grande do Sul,Brazil,12.0,11.0,0.5,73.63022991666666,0.0,0.0
 20261203,Itajai,State of Santa Catarina,Brazil,12.0,12.0,0.75,122.24756325,0.0,0.0
+20261205,Balneario Camboriu,State of Santa Catarina,Brazil,12.0,12.0,0.5,33.58439225,2.0,0.0
 20251207,Porto Alegre,State of Rio Grande do Sul,Brazil,11.0,9.0,0.45454545454545453,14.95194781818182,1.0,0.0
 20251212,Campinas,State of Sao Paulo,Brazil,11.0,9.0,0.2727272727272727,45.33174490909091,0.0,0.0
 20251213,Palhoca,State of Santa Catarina,Brazil,11.0,10.0,0.18181818181818182,193.09361145454548,0.0,0.0
@@ -3910,7 +3913,7 @@
 20261201,Balneario Camboriu,State of Santa Catarina,Brazil,10.0,10.0,0.9,425.4638097,1.0,0.0
 20261203,Flint Hill,Virginia,United States,10.0,10.0,0.4,20.9227458,0.0,0.0
 20261204,Curitiba,State of Parana,Brazil,10.0,10.0,0.5,11.7313189,0.0,0.0
-20251205,Balneario Camboriu,State of Santa Catarina,Brazil,9.0,9.0,0.2222222222222222,140.2899238888889,0.0,0.0
+20261205,Curitiba,State of Parana,Brazil,10.0,10.0,0.6,12.849694099999999,0.0,0.0
 20251210,Ashburn,Virginia,United States,9.0,9.0,1.0,2.222611111111111,0.0,0.0
 20251211,Balneario Camboriu,State of Santa Catarina,Brazil,9.0,9.0,0.3333333333333333,49.22018188888889,0.0,0.0
 20251214,Balneario Camboriu,State of Santa Catarina,Brazil,9.0,9.0,0.2222222222222222,55.22104844444444,0.0,0.0
@@ -4169,9 +4172,7 @@
 20261201,Curitiba,State of Parana,Brazil,9.0,8.0,0.3333333333333333,400.6799794444444,0.0,0.0
 20261201,Itajai,State of Santa Catarina,Brazil,9.0,9.0,0.3333333333333333,88.40553222222223,0.0,0.0
 20261204,Rio de Janeiro,State of Rio de Janeiro,Brazil,9.0,9.0,0.5555555555555556,86.55450444444445,0.0,0.0
-20251205,Ashburn,Virginia,United States,8.0,8.0,0.625,7.43912325,2.0,0.0
-20251205,Campinas,State of Sao Paulo,Brazil,8.0,8.0,0.25,141.805521875,0.0,0.0
-20251205,Porto Alegre,State of Rio Grande do Sul,Brazil,8.0,8.0,0.375,23.292808125,0.0,0.0
+20261205,Imbituba,State of Santa Catarina,Brazil,9.0,9.0,0.6666666666666666,9.92501,0.0,0.0
 20251206,Curitiba,State of Parana,Brazil,8.0,8.0,0.5,84.505960375,0.0,0.0
 20251206,Palhoca,State of Santa Catarina,Brazil,8.0,8.0,0.5,44.41361775,0.0,0.0
 20251207,Campinas,State of Sao Paulo,Brazil,8.0,8.0,0.625,51.606669249999996,0.0,0.0
@@ -4928,9 +4929,7 @@
 20261130,Icara,State of Santa Catarina,Brazil,7.0,7.0,0.5714285714285714,25.621257714285715,0.0,0.0
 20261202,Porto Alegre,State of Rio Grande do Sul,Brazil,7.0,7.0,0.8571428571428571,5.894719,0.0,0.0
 20261203,Porto Alegre,State of Rio Grande do Sul,Brazil,7.0,7.0,0.42857142857142855,344.70842485714286,0.0,0.0
-20251205,Curitiba,State of Parana,Brazil,6.0,6.0,0.8333333333333334,10.085158833333333,0.0,0.0
-20251205,Jaragua do Sul,State of Santa Catarina,Brazil,6.0,5.0,0.5,27.351446833333338,0.0,0.0
-20251205,Vitoria,State of Espirito Santo,Brazil,6.0,2.0,0.5,768.8135763333333,0.0,0.0
+20261205,Biguacu,State of Santa Catarina,Brazil,7.0,6.0,0.5714285714285714,232.8750037142857,0.0,0.0
 20251206,Biguacu,State of Santa Catarina,Brazil,6.0,6.0,0.5,15.418294333333334,0.0,0.0
 20251208,Curitiba,State of Parana,Brazil,6.0,5.0,0.5,189.91907566666669,0.0,0.0
 20251210,Fortaleza,Ceara,Brazil,6.0,6.0,0.3333333333333333,155.7542255,0.0,0.0
@@ -5536,6 +5535,8 @@
 20261203,Belo Horizonte,State of Minas Gerais,Brazil,6.0,6.0,0.6666666666666666,8.5786115,0.0,0.0
 20261204,Icara,State of Santa Catarina,Brazil,6.0,6.0,0.6666666666666666,23.03426066666667,0.0,0.0
 20261204,Phoenix,Arizona,United States,6.0,6.0,1.0,0.9104909999999999,0.0,0.0
+20261205,Belo Horizonte,State of Minas Gerais,Brazil,6.0,6.0,0.3333333333333333,212.20715333333337,0.0,0.0
+20261205,Fortaleza,Ceara,Brazil,6.0,6.0,0.8333333333333334,2.4374203333333333,0.0,0.0
 20251206,Fortaleza,Ceara,Brazil,5.0,5.0,0.4,8.2963848,0.0,0.0
 20251207,Curitiba,State of Parana,Brazil,5.0,5.0,0.4,454.2343704,1.0,0.0
 20251208,Camboriu,State of Santa Catarina,Brazil,5.0,5.0,0.2,186.3749242,0.0,0.0
@@ -6446,7 +6447,8 @@
 20261203,(not set),Colorado,United States,5.0,5.0,0.6,251.8077682,0.0,0.0
 20261204,Biguacu,State of Santa Catarina,Brazil,5.0,4.0,0.4,47.6037622,0.0,0.0
 20261204,Indaial,State of Santa Catarina,Brazil,5.0,5.0,0.8,0.24472860000000002,0.0,0.0
-20251205,Canoas,State of Rio Grande do Sul,Brazil,4.0,2.0,0.75,315.3816655,0.0,0.0
+20261205,Ararangua,State of Santa Catarina,Brazil,5.0,5.0,0.6,8.6150228,0.0,0.0
+20261205,Caxias do Sul,State of Rio Grande do Sul,Brazil,5.0,5.0,0.8,2.9291168,0.0,0.0
 20251206,Campinas,State of Sao Paulo,Brazil,4.0,3.0,0.5,107.40343575,0.0,0.0
 20251206,Gaspar,State of Santa Catarina,Brazil,4.0,3.0,0.75,7.6598425,0.0,0.0
 20251206,Itajai,State of Santa Catarina,Brazil,4.0,4.0,0.25,64.32509925,0.0,0.0
@@ -7860,15 +7862,7 @@
 20261204,Anapolis,State of Goias,Brazil,4.0,4.0,0.5,1.701698,0.0,0.0
 20261204,Cotia,State of Sao Paulo,Brazil,4.0,2.0,0.75,519.27023225,0.0,0.0
 20261204,Gaspar,State of Santa Catarina,Brazil,4.0,4.0,0.75,189.46880325,0.0,0.0
-20251205,Brusque,State of Santa Catarina,Brazil,3.0,3.0,1.0,3.389715666666667,0.0,0.0
-20251205,Camboriu,State of Santa Catarina,Brazil,3.0,3.0,0.6666666666666666,4.495484666666667,0.0,0.0
-20251205,Itapema,State of Santa Catarina,Brazil,3.0,3.0,0.3333333333333333,57.39078933333334,0.0,0.0
-20251205,Moses Lake,Washington,United States,3.0,2.0,0.3333333333333333,10.907672,0.0,0.0
-20251205,Navegantes,State of Santa Catarina,Brazil,3.0,3.0,0.6666666666666666,19.169239666666666,0.0,0.0
-20251205,Praia Grande,State of Sao Paulo,Brazil,3.0,2.0,0.3333333333333333,949.3877826666667,0.0,0.0
-20251205,Rolandia,State of Parana,Brazil,3.0,3.0,0.6666666666666666,0.0,0.0,0.0
-20251205,Santo Andre,State of Sao Paulo,Brazil,3.0,3.0,0.3333333333333333,401.993991,0.0,0.0
-20251205,Tatui,State of Sao Paulo,Brazil,3.0,3.0,0.3333333333333333,12.658665333333333,0.0,0.0
+20261205,Itapema,State of Santa Catarina,Brazil,4.0,4.0,0.5,430.57088725,1.0,0.0
 20251206,(not set),State of Santa Catarina,Brazil,3.0,3.0,0.6666666666666666,11.902048666666666,0.0,0.0
 20251206,Ararangua,State of Santa Catarina,Brazil,3.0,3.0,0.3333333333333333,12.227133333333333,0.0,0.0
 20251207,(not set),State of Para,Brazil,3.0,3.0,0.3333333333333333,3.9045753333333333,0.0,0.0
@@ -10829,21 +10823,11 @@
 20261204,Moses Lake,Washington,United States,3.0,2.0,0.6666666666666666,0.001011,0.0,0.0
 20261204,Tijucas,State of Santa Catarina,Brazil,3.0,3.0,1.0,0.0,0.0,0.0
 20261204,Tubarao,State of Santa Catarina,Brazil,3.0,3.0,0.3333333333333333,161.95192466666666,0.0,0.0
-20251205,(not set),State of Para,Brazil,2.0,2.0,0.5,0.0,0.0,0.0
-20251205,(not set),State of Parana,Brazil,2.0,2.0,1.0,0.0,0.0,0.0
-20251205,Belo Horizonte,State of Minas Gerais,Brazil,2.0,2.0,0.5,0.0,0.0,0.0
-20251205,Biguacu,State of Santa Catarina,Brazil,2.0,2.0,1.0,3.08224,0.0,0.0
-20251205,Gaspar,State of Santa Catarina,Brazil,2.0,2.0,0.5,6.6447825,0.0,0.0
-20251205,Guaxupe,State of Minas Gerais,Brazil,2.0,2.0,0.5,2.697177,0.0,0.0
-20251205,Itajai,State of Santa Catarina,Brazil,2.0,2.0,0.0,1042.7284435,0.0,0.0
-20251205,Montes Claros,State of Minas Gerais,Brazil,2.0,2.0,0.5,36.6542225,0.0,0.0
-20251205,Parnaiba,State of Piaui,Brazil,2.0,1.0,0.5,9.340623,0.0,0.0
-20251205,Penha,State of Santa Catarina,Brazil,2.0,2.0,0.5,11.5922795,0.0,0.0
-20251205,Recife,State of Pernambuco,Brazil,2.0,2.0,0.5,109.0762895,0.0,0.0
-20251205,Ribeirao Preto,State of Sao Paulo,Brazil,2.0,1.0,1.0,0.0,0.0,0.0
-20251205,Rio de Janeiro,State of Rio de Janeiro,Brazil,2.0,2.0,0.0,50.451082,0.0,0.0
-20251205,Teresina,State of Piaui,Brazil,2.0,2.0,0.5,455.215374,0.0,0.0
-20251205,Torres,State of Rio Grande do Sul,Brazil,2.0,1.0,0.5,7.809046,0.0,0.0
+20261205,Goiania,State of Goias,Brazil,3.0,3.0,0.6666666666666666,27.51877,0.0,0.0
+20261205,Maringa,State of Parana,Brazil,3.0,2.0,1.0,0.6307946666666667,0.0,0.0
+20261205,Pirapora,State of Minas Gerais,Brazil,3.0,3.0,0.3333333333333333,43.280845,0.0,0.0
+20261205,Sete Lagoas,State of Minas Gerais,Brazil,3.0,3.0,0.3333333333333333,21.409231333333334,0.0,0.0
+20261205,Tijucas,State of Santa Catarina,Brazil,3.0,3.0,0.3333333333333333,1.5688643333333332,0.0,0.0
 20251206,(not set),Ohio,United States,2.0,2.0,0.0,649.1455995,0.0,0.0
 20251206,Cachoeiro de Itapemirim,State of Espirito Santo,Brazil,2.0,2.0,0.5,5.313468,0.0,0.0
 20251206,Caratinga,State of Minas Gerais,Brazil,2.0,1.0,0.5,52.8347845,0.0,0.0
@@ -18015,67 +17999,31 @@
 20261204,Uberaba,State of Minas Gerais,Brazil,2.0,2.0,1.0,2.810634,0.0,0.0
 20261204,Viana,State of Espirito Santo,Brazil,2.0,2.0,0.5,73.057909,0.0,0.0
 20261204,Xangri-la,State of Rio Grande do Sul,Brazil,2.0,2.0,0.5,10.43509,0.0,0.0
-20251205,(not set),(not set),Germany,1.0,1.0,0.0,29.751031,0.0,0.0
-20251205,(not set),State of Rio Grande do Norte,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,(not set),State of Santa Catarina,Brazil,1.0,1.0,0.0,22.871371,0.0,0.0
-20251205,(not set),State of Sao Paulo,Brazil,1.0,1.0,0.0,48.857007,0.0,0.0
-20251205,Aracaju,State of Sergipe,Brazil,1.0,1.0,0.0,16.9811,0.0,0.0
-20251205,Aracoiaba da Serra,State of Sao Paulo,Brazil,1.0,1.0,0.0,28.763606,0.0,0.0
-20251205,Assis Chateaubriand,State of Parana,Brazil,1.0,1.0,0.0,76.983232,0.0,0.0
-20251205,Balneario Picarras,State of Santa Catarina,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Bertioga,State of Sao Paulo,Brazil,1.0,1.0,0.0,11.682277,0.0,0.0
-20251205,Braco do Norte,State of Santa Catarina,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Cabo Frio,State of Rio de Janeiro,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Cagliari,Sardinia,Italy,1.0,1.0,0.0,34.902233,0.0,0.0
-20251205,Camacari,State of Bahia,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Campos dos Goytacazes,State of Rio de Janeiro,Brazil,1.0,1.0,0.0,143.250077,0.0,0.0
-20251205,Caratinga,State of Minas Gerais,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Cuiaba,State of Mato Grosso,Brazil,1.0,1.0,1.0,4.720188,0.0,0.0
-20251205,Des Moines,Iowa,United States,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Dracena,State of Sao Paulo,Brazil,1.0,1.0,0.0,984.846315,0.0,0.0
-20251205,Fortaleza,Ceara,Brazil,1.0,1.0,1.0,8.476897,0.0,0.0
-20251205,Foz do Iguacu,State of Parana,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Goiania,State of Goias,Brazil,1.0,1.0,0.0,27.840488,0.0,0.0
-20251205,Guaira,State of Parana,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Guaira,State of Sao Paulo,Brazil,1.0,1.0,1.0,3.634407,0.0,0.0
-20251205,Guapore,State of Rio Grande do Sul,Brazil,1.0,1.0,0.0,12.859406,0.0,0.0
-20251205,Guarulhos,State of Sao Paulo,Brazil,1.0,1.0,0.0,7.937747,1.0,0.0
-20251205,Imbituba,State of Santa Catarina,Brazil,1.0,1.0,1.0,5.344511,0.0,0.0
-20251205,Indaial,State of Santa Catarina,Brazil,1.0,1.0,0.0,23.270089,0.0,0.0
-20251205,Itanhaem,State of Sao Paulo,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Itapeva,State of Sao Paulo,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Jaboatao dos Guararapes,State of Pernambuco,Brazil,1.0,1.0,0.0,39.95536,0.0,0.0
-20251205,Joao Pessoa,State of Paraiba,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Lisbon,Lisbon,Portugal,1.0,1.0,1.0,5.854984,0.0,0.0
-20251205,Londrina,State of Parana,Brazil,1.0,1.0,0.0,16.274915,0.0,0.0
-20251205,Luziania,State of Goias,Brazil,1.0,1.0,1.0,3.853108,0.0,0.0
-20251205,Maringa,State of Parana,Brazil,1.0,1.0,0.0,3806.105825,0.0,0.0
-20251205,Mogi das Cruzes,State of Sao Paulo,Brazil,1.0,1.0,0.0,39.595909,0.0,0.0
-20251205,Paranavai,State of Parana,Brazil,1.0,1.0,1.0,7.147654,0.0,0.0
-20251205,Porto Velho,State of Rondonia,Brazil,1.0,1.0,0.0,8.879259,0.0,0.0
-20251205,Presidente Getulio,State of Santa Catarina,Brazil,1.0,1.0,0.0,6.316292,0.0,0.0
-20251205,Ribeirao das Neves,State of Minas Gerais,Brazil,1.0,1.0,0.0,7.240162,0.0,0.0
-20251205,Rio Verde,State of Goias,Brazil,1.0,1.0,0.0,30.001071,0.0,0.0
-20251205,Rome,Lazio,Italy,1.0,1.0,0.0,54.218296,0.0,0.0
-20251205,Santa Maria,State of Rio Grande do Sul,Brazil,1.0,1.0,0.0,0.537049,0.0,0.0
-20251205,Sao Borja,State of Rio Grande do Sul,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Sao Gabriel,State of Rio Grande do Sul,Brazil,1.0,1.0,0.0,36.071163,0.0,0.0
-20251205,Sao Goncalo,State of Rio de Janeiro,Brazil,1.0,1.0,0.0,14.400151,0.0,0.0
-20251205,Sao Jose dos Pinhais,State of Parana,Brazil,1.0,1.0,1.0,5.857837,0.0,0.0
-20251205,Senador Canedo,State of Goias,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Sete Lagoas,State of Minas Gerais,Brazil,1.0,1.0,0.0,36.982361,0.0,0.0
-20251205,Sombrio,State of Santa Catarina,Brazil,1.0,1.0,0.0,7.861663,0.0,0.0
-20251205,Tefe,State of Amazonas,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Tijucas,State of Santa Catarina,Brazil,1.0,1.0,0.0,25.964619,0.0,0.0
-20251205,Timbo,State of Santa Catarina,Brazil,1.0,1.0,0.0,28.327383,0.0,0.0
-20251205,Timoteo,State of Minas Gerais,Brazil,1.0,1.0,0.0,48.410687,0.0,0.0
-20251205,Tobias Barreto,State of Sergipe,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Tubarao,State of Santa Catarina,Brazil,1.0,1.0,0.0,29.631582,0.0,0.0
-20251205,Uba,State of Minas Gerais,Brazil,1.0,1.0,0.0,10.31589,0.0,0.0
-20251205,Ubatuba,State of Sao Paulo,Brazil,1.0,1.0,0.0,199.369626,0.0,0.0
-20251205,Uberlandia,State of Minas Gerais,Brazil,1.0,1.0,0.0,79.744425,0.0,0.0
-20251205,Vicosa,State of Minas Gerais,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
-20251205,Volta Redonda,State of Rio de Janeiro,Brazil,1.0,1.0,0.0,46.235145,0.0,0.0
+20261205,(not set),(not set),Finland,2.0,2.0,0.0,41.014253,0.0,0.0
+20261205,(not set),California,United States,2.0,2.0,1.0,0.0,0.0,0.0
+20261205,(not set),Colorado,United States,2.0,2.0,1.0,0.0,0.0,0.0
+20261205,Anapolis,State of Goias,Brazil,2.0,2.0,0.5,99.170971,0.0,0.0
+20261205,Ashburn,Virginia,United States,2.0,2.0,1.0,4.653083,0.0,0.0
+20261205,Brusque,State of Santa Catarina,Brazil,2.0,2.0,1.0,0.0,0.0,0.0
+20261205,Cachoeiro de Itapemirim,State of Espirito Santo,Brazil,2.0,2.0,1.0,0.0,0.0,0.0
+20261205,Feira de Santana,State of Bahia,Brazil,2.0,2.0,0.5,387.1187405,0.0,0.0
+20261205,Gravatal,State of Santa Catarina,Brazil,2.0,2.0,0.5,394.3296055,0.0,0.0
+20261205,Icara,State of Santa Catarina,Brazil,2.0,2.0,0.5,23.5287675,0.0,0.0
+20261205,Jaragua do Sul,State of Santa Catarina,Brazil,2.0,2.0,0.5,18.398225999999998,0.0,0.0
+20261205,Lages,State of Santa Catarina,Brazil,2.0,2.0,1.0,0.0,0.0,0.0
+20261205,Mossoro,State of Rio Grande do Norte,Brazil,2.0,2.0,1.0,3.6379045,0.0,0.0
+20261205,Navegantes,State of Santa Catarina,Brazil,2.0,2.0,1.0,12.9368615,0.0,0.0
+20261205,New York,New York,United States,2.0,2.0,1.0,0.0,0.0,0.0
+20261205,Palm Coast,Florida,United States,2.0,2.0,0.0,16.3075755,0.0,0.0
+20261205,Pomerode,State of Santa Catarina,Brazil,2.0,2.0,1.0,0.1349385,0.0,0.0
+20261205,Porto Belo,State of Santa Catarina,Brazil,2.0,2.0,0.5,31.9651575,0.0,0.0
+20261205,Ribeirao das Neves,State of Minas Gerais,Brazil,2.0,2.0,0.5,0.0,0.0,0.0
+20261205,Rio de Janeiro,State of Rio de Janeiro,Brazil,2.0,2.0,1.0,3.866384,0.0,0.0
+20261205,Salvador,State of Bahia,Brazil,2.0,2.0,0.5,1.6820425,0.0,0.0
+20261205,Santo Antonio da Platina,State of Parana,Brazil,2.0,2.0,1.0,0.00215,0.0,0.0
+20261205,Sao Francisco do Sul,State of Santa Catarina,Brazil,2.0,2.0,1.0,1.194447,0.0,0.0
+20261205,Sao Joao Batista,State of Santa Catarina,Brazil,2.0,2.0,0.5,549.56009,0.0,0.0
+20261205,Torres,State of Rio Grande do Sul,Brazil,2.0,2.0,0.5,9.9828595,0.0,0.0
 20251206,(not set),(not set),Netherlands,1.0,1.0,0.0,6.718569,0.0,0.0
 20251206,(not set),(not set),Poland,1.0,1.0,0.0,14.742797,0.0,0.0
 20251206,(not set),Azores,Portugal,1.0,1.0,0.0,13.362344,0.0,0.0
@@ -44422,3 +44370,73 @@
 20261204,Uba,State of Minas Gerais,Brazil,1.0,1.0,0.0,104.04734,0.0,0.0
 20261204,Uberlandia,State of Minas Gerais,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
 20261204,Zurich,Zurich,Switzerland,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,(not set),(not set),United States,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,(not set),State of Maranhao,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,(not set),State of Paraiba,Brazil,1.0,1.0,0.0,41.843042,0.0,0.0
+20261205,(not set),Virginia,United States,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Aguas de Lindoia,State of Sao Paulo,Brazil,1.0,1.0,0.0,12.369938,0.0,0.0
+20261205,Andradina,State of Sao Paulo,Brazil,1.0,1.0,0.0,6.960547,0.0,0.0
+20261205,Aracaju,State of Sergipe,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Aracatuba,State of Sao Paulo,Brazil,1.0,1.0,0.0,14.692084,0.0,0.0
+20261205,Araxa,State of Minas Gerais,Brazil,1.0,1.0,0.0,48.477243,0.0,0.0
+20261205,Barueri,State of Sao Paulo,Brazil,1.0,1.0,0.0,16.058138,0.0,0.0
+20261205,Boardman,Oregon,United States,1.0,1.0,1.0,2.992238,0.0,0.0
+20261205,Bombinhas,State of Santa Catarina,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Braco do Norte,State of Santa Catarina,Brazil,1.0,1.0,1.0,1.811956,0.0,0.0
+20261205,Cabo Frio,State of Rio de Janeiro,Brazil,1.0,1.0,0.0,42.836769,0.0,0.0
+20261205,Caratinga,State of Minas Gerais,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Carlos Barbosa,State of Rio Grande do Sul,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Conselheiro Lafaiete,State of Minas Gerais,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Council Bluffs,Iowa,United States,1.0,1.0,1.0,5.999542,0.0,0.0
+20261205,Curitibanos,State of Santa Catarina,Brazil,1.0,1.0,0.0,85.297776,1.0,0.0
+20261205,Des Moines,Iowa,United States,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Divinopolis,State of Minas Gerais,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Dublin,County Dublin,Ireland,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Erechim,State of Rio Grande do Sul,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Franca,State of Sao Paulo,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Guaramirim,State of Santa Catarina,Brazil,1.0,1.0,1.0,2.698424,0.0,0.0
+20261205,Ibitinga,State of Sao Paulo,Brazil,1.0,1.0,0.0,0.0,0.0,0.0
+20261205,Ijui,State of Rio Grande do Sul,Brazil,1.0,1.0,0.0,35.831884,0.0,0.0
+20261205,Itabira,State of Minas Gerais,Brazil,1.0,1.0,1.0,1.503134,0.0,0.0
+20261205,Itabuna,State of Bahia,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Itu,State of Sao Paulo,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Ituiutaba,State of Minas Gerais,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Jau,State of Sao Paulo,Brazil,1.0,1.0,0.0,0.0,0.0,0.0
+20261205,Jundiai,State of Sao Paulo,Brazil,1.0,1.0,0.0,24.175098,0.0,0.0
+20261205,Laguna,State of Santa Catarina,Brazil,1.0,1.0,1.0,6.443516,0.0,0.0
+20261205,Lajeado,State of Rio Grande do Sul,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Linhares,State of Espirito Santo,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Louveira,State of Sao Paulo,Brazil,1.0,1.0,1.0,2.886351,0.0,0.0
+20261205,Maceio,State of Alagoas,Brazil,1.0,1.0,0.0,0.0,0.0,0.0
+20261205,Mineiros,State of Goias,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Montes Claros,State of Minas Gerais,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Nova Friburgo,State of Rio de Janeiro,Brazil,1.0,1.0,0.0,15.942155,0.0,0.0
+20261205,Ourinhos,State of Sao Paulo,Brazil,1.0,1.0,0.0,15.942654,0.0,0.0
+20261205,Palmas,State of Tocantins,Brazil,1.0,1.0,0.0,627.081418,0.0,0.0
+20261205,Paragominas,State of Para,Brazil,1.0,1.0,1.0,2.031494,0.0,0.0
+20261205,Parauapebas,State of Para,Brazil,1.0,1.0,1.0,7.441072,0.0,0.0
+20261205,Pelotas,State of Rio Grande do Sul,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Penha,State of Santa Catarina,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Petropolis,State of Rio de Janeiro,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Porto Seguro,State of Bahia,Brazil,1.0,1.0,0.0,36.127246,0.0,0.0
+20261205,Presidente Getulio,State of Santa Catarina,Brazil,1.0,1.0,1.0,6.294915,0.0,0.0
+20261205,Presidente Prudente,State of Sao Paulo,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Recife,State of Pernambuco,Brazil,1.0,1.0,0.0,218.848927,0.0,0.0
+20261205,Rio Verde,State of Goias,Brazil,1.0,1.0,0.0,20.489988,0.0,0.0
+20261205,Santa Clara,California,United States,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Santa Rosa,State of Rio Grande do Sul,Brazil,1.0,1.0,0.0,3.992236,0.0,0.0
+20261205,Santiago,Santiago Metropolitan Region,Chile,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Sao Joao de Meriti,State of Rio de Janeiro,Brazil,1.0,1.0,0.0,1605.354419,0.0,0.0
+20261205,Sao Jose dos Campos,State of Sao Paulo,Brazil,1.0,1.0,0.0,81.595894,0.0,0.0
+20261205,Sao Luis,State of Maranhao,Brazil,1.0,1.0,0.0,0.0,0.0,0.0
+20261205,Sertaozinho,State of Sao Paulo,Brazil,1.0,1.0,0.0,41.191443,0.0,0.0
+20261205,Simferopol,Crimea,Ukraine,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Singapore,(not set),Singapore,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Taquara,State of Rio Grande do Sul,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Teresina,State of Piaui,Brazil,1.0,1.0,0.0,250.440606,0.0,0.0
+20261205,Tres Rios,State of Rio de Janeiro,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Tubarao,State of Santa Catarina,Brazil,1.0,1.0,0.0,253.382752,0.0,0.0
+20261205,Uba,State of Minas Gerais,Brazil,1.0,1.0,0.0,12.657697,0.0,0.0
+20261205,Uberaba,State of Minas Gerais,Brazil,1.0,1.0,0.0,1054.747251,0.0,0.0
+20261205,Vitoria,State of Espirito Santo,Brazil,1.0,1.0,1.0,0.0,0.0,0.0
+20261205,Vitoria da Conquista,State of Bahia,Brazil,1.0,1.0,0.0,10.254248,0.0,0.0
