@@ -1,7 +1,6 @@
 ﻿plataforma,tipo,severidade,mensagem,metrica,valor_atual,valor_media
-TikTok Ads,saturacao_ctr,Media,"CTR em queda consistente (1.31% medio, tendencia negativa)",ctr,0.0,1.308438818565401
+TikTok Ads,saturacao_ctr,Media,"CTR em queda consistente (1.29% medio, tendencia negativa)",ctr,0.0,1.2899999999999998
 Meta Ads,anomalia_custo,Alta,CUSTO subiu 89% vs media movel 7d,custo,2180.5699999999997,1153.5685714285714
 Meta Ads,anomalia_cpa,Media,CPA subiu 73% vs media movel 7d,cpa,0.9934259681093393,0.5741325151181448
 Meta Ads,anomalia_ctr,Media,CTR caiu 14% vs media movel 7d,ctr,0.8187813684210525,0.9566610847762043
-Google Ads,anomalia_cpa,Alta,CPA subiu 388% vs media movel 7d,cpa,5.028504382133995,1.0296719736103295
-Google Ads,anomalia_ctr,Alta,CTR subiu 107% vs media movel 7d,ctr,0.057754340183393135,0.02786130769357814
+Google Ads,anomalia_cpa,Alta,CPA subiu 531% vs media movel 7d,cpa,10.666765575264805,1.6906233284933758
